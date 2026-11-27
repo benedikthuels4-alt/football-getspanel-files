@@ -1,0 +1,272 @@
+2026-11-20 15:00:00 | Loaded 612 rows, 18 teams, periods 1-34
+2026-11-20 15:00:00 | Settings: iis = TRUE, fesis_step = 1
+2026-11-20 15:00:00 | Starting isatpanel ...
+
+IIS block 1 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 2 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 3 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 4 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 5 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 6 of 21:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 7 of 21:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 8 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 9 of 21:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 10 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 11 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 12 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 13 of 21:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 14 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 15 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 16 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 17 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 18 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 19 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 20 of 21:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 21 of 21:
+12 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 
+
+GETS of union of retained IIS variables... 
+
+UIS1.fesis block 1 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 3 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 20:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 10 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 15 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 20:
+24 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+
+GETS of union of retained UIS1.fesis variables... 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+1 path(s) to search
+Searching: 1 
+2026-11-20 15:00:29 | Finished after 0.5 minutes
+2026-11-20 15:00:29 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\bundesliga_2021_iis.rds
+
+Date: Fri Nov 20 15:00:29 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 612 
+Sample: 1 to 612 
+
+SPECIFIC mean equation:
+
+                               coef std.error  t-stat   p-value    
+home                       0.694064  0.102757  6.7544 3.628e-11 ***
+opp_form                  -0.752164  0.099215 -7.5811 1.448e-13 ***
+id1FCUnionBerlin           0.487366  0.307019  1.5874 0.1129887    
+id1FSVMainz05              0.248254  0.307041  0.8085 0.4191289    
+idArminiaBielefeld        -1.204318  0.307027 -3.9225 9.862e-05 ***
+idBayer04Leverkusen        0.542813  0.309519  1.7537 0.0800285 .  
+idBayernMunich             1.779298  0.307077  5.7943 1.151e-08 ***
+idBorussiaDortmund         0.561506  0.307018  1.8289 0.0679504 .  
+idBorussiaMönchengladbach  0.185056  0.309494  0.5979 0.5501304    
+idEintrachtFrankfurt      -0.302306  0.307083 -0.9844 0.3253264    
+idFCAugsburg              -0.705161  0.307057 -2.2965 0.0220180 *  
+idHerthaBSC               -0.640328  0.307084 -2.0852 0.0375084 *  
+idRBLeipzig                0.858720  0.309473  2.7748 0.0057100 ** 
+idSCFreiburg               0.333829  0.307105  1.0870 0.2775000    
+idSpVggGreutherFürth      -0.809799  0.307077 -2.6371 0.0085956 ** 
+idTSG1899Hoffenheim        0.137371  0.307062  0.4474 0.6547798    
+idVfBStuttgart            -0.218421  0.307026 -0.7114 0.4771299    
+idVfLBochum               -0.197701  0.309480 -0.6388 0.5232051    
+idVfLWolfsburg            -0.088226  0.307019 -0.2874 0.7739414    
+time1                      0.734009  0.397249  1.8477 0.0651733 .  
+time2                      0.610435  0.391509  1.5592 0.1195228    
+time3                      0.668937  0.394153  1.6971 0.0902290 .  
+time4                      0.914170  0.397692  2.2987 0.0218934 *  
+time5                      0.900627  0.398050  2.2626 0.0240461 *  
+time6                      0.622971  0.392065  1.5890 0.1126410    
+time7                      0.607649  0.391387  1.5526 0.1210996    
+time8                      0.627747  0.392278  1.6003 0.1101097    
+time9                      0.622971  0.392065  1.5890 0.1126410    
+time10                     0.644793  0.393046  1.6405 0.1014670    
+time11                     0.635507  0.392626  1.6186 0.1060999    
+time12                     0.635507  0.392626  1.6186 0.1060999    
+time13                     0.639686  0.392815  1.6285 0.1039931    
+time14                     0.639686  0.392815  1.6285 0.1039931    
+time15                     0.643865  0.393004  1.6383 0.1019223    
+time16                     0.656401  0.393575  1.6678 0.0959216 .  
+time17                     0.652222  0.393384  1.6580 0.0978870 .  
+time18                     0.643865  0.393004  1.6383 0.1019223    
+time19                     0.700394  0.407386  1.7192 0.0861283 .  
+time20                     0.639686  0.392815  1.6285 0.1039931    
+time21                     0.639686  0.392815  1.6285 0.1039931    
+time22                     0.643865  0.393004  1.6383 0.1019223    
+time23                     0.648043  0.393194  1.6482 0.0998871 .  
+time24                     0.648043  0.393194  1.6482 0.0998871 .  
+time25                     0.664833  0.394510  1.6852 0.0925095 .  
+time26                     0.746601  0.390475  1.9120 0.0563866 .  
+time27                     0.615593  0.394542  1.5603 0.1192651    
+time28                     0.544253  0.392438  1.3869 0.1660441    
+time29                     0.639686  0.392815  1.6285 0.1039931    
+time30                     0.648043  0.393194  1.6482 0.0998871 .  
+time31                     0.643865  0.393004  1.6383 0.1019223    
+time32                     0.643865  0.393004  1.6383 0.1019223    
+time33                     0.635507  0.392626  1.6186 0.1060999    
+time34                     0.631329  0.392438  1.6087 0.1082432    
+iis155                     4.636793  1.325923  3.4970 0.0005081 ***
+iis257                    -5.654321  1.325572 -4.2656 2.344e-05 ***
+iis378                    -4.840421  1.325470 -3.6519 0.0002850 ***
+iis549                    -4.621719  1.326845 -3.4832 0.0005345 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                   Chi-sq df p-value
+Ljung-Box AR(1)   0.37132  1  0.5423
+Ljung-Box ARCH(1) 0.22546  1  0.6349
+                           
+SE of regression    1.26586
+R-squared           0.38071
+Log-lik.(n=612)  -984.16890
+$impulses
+                                                       id time         y   name
+Bayer04Leverkusen.19.iis155             Bayer04Leverkusen   19  5.052620 iis155
+BorussiaMönchengladbach.19.iis257 BorussiaMönchengladbach   19 -5.052620 iis257
+RBLeipzig.4.iis378                              RBLeipzig    4 -3.953012 iis378
+VfLBochum.5.iis549                              VfLBochum    5 -5.648770 iis549
+                                  value
+Bayer04Leverkusen.19.iis155           1
+BorussiaMönchengladbach.19.iis257     1
+RBLeipzig.4.iis378                    1
+VfLBochum.5.iis549                    1
+
+2026-11-20 15:00:29 | DONE

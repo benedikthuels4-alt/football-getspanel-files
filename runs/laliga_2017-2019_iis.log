@@ -1,0 +1,826 @@
+2026-11-20 16:16:07 | Loaded 2280 rows, 26 teams, periods 1-114
+2026-11-20 16:16:07 | Settings: iis = TRUE, fesis_step = 1
+2026-11-20 16:16:07 | Starting isatpanel ...
+
+IIS block 1 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 2 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 3 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 4 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 5 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 6 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 7 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 8 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 9 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 10 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 11 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 12 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 13 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 14 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 15 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 16 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 17 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 18 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 19 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 20 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 21 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 22 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 23 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 24 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 25 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 26 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 27 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 28 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 29 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 30 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 31 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 32 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 33 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 34 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 35 of 76:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+IIS block 36 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 37 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 38 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 39 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 40 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 41 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 42 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 43 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 44 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 45 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 46 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 47 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 48 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 49 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 50 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 51 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 52 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 53 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 54 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 55 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 56 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 57 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 58 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 59 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 60 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 61 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 62 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 63 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 64 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 65 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 66 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 67 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 68 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 69 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 70 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 71 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 72 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 73 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 74 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+IIS block 75 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+IIS block 76 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+GETS of union of retained IIS variables... 
+1 path(s) to search
+Searching: 1 
+
+UIS1.fesis block 1 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 3 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 10 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 76:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 15 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 21 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 22 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 23 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 24 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 25 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 26 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 27 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 28 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 29 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 30 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 31 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 32 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 33 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 34 of 76:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 35 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 36 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 37 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 38 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 39 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 40 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 41 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 42 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 43 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 44 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 45 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 46 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 47 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 48 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 49 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 50 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 51 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 52 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 53 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 54 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 55 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 56 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 57 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 58 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 59 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 60 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 61 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 62 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 63 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 64 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 65 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 66 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 67 of 76:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 68 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 69 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 70 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 71 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 72 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 73 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 74 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 75 of 76:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 76 of 76:
+4 path(s) to search
+Searching: 1 2 3 4 
+
+GETS of union of retained UIS1.fesis variables... 
+5 path(s) to search
+Searching: 1 2 3 4 5 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 3 regressors
+
+6 path(s) to search
+Searching: 1 2 3 4 5 6 
+2026-11-20 16:39:55 | Finished after 23.8 minutes
+2026-11-20 16:39:55 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\laliga_2017-2019_iis.rds
+
+Date: Fri Nov 20 16:39:55 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 2280 
+Sample: 1 to 2280 
+
+SPECIFIC mean equation:
+
+                             coef std.error   t-stat   p-value    
+home                     0.851527  0.044469  19.1488 < 2.2e-16 ***
+opp_form                -0.501256  0.042865 -11.6937 < 2.2e-16 ***
+idAtléticodeMadrid       0.587086  0.140445   4.1802 3.031e-05 ***
+idCAOsasuna              0.053306  0.201557   0.2645 0.7914445    
+idCDLeganés              0.030330  0.140774   0.2155 0.8294357    
+idCeltadeVigo           -0.114297  0.140778  -0.8119 0.4169425    
+idDeportivoAlavés       -0.945088  0.316988  -2.9815 0.0029013 ** 
+idDeportivodeLaCoruña   -0.052904  0.203697  -0.2597 0.7951070    
+idFCBarcelona            1.708704  0.306634   5.5725 2.831e-08 ***
+idGetafeCF               0.236494  0.140461   1.6837 0.0923871 .  
+idGironaFC               0.055483  0.158629   0.3498 0.7265494    
+idGranadaCF              0.128990  0.201530   0.6401 0.5222068    
+idLevanteUD             -0.415227  0.140848  -2.9481 0.0032327 ** 
+idMálagaCF              -0.480170  0.201587  -2.3819 0.0173090 *  
+idRayoVallecano         -0.268262  0.201256  -1.3329 0.1826936    
+idRCDEspanyolBarcelona  -0.192552  0.140494  -1.3705 0.1706654    
+idRCDMallorca           -0.535313  0.201517  -2.6564 0.0079566 ** 
+idRealBetisBalompié     -0.015521  0.140495  -0.1105 0.9120459    
+idRealMadrid             1.022078  0.140480   7.2756 4.828e-13 ***
+idRealSociedad           0.283974  0.140773   2.0173 0.0437946 *  
+idRealValladolidCF      -0.342560  0.157920  -2.1692 0.0301784 *  
+idSDEibar                0.077582  0.140443   0.5524 0.5807264    
+idSDHuesca              -0.202150  0.201270  -1.0044 0.3153137    
+idSevillaFC              0.525522  0.140770   3.7332 0.0001940 ***
+idUDLasPalmas           -0.776008  0.201611  -3.8490 0.0001221 ***
+idValenciaCF             0.492492  0.157345   3.1300 0.0017717 ** 
+idVillarrealCF           0.255515  0.140845   1.8142 0.0697947 .  
+time1                    0.188854  0.265653   0.7109 0.4772201    
+time2                    0.176859  0.265409   0.6664 0.5052521    
+time3                    0.204428  0.265974   0.7686 0.4422168    
+time4                    0.177694  0.265426   0.6695 0.5032702    
+time5                    0.184377  0.265561   0.6943 0.4875743    
+time6                    0.169340  0.265258   0.6384 0.5232852    
+time7                    0.162656  0.265126   0.6135 0.5396072    
+time8                    0.153228  0.264940   0.5783 0.5630900    
+time9                    0.145530  0.264791   0.5496 0.5826489    
+time10                   0.154302  0.264961   0.5824 0.5603882    
+time11                   0.156808  0.265010   0.5917 0.5541103    
+time12                   0.161821  0.265109   0.6104 0.5416665    
+time13                   0.159315  0.265060   0.6011 0.5478696    
+time14                   0.020106  0.265943   0.0756 0.9397409    
+time15                  -0.121461  0.267265  -0.4545 0.6495455    
+time16                  -0.029443  0.272379  -0.1081 0.9139311    
+time17                   0.029450  0.267123   0.1102 0.9122219    
+time18                   0.216273  0.264107   0.8189 0.4129449    
+time19                   0.151837  0.264107   0.5749 0.5654137    
+time20                   0.167770  0.264505   0.6343 0.5259668    
+time21                   0.100654  0.263506   0.3820 0.7025133    
+time22                   0.284002  0.264639   1.0732 0.2833177    
+time23                   0.218232  0.268974   0.8114 0.4172546    
+time24                   0.185672  0.264192   0.7028 0.4822633    
+time25                   0.161556  0.264058   0.6118 0.5407208    
+time26                   0.159050  0.264009   0.6024 0.5469439    
+time27                   0.164063  0.264107   0.6212 0.5345358    
+time28                   0.154038  0.263912   0.5837 0.5595034    
+time29                   0.169075  0.264206   0.6399 0.5222816    
+time30                   0.156544  0.263960   0.5931 0.5532049    
+time31                   0.163036  0.277519   0.5875 0.5569446    
+time32                   0.166569  0.264156   0.6306 0.5283893    
+time33                   0.169075  0.264206   0.6399 0.5222816    
+time34                   0.263366  0.263203   1.0006 0.3171236    
+time35                   0.150180  0.266053   0.5645 0.5724917    
+time36                   0.093680  0.263506   0.3555 0.7222406    
+time37                   0.164063  0.264107   0.6212 0.5345358    
+time38                  -0.075487  0.269028  -0.2806 0.7790498    
+time39                   0.188311  0.265085   0.7104 0.4775451    
+time40                   0.409742  0.270772   1.5132 0.1303689    
+time41                   0.164289  0.265606   0.6185 0.5362838    
+time42                   0.165809  0.264419   0.6271 0.5306809    
+time43                   0.122551  0.264135   0.4640 0.6427158    
+time44                   0.092620  0.264742   0.3498 0.7264875    
+time45                   0.130033  0.262932   0.4945 0.6209690    
+time46                   0.191052  0.264285   0.7229 0.4698199    
+time47                   0.160870  0.263660   0.6101 0.5418314    
+time48                   0.127283  0.263851   0.4824 0.6295692    
+time49                   0.114194  0.263600   0.4332 0.6649050    
+time50                   0.109182  0.263504   0.4143 0.6786629    
+time51                   0.111688  0.263552   0.4238 0.6717688    
+time52                   0.106676  0.263457   0.4049 0.6855866    
+time53                   0.116701  0.263648   0.4426 0.6580718    
+time54                   0.119207  0.263696   0.4521 0.6512697    
+time55                   0.114194  0.263600   0.4332 0.6649050    
+time56                   0.119207  0.263696   0.4521 0.6512697    
+time57                   0.111688  0.263552   0.4238 0.6717688    
+time58                   0.114194  0.263600   0.4332 0.6649050    
+time59                   0.113483  0.275242   0.4123 0.6801591    
+time60                   0.121713  0.263744   0.4615 0.6444993    
+time61                   0.121713  0.263744   0.4615 0.6444993    
+time62                   0.119207  0.263696   0.4521 0.6512697    
+time63                   0.116701  0.263648   0.4426 0.6580718    
+time64                   0.114194  0.263600   0.4332 0.6649050    
+time65                   0.124220  0.263792   0.4709 0.6377608    
+time66                   0.131738  0.263938   0.4991 0.6177423    
+time67                   0.134245  0.263987   0.5085 0.6111364    
+time68                   0.131738  0.263938   0.4991 0.6177423    
+time69                   0.129232  0.263889   0.4897 0.6243819    
+time70                   0.129232  0.263889   0.4897 0.6243819    
+time71                   0.126726  0.263841   0.4803 0.6310549    
+time72                   0.129232  0.263889   0.4897 0.6243819    
+time73                   0.131738  0.263938   0.4991 0.6177423    
+time74                   0.131738  0.263938   0.4991 0.6177423    
+time75                   0.131738  0.263938   0.4991 0.6177423    
+time76                   0.134245  0.263987   0.5085 0.6111364    
+time77                   0.133120  0.264131   0.5040 0.6143193    
+time78                   0.210556  0.265050   0.7944 0.4270496    
+time79                   0.162937  0.264095   0.6170 0.5373251    
+time80                   0.147899  0.263806   0.5606 0.5751044    
+time81                   0.150406  0.263854   0.5700 0.5687150    
+time82                   0.145393  0.263759   0.5512 0.5815301    
+time83                   0.144558  0.263743   0.5481 0.5836800    
+time84                   0.162221  0.264081   0.6143 0.5390934    
+time85                   0.157298  0.263986   0.5959 0.5513344    
+time86                   0.452586  0.263076   1.7204 0.0855125 .  
+time87                   0.236797  0.269608   0.8783 0.3798796    
+time88                   0.123094  0.263759   0.4667 0.6407690    
+time89                   0.095270  0.264390   0.3603 0.7186291    
+time90                   0.193927  0.264176   0.7341 0.4629795    
+time91                   0.283883  0.264098   1.0749 0.2825347    
+time92                  -0.066143  0.265056  -0.2495 0.8029652    
+time93                   0.276044  0.265388   1.0402 0.2983871    
+time94                   0.167950  0.264193   0.6357 0.5250351    
+time95                   0.167950  0.264193   0.6357 0.5250351    
+time96                   0.160431  0.264047   0.6076 0.5435277    
+time97                   0.147899  0.263806   0.5606 0.5751044    
+time98                   0.160431  0.264047   0.6076 0.5435277    
+time99                   0.150406  0.263854   0.5700 0.5687150    
+time100                  0.090956  0.264691   0.3436 0.7311577    
+time101                  0.368136  0.263116   1.3991 0.1619168    
+time102                 -0.085330  0.263882  -0.3234 0.7464516    
+time103                  0.232873  0.263902   0.8824 0.3776484    
+time104                  0.162937  0.264095   0.6170 0.5373251    
+time105                  0.160431  0.264047   0.6076 0.5435277    
+time106                  0.160431  0.264047   0.6076 0.5435277    
+time107                  0.157925  0.263998   0.5982 0.5497683    
+time108                  0.157925  0.263998   0.5982 0.5497683    
+time109                  0.157925  0.263998   0.5982 0.5497683    
+time110                  0.155418  0.263950   0.5888 0.5560466    
+time111                  0.155418  0.263950   0.5888 0.5560466    
+time112                  0.145393  0.263759   0.5512 0.5815301    
+time113                  0.165443  0.264144   0.6263 0.5311608    
+time114                  0.165443  0.264144   0.6263 0.5311608    
+iis31                    3.647163  1.091998   3.3399 0.0008526 ***
+iis353                  -4.730911  1.090588  -4.3379 1.506e-05 ***
+iis418                   4.841129  1.091601   4.4349 9.682e-06 ***
+iis624                  -4.904754  1.102187  -4.4500 9.030e-06 ***
+iis914                  -3.956043  1.092954  -3.6196 0.0003020 ***
+iis1047                 -3.728585  1.091976  -3.4145 0.0006509 ***
+iis1581                 -4.025241  1.090452  -3.6914 0.0002287 ***
+iis1959                  3.742812  1.092105   3.4272 0.0006216 ***
+iis2197                 -3.927388  1.092069  -3.5963 0.0003302 ***
+fesisDeportivoAlavés.14  2.683911  0.621365   4.3194 1.637e-05 ***
+fesisDeportivoAlavés.18 -2.113190  0.554865  -3.8085 0.0001438 ***
+fesisFCBarcelona.15      2.731094  0.691731   3.9482 8.130e-05 ***
+fesisFCBarcelona.18     -3.446904  0.637673  -5.4054 7.190e-08 ***
+fesisValenciaCF.78      -0.786137  0.218289  -3.6013 0.0003238 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                   Chi-sq df p-value
+Ljung-Box AR(1)   2.42025  1  0.1198
+Ljung-Box ARCH(1) 0.27933  1  0.5971
+                            
+SE of regression     1.05785
+R-squared            0.34613
+Log-lik.(n=2280) -3285.90137
+$impulses
+                                               id time         y    name value
+AthleticBilbao.31.iis31            AthleticBilbao   31  3.158566   iis31     1
+CDLeganés.87.iis353                     CDLeganés   87 -5.366045  iis353     1
+CeltadeVigo.38.iis418                 CeltadeVigo   38  4.249730  iis418     1
+DeportivodeLaCoruña.16.iis624 DeportivodeLaCoruña   16 -6.190116  iis624     1
+GironaFC.40.iis914                       GironaFC   40 -3.591679  iis914     1
+LevanteUD.59.iis1047                    LevanteUD   59 -4.732088 iis1047     1
+RealSociedad.23.iis1581              RealSociedad   23 -4.325044 iis1581     1
+SevillaFC.59.iis1959                    SevillaFC   59  4.732088 iis1959     1
+VillarrealCF.31.iis2197              VillarrealCF   31 -3.158566 iis2197     1
+
+$fesis
+                                       id time                    name
+1.fesisDeportivoAlavés.14 DeportivoAlavés   14 fesisDeportivoAlavés.14
+1.fesisDeportivoAlavés.18 DeportivoAlavés   18 fesisDeportivoAlavés.18
+1.fesisFCBarcelona.15         FCBarcelona   15     fesisFCBarcelona.15
+1.fesisFCBarcelona.18         FCBarcelona   18     fesisFCBarcelona.18
+1.fesisValenciaCF.78           ValenciaCF   78      fesisValenciaCF.78
+
+2026-11-20 16:39:55 | DONE

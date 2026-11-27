@@ -1,0 +1,1301 @@
+2026-11-24 14:11:09 | Loaded 3060 rows, 23 teams, periods 1-170
+2026-11-24 14:11:09 | Settings: iis = TRUE, fesis_step = 1
+2026-11-24 14:11:09 | Starting isatpanel ...
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 1 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 2 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 3 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 4 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 5 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 6 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 7 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 8 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 9 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 10 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 11 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 12 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 13 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 14 of 102:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 15 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 16 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 17 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 18 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 19 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 20 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 21 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 22 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 23 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 24 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 25 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 26 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 27 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 28 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 29 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 30 of 102:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 31 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 32 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 33 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 34 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 35 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 36 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 37 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 38 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 39 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 40 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 41 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 42 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 43 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 44 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 45 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 46 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 47 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 48 of 102:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 49 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 50 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 51 of 102:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 52 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 53 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 54 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 55 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 56 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 57 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 58 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 59 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 60 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 61 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 62 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 63 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 64 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 65 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 66 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 67 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 68 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 69 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 70 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 71 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 72 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 73 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 74 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 75 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 76 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 77 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 78 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 79 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 80 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 81 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 82 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 83 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 84 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 85 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 86 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 87 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 88 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 89 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 90 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 91 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 92 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 93 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 94 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 95 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 96 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 97 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 98 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 99 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 100 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 101 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 102 of 102:
+27 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 
+
+GETS of union of retained IIS variables... 
+
+UIS1.fesis block 1 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 3 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 10 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 15 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 21 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 22 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 23 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 24 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 25 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 26 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 27 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 28 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 29 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 30 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 31 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 32 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 33 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 34 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 35 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 36 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 37 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 38 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 39 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 40 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 41 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 42 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 43 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 44 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 45 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 46 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 47 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 48 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 49 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 50 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 51 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 52 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 53 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 54 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 55 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 56 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 57 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 58 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 59 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 60 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 61 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 62 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 63 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 64 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 65 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 66 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 67 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 68 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 69 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 70 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 71 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 72 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 73 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 74 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 75 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 76 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 77 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 78 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 79 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 80 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 81 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 82 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 83 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 84 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 85 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 86 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 87 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 88 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 89 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 90 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 91 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 92 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 93 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 94 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 95 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 96 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 97 of 102:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 98 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 99 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 100 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 101 of 102:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 102 of 102:
+4 path(s) to search
+Searching: 1 2 3 4 
+
+GETS of union of retained UIS1.fesis variables... 
+7 path(s) to search
+Searching: 1 2 3 4 5 6 7 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 4 regressors
+
+12 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 
+2026-11-24 15:20:28 | Finished after 69.3 minutes
+2026-11-24 15:20:28 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\bundesliga_2014-2018_iis.rds
+
+Date: Tue Nov 24 15:20:28 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 3060 
+Sample: 1 to 3060 
+
+SPECIFIC mean equation:
+
+                                coef  std.error   t-stat   p-value    
+home                       0.7874207  0.0420891  18.7084 < 2.2e-16 ***
+opp_form                  -0.6376243  0.0389778 -16.3586 < 2.2e-16 ***
+id1FCNuremberg            -0.4186118  0.2306810  -1.8147 0.0696783 .  
+id1FSVMainz05              0.0253296  0.1341825   0.1888 0.8502867    
+idBayer04Leverkusen        0.6283832  0.1343696   4.6765 3.053e-06 ***
+idBayernMunich             1.6350649  0.1360315  12.0197 < 2.2e-16 ***
+idBorussiaDortmund         1.1401578  0.1347729   8.4598 < 2.2e-16 ***
+idBorussiaMönchengladbach  0.3974849  0.1343335   2.9589 0.0031124 ** 
+idEintrachtFrankfurt       0.1687696  0.1343763   1.2559 0.2092378    
+idFCAugsburg               0.0051066  0.1364011   0.0374 0.9701383    
+idFCIngolstadt04           0.1315221  0.1742909   0.7546 0.4505438    
+idFCSchalke04              0.2507514  0.1343725   1.8661 0.0621311 .  
+idFortunaDüsseldorf       -0.2036897  0.2306456  -0.8831 0.3772413    
+idHamburgerSV             -0.3212019  0.1408801  -2.2800 0.0226832 *  
+idHannover96              -0.2920893  0.1500924  -1.9461 0.0517453 .  
+idHerthaBSC               -0.0680049  0.1341775  -0.5068 0.6123150    
+idRBLeipzig                0.7588721  0.1549921   4.8962 1.032e-06 ***
+idSCFreiburg              -0.1234836  0.1423961  -0.8672 0.3859143    
+idSCPaderborn07           -0.3333248  0.2269005  -1.4690 0.1419336    
+idSVDarmstadt98           -0.4591535  0.1742725  -2.6347 0.0084671 ** 
+idSVWerderBremen          -0.0144802  0.1341774  -0.1079 0.9140680    
+idTSG1899Hoffenheim       -0.1348435  0.1734814  -0.7773 0.4370585    
+idVfBStuttgart            -0.0879471  0.1420572  -0.6191 0.5359023    
+idVfLWolfsburg             0.6878779  0.1845180   3.7280 0.0001968 ***
+time1                      0.2873595  0.2963996   0.9695 0.3323778    
+time2                      0.2230567  0.2957150   0.7543 0.4507335    
+time3                      0.2053449  0.2955353   0.6948 0.4872224    
+time4                      0.2230567  0.2957150   0.7543 0.4507335    
+time5                      0.2230567  0.2957150   0.7543 0.4507335    
+time6                      0.2301414  0.2957879   0.7781 0.4365968    
+time7                      0.2407685  0.2958985   0.8137 0.4158927    
+time8                      0.2432988  0.2959250   0.8222 0.4110525    
+time9                      0.2496244  0.2959917   0.8433 0.3991038    
+time10                     0.2584803  0.2960859   0.8730 0.3827415    
+time11                     0.2691074  0.2962001   0.9085 0.3636738    
+time12                     0.2797344  0.2963158   0.9440 0.3452283    
+time13                     0.2903615  0.2964328   0.9795 0.3274068    
+time14                     0.3009886  0.2965512   1.0150 0.3102094    
+time15                     0.3116156  0.2966710   1.0504 0.2936349    
+time16                     0.3045309  0.2965910   1.0268 0.3046155    
+time17                     0.3009886  0.2965512   1.0150 0.3102094    
+time18                     0.2974462  0.2965116   1.0032 0.3158726    
+time19                     0.3009886  0.2965512   1.0150 0.3102094    
+time20                     0.2903615  0.2964328   0.9795 0.3274068    
+time21                     0.2832768  0.2963546   0.9559 0.3392184    
+time22                     0.2868191  0.2963936   0.9677 0.3332779    
+time23                     0.5355294  0.3036880   1.7634 0.0779367 .  
+time24                     0.2726497  0.2962385   0.9204 0.3574561    
+time25                     0.2655650  0.2961619   0.8967 0.3699607    
+time26                     0.2761921  0.2962771   0.9322 0.3513075    
+time27                     0.2761921  0.2962771   0.9322 0.3513075    
+time28                     0.2797344  0.2963158   0.9440 0.3452283    
+time29                     0.2761921  0.2962771   0.9322 0.3513075    
+time30                     0.2797344  0.2963158   0.9440 0.3452283    
+time31                     0.2761921  0.2962771   0.9322 0.3513075    
+time32                     0.2655650  0.2961619   0.8967 0.3699607    
+time33                     0.2761921  0.2962771   0.9322 0.3513075    
+time34                     0.2761921  0.2962771   0.9322 0.3513075    
+time35                     0.3029248  0.2965515   1.0215 0.3071084    
+time36                     0.0999176  0.3036714   0.3290 0.7421558    
+time37                     0.2902697  0.2964093   0.9793 0.3275213    
+time38                     0.3115239  0.2966493   1.0501 0.2937419    
+time39                     0.3239221  0.2967919   1.0914 0.2751839    
+time40                     0.3186086  0.2967305   1.0737 0.2830344    
+time41                     0.3209701  0.2967577   1.0816 0.2795263    
+time42                     0.3150662  0.2966899   1.0619 0.2883538    
+time43                     0.3079815  0.2966089   1.0383 0.2991989    
+time44                     0.3079815  0.2966089   1.0383 0.2991989    
+time45                     0.3008968  0.2965286   1.0147 0.3103201    
+time46                     0.2902697  0.2964093   0.9793 0.3275213    
+time47                     0.2938121  0.2964489   0.9911 0.3217183    
+time48                     0.2938121  0.2964489   0.9911 0.3217183    
+time49                     0.2831850  0.2963305   0.9556 0.3393356    
+time50                     0.5778462  0.3034390   1.9043 0.0569685 .  
+time51                     0.2725579  0.2962135   0.9201 0.3575773    
+time52                     0.2867274  0.2963698   0.9675 0.3333938    
+time53                     0.2867274  0.2963698   0.9675 0.3333938    
+time54                     0.2796427  0.2962914   0.9438 0.3453469    
+time55                     0.2690156  0.2961748   0.9083 0.3637965    
+time56                     0.2796427  0.2962914   0.9438 0.3453469    
+time57                     0.2796427  0.2962914   0.9438 0.3453469    
+time58                     0.2690156  0.2961748   0.9083 0.3637965    
+time59                     0.3174601  0.2962419   1.0716 0.2839794    
+time60                     0.3103754  0.2961641   1.0480 0.2947345    
+time61                     0.3139177  0.2962029   1.0598 0.2893224    
+time62                     0.3068330  0.2961254   1.0362 0.3002157    
+time63                     0.3068330  0.2961254   1.0362 0.3002157    
+time64                     0.3068330  0.2961254   1.0362 0.3002157    
+time65                     0.3174601  0.2962419   1.0716 0.2839794    
+time66                     0.3174601  0.2962419   1.0716 0.2839794    
+time67                     0.3174601  0.2962419   1.0716 0.2839794    
+time68                     0.3245448  0.2963203   1.0952 0.2734997    
+time69                     0.3098834  0.2968344   1.0440 0.2965921    
+time70                     0.2665885  0.2969033   0.8979 0.3693164    
+time71                     0.2843003  0.2971119   0.9569 0.3387092    
+time72                     0.2783963  0.2970419   0.9372 0.3487201    
+time73                     0.2595038  0.2968209   0.8743 0.3820409    
+time74                     0.2559614  0.2967799   0.8625 0.3885058    
+time75                     0.2488767  0.2966984   0.8388 0.4016404    
+time76                     0.2362254  0.2965545   0.7966 0.4257690    
+time77                     0.2329361  0.2965174   0.7856 0.4321828    
+time78                     0.2252610  0.2964313   0.7599 0.4473714    
+time79                     0.2205378  0.2963787   0.7441 0.4568722    
+time80                     0.2205378  0.2963787   0.7441 0.4568722    
+time81                     0.2134531  0.2963002   0.7204 0.4713410    
+time82                     0.2099108  0.2962613   0.7085 0.4786725    
+time83                     0.2134531  0.2963002   0.7204 0.4713410    
+time84                     0.4696711  0.3033115   1.5485 0.1216183    
+time85                     0.2099108  0.2962613   0.7085 0.4786725    
+time86                     0.2169955  0.2963394   0.7323 0.4640741    
+time87                     0.2169955  0.2963394   0.7323 0.4640741    
+time88                     0.2205378  0.2963787   0.7441 0.4568722    
+time89                     0.2240802  0.2964181   0.7560 0.4497357    
+time90                     0.2373213  0.3115373   0.7618 0.4462574    
+time91                     0.4598017  0.3036866   1.5141 0.1301198    
+time92                     0.2311649  0.2964974   0.7797 0.4356602    
+time93                     0.2276226  0.2964577   0.7678 0.4426649    
+time94                     0.2311649  0.2964974   0.7797 0.4356602    
+time95                     0.2311649  0.2964974   0.7797 0.4356602    
+time96                     0.2382496  0.2965774   0.8033 0.4218507    
+time97                     0.2382496  0.2965774   0.8033 0.4218507    
+time98                     0.2382496  0.2965774   0.8033 0.4218507    
+time99                     0.2276226  0.2964577   0.7678 0.4426649    
+time100                    0.2311649  0.2964974   0.7797 0.4356602    
+time101                    0.2240802  0.2964181   0.7560 0.4497357    
+time102                    0.2134531  0.2963002   0.7204 0.4713410    
+time103                    0.1773986  0.2958460   0.5996 0.5487994    
+time104                    0.1703139  0.2957713   0.5758 0.5647757    
+time105                    0.1809409  0.2958836   0.6115 0.5408991    
+time106                    0.1809409  0.2958836   0.6115 0.5408991    
+time107                    0.1844833  0.2959213   0.6234 0.5330583    
+time108                    0.1880257  0.2959592   0.6353 0.5252776    
+time109                    0.1844833  0.2959213   0.6234 0.5330583    
+time110                    0.1880257  0.2959592   0.6353 0.5252776    
+time111                    0.1951104  0.2960355   0.6591 0.5098991    
+time112                    0.1915680  0.2959973   0.6472 0.5175577    
+time113                    0.2057374  0.2961510   0.6947 0.4872971    
+time114                    0.1986527  0.2960738   0.6710 0.5023024    
+time115                    0.1986527  0.2960738   0.6710 0.5023024    
+time116                    0.2021951  0.2961123   0.6828 0.4947682    
+time117                    0.1986527  0.2960738   0.6710 0.5023024    
+time118                    0.1915680  0.2959973   0.6472 0.5175577    
+time119                    0.2021951  0.2961123   0.6828 0.4947682    
+time120                    0.2021951  0.2961123   0.6828 0.4947682    
+time121                    0.1986527  0.2960738   0.6710 0.5023024    
+time122                    0.2057374  0.2961510   0.6947 0.4872971    
+time123                    0.1986527  0.2960738   0.6710 0.5023024    
+time124                    0.1951104  0.2960355   0.6591 0.5098991    
+time125                    0.2021951  0.2961123   0.6828 0.4947682    
+time126                    0.2057374  0.2961510   0.6947 0.4872971    
+time127                    0.2021951  0.2961123   0.6828 0.4947682    
+time128                    0.2057374  0.2961510   0.6947 0.4872971    
+time129                    0.2021951  0.2961123   0.6828 0.4947682    
+time130                    0.4406537  0.3031603   1.4535 0.1461857    
+time131                    0.2092798  0.2961898   0.7066 0.4798894    
+time132                    0.2092798  0.2961898   0.7066 0.4798894    
+time133                    0.2128222  0.2962288   0.7184 0.4725458    
+time134                    0.2234492  0.2963466   0.7540 0.4509036    
+time135                    0.2128222  0.2962288   0.7184 0.4725458    
+time136                    0.2128222  0.2962288   0.7184 0.4725458    
+time137                    0.2740862  0.2993000   0.9158 0.3598715    
+time138                    0.1870416  0.2983401   0.6269 0.5307481    
+time139                    0.2082958  0.2985660   0.6977 0.4854504    
+time140                    0.2330923  0.2988365   0.7800 0.4354560    
+time141                    0.2437194  0.2989547   0.8152 0.4150039    
+time142                    0.2401770  0.2989151   0.8035 0.4217553    
+time143                    0.2425386  0.2989415   0.8113 0.4172470    
+time144                    0.2917628  0.2994406   0.9744 0.3299606    
+time145                    0.2941665  0.2994677   0.9823 0.3260363    
+time146                    0.2810795  0.2993210   0.9391 0.3477809    
+time147                    0.2791115  0.2992991   0.9326 0.3511310    
+time148                    0.2826539  0.2993385   0.9443 0.3451159    
+time149                    0.2861962  0.2993781   0.9560 0.3391688    
+time150                    0.2897386  0.2994178   0.9677 0.3332896    
+time151                    0.2932809  0.2994577   0.9794 0.3274785    
+time152                    0.2932809  0.2994577   0.9794 0.3274785    
+time153                    0.2826539  0.2993385   0.9443 0.3451159    
+time154                    0.2861962  0.2993781   0.9560 0.3391688    
+time155                    0.2968233  0.2994977   0.9911 0.3217353    
+time156                    0.3003657  0.2995379   1.0028 0.3160600    
+time157                    0.2932809  0.2994577   0.9794 0.3274785    
+time158                    0.3512826  0.3000954   1.1706 0.2418695    
+time159                    0.3477403  0.3000560   1.1589 0.2465867    
+time160                    0.5645415  0.3079207   1.8334 0.0668474 .  
+time161                    0.2689015  0.3009581   0.8935 0.3716729    
+time162                    0.2724439  0.3009972   0.9051 0.3654690    
+time163                    0.2795286  0.3010760   0.9284 0.3532621    
+time164                    0.2795286  0.3010760   0.9284 0.3532621    
+time165                    0.2724439  0.3009972   0.9051 0.3654690    
+time166                    0.2759862  0.3010365   0.9168 0.3593320    
+time167                    0.2830710  0.3011156   0.9401 0.3472592    
+time168                    0.2866133  0.3011554   0.9517 0.3413235    
+time169                    0.2830710  0.3011156   0.9401 0.3472592    
+time170                    0.2830710  0.3011156   0.9401 0.3472592    
+iis405                    -4.6680721  1.1992035  -3.8926 0.0001014 ***
+iis635                     4.2552503  1.2010179   3.5430 0.0004019 ***
+iis889                    -5.3676643  1.1994938  -4.4749 7.943e-06 ***
+iis1507                   -4.6756853  1.2019222  -3.8902 0.0001025 ***
+iis1607                    4.3383513  1.2012825   3.6114 0.0003098 ***
+iis1616                   -4.6404536  1.2021449  -3.8601 0.0001158 ***
+iis1623                   -4.1154618  1.1993374  -3.4314 0.0006089 ***
+iis2327                   -4.1009668  1.2001495  -3.4170 0.0006419 ***
+iis2868                   -5.3852816  1.2008831  -4.4844 7.600e-06 ***
+fesisBayernMunich.160      1.4828598  0.3742841   3.9619 7.619e-05 ***
+fesisFCAugsburg.158       -1.2353177  0.3465785  -3.5643 0.0003708 ***
+fesisHannover96.144       -0.8921085  0.2586603  -3.4490 0.0005709 ***
+fesisTSG1899Hoffenheim.70  0.7929380  0.1875985   4.2268 2.445e-05 ***
+fesisVfLWolfsburg.59      -0.6807139  0.1941865  -3.5055 0.0004628 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                   Chi-sq df   p-value    
+Ljung-Box AR(1)   12.7494  1 0.0003561 ***
+Ljung-Box ARCH(1)  8.2577  1 0.0040579 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+                            
+SE of regression     1.16165
+R-squared            0.33846
+Log-lik.(n=3060) -4696.47909
+$impulses
+                                                         id time         y
+FCSchalke04.23.iis405                           FCSchalke04   23 -4.774465
+BorussiaDortmund.36.iis635                 BorussiaDortmund   36  3.582453
+EintrachtFrankfurt.50.iis889             EintrachtFrankfurt   50 -5.896297
+RBLeipzig.84.iis1507                              RBLeipzig   84 -4.786153
+BorussiaDortmund.90.iis1607                BorussiaDortmund   90  4.759394
+SCFreiburg.90.iis1616                            SCFreiburg   90 -4.759394
+Bayer04Leverkusen.91.iis1623              Bayer04Leverkusen   91 -4.238763
+BorussiaDortmund.130.iis2327               BorussiaDortmund  130 -4.114216
+BorussiaMönchengladbach.160.iis2868 BorussiaMönchengladbach  160 -5.357420
+                                       name value
+FCSchalke04.23.iis405                iis405     1
+BorussiaDortmund.36.iis635           iis635     1
+EintrachtFrankfurt.50.iis889         iis889     1
+RBLeipzig.84.iis1507                iis1507     1
+BorussiaDortmund.90.iis1607         iis1607     1
+SCFreiburg.90.iis1616               iis1616     1
+Bayer04Leverkusen.91.iis1623        iis1623     1
+BorussiaDortmund.130.iis2327        iis2327     1
+BorussiaMönchengladbach.160.iis2868 iis2868     1
+
+$fesis
+                                           id time                      name
+1.fesisBayernMunich.160          BayernMunich  160     fesisBayernMunich.160
+1.fesisFCAugsburg.158              FCAugsburg  158       fesisFCAugsburg.158
+1.fesisHannover96.144              Hannover96  144       fesisHannover96.144
+1.fesisTSG1899Hoffenheim.70 TSG1899Hoffenheim   70 fesisTSG1899Hoffenheim.70
+1.fesisVfLWolfsburg.59           VfLWolfsburg   59      fesisVfLWolfsburg.59
+
+2026-11-24 15:20:28 | DONE

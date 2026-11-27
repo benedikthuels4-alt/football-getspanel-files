@@ -1,0 +1,176 @@
+2026-11-20 16:48:25 | Loaded 612 rows, 18 teams, periods 1-34
+2026-11-20 16:48:25 | Settings: iis = FALSE, fesis_step = 1
+2026-11-20 16:48:25 | Starting isatpanel ...
+
+UIS1.fesis block 1 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 3 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 20:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 10 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 15 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 20:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 20:
+24 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+
+GETS of union of retained UIS1.fesis variables... 
+
+GETS of union of ALL retained variables...
+2026-11-20 16:48:44 | Finished after 0.3 minutes
+2026-11-20 16:48:44 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\bundesliga_2021.rds
+
+Date: Fri Nov 20 16:48:44 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 612 
+Sample: 1 to 612 
+
+SPECIFIC mean equation:
+
+                                     coef std.error  t-stat   p-value    
+home                             0.680820  0.105731  6.4392 2.596e-10 ***
+opp_form                        -0.807536  0.102031 -7.9146 1.347e-14 ***
+id1FCUnionBerlin                 0.488235  0.316642  1.5419 0.1236624    
+id1FSVMainz05                    0.246028  0.316665  0.7769 0.4375266    
+idArminiaBielefeld              -1.202798  0.316650 -3.7985 0.0001616 ***
+idBayer04Leverkusen              0.681361  0.316663  2.1517 0.0318510 *  
+idBayernMunich                   1.775851  0.316702  5.6073 3.238e-08 ***
+idBorussiaDortmund               0.562212  0.316641  1.7756 0.0763527 .  
+idBorussiaMönchengladbach        0.238965  0.384335  0.6218 0.5343526    
+idEintrachtFrankfurt            -0.298709  0.316707 -0.9432 0.3460020    
+idFCAugsburg                    -0.702338  0.316681 -2.2178 0.0269704 *  
+idHerthaBSC                     -0.643938  0.316708 -2.0332 0.0425036 *  
+idRBLeipzig                      0.717535  0.316646  2.2661 0.0238312 *  
+idSCFreiburg                     0.337973  0.316730  1.0671 0.2864026    
+idSpVggGreutherFürth            -0.806371  0.316701 -2.5462 0.0111597 *  
+idTSG1899Hoffenheim              0.140357  0.316686  0.4432 0.6577886    
+idVfBStuttgart                  -0.219867  0.316649 -0.6944 0.4877482    
+idVfLBochum                     -0.330904  0.316678 -1.0449 0.2965118    
+idVfLWolfsburg                  -0.087338  0.316642 -0.2758 0.7827842    
+time1                            0.828156  0.409352  2.0231 0.0435412 *  
+time2                            0.695485  0.403503  1.7236 0.0853321 .  
+time3                            0.758293  0.406197  1.8668 0.0624529 .  
+time4                            0.732871  0.405090  1.8092 0.0709659 .  
+time5                            0.731375  0.405026  1.8058 0.0714970 .  
+time6                            0.708944  0.404069  1.7545 0.0798927 .  
+time7                            0.692494  0.403379  1.7167 0.0865836 .  
+time8                            0.714071  0.404286  1.7663 0.0779013 .  
+time9                            0.708944  0.404069  1.7545 0.0798927 .  
+time10                           0.732372  0.405069  1.8080 0.0711425 .  
+time11                           0.722403  0.404641  1.7853 0.0747577 .  
+time12                           0.722403  0.404641  1.7853 0.0747577 .  
+time13                           0.726889  0.404833  1.7955 0.0731114 .  
+time14                           0.726889  0.404833  1.7955 0.0731114 .  
+time15                           0.731375  0.405026  1.8058 0.0714970 .  
+time16                           0.744834  0.405608  1.8363 0.0668401 .  
+time17                           0.740348  0.405413  1.8262 0.0683618 .  
+time18                           0.731375  0.405026  1.8058 0.0714970 .  
+time19                           1.063963  0.411493  2.5856 0.0099735 ** 
+time20                           0.732274  0.405354  1.8065 0.0713793 .  
+time21                           0.732274  0.405354  1.8065 0.0713793 .  
+time22                           0.736760  0.405549  1.8167 0.0698006 .  
+time23                           0.741246  0.405744  1.8269 0.0682526 .  
+time24                           0.741246  0.405744  1.8269 0.0682526 .  
+time25                           0.759695  0.407090  1.8662 0.0625442 .  
+time26                           0.835684  0.402956  2.0739 0.0385487 *  
+time27                           0.710950  0.407131  1.7462 0.0813199 .  
+time28                           0.636226  0.404967  1.5711 0.1167377    
+time29                           0.732274  0.405354  1.8065 0.0713793 .  
+time30                           0.741246  0.405744  1.8269 0.0682526 .  
+time31                           0.736760  0.405549  1.8167 0.0698006 .  
+time32                           0.736760  0.405549  1.8167 0.0698006 .  
+time33                           0.727787  0.405160  1.7963 0.0729894 .  
+time34                           0.723301  0.404967  1.7861 0.0746312 .  
+fesisBorussiaMönchengladbach.19 -5.986571  1.381809 -4.3324 1.750e-05 ***
+fesisBorussiaMönchengladbach.20  5.889645  1.388424  4.2420 2.595e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                      Chi-sq df p-value
+Ljung-Box AR(1)   0.35755233  1  0.5499
+Ljung-Box ARCH(1) 0.00026603  1  0.9870
+                            
+SE of regression     1.30553
+R-squared            0.33891
+Log-lik.(n=612)  -1004.05613
+$fesis
+                                                       id time
+1.fesisBorussiaMönchengladbach.19 BorussiaMönchengladbach   19
+1.fesisBorussiaMönchengladbach.20 BorussiaMönchengladbach   20
+                                                             name
+1.fesisBorussiaMönchengladbach.19 fesisBorussiaMönchengladbach.19
+1.fesisBorussiaMönchengladbach.20 fesisBorussiaMönchengladbach.20
+
+2026-11-20 16:48:44 | DONE
