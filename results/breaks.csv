@@ -1,6 +1,95 @@
 run,league,type,team,season,matchday,period
-bundesliga_2023_iis,bundesliga,impulses,1.FSV Mainz 05,2023,25,25
-bundesliga_2023_iis,bundesliga,impulses,VfL Bochum,2023,5,5
-laliga_2023_iis,laliga,impulses,Celta de Vigo,2023,34,34
-pl_2023_iis,pl,fesis,AFC Bournemouth,2023,12,12
-pl_2023_iis,pl,impulses,Newcastle United,2023,20,20
+bundesliga_2014-2023,bundesliga,fesis,1.FC Union Berlin,2020,30,234
+bundesliga_2014-2023,bundesliga,fesis,1.FC Union Berlin,2020,31,235
+bundesliga_2014-2023,bundesliga,fesis,1.FSV Mainz 05,2019,27,197
+bundesliga_2014-2023,bundesliga,fesis,1.FSV Mainz 05,2019,28,198
+bundesliga_2014-2023,bundesliga,fesis,1.FSV Mainz 05,2023,25,331
+bundesliga_2014-2023,bundesliga,fesis,1.FSV Mainz 05,2023,26,332
+bundesliga_2014-2023,bundesliga,fesis,Bayer 04 Leverkusen,2021,19,257
+bundesliga_2014-2023,bundesliga,fesis,Bayer 04 Leverkusen,2021,20,258
+bundesliga_2014-2023,bundesliga,fesis,Bayer 04 Leverkusen,2023,2,308
+bundesliga_2014-2023,bundesliga,fesis,Bayern Munich,2018,24,160
+bundesliga_2014-2023,bundesliga,fesis,Bayern Munich,2018,31,167
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2015,1,35
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2015,6,40
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2019,34,204
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2020,1,205
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2020,30,234
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2020,31,235
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2022,30,302
+bundesliga_2014-2023,bundesliga,fesis,Borussia Dortmund,2022,34,306
+bundesliga_2014-2023,bundesliga,fesis,Borussia Mönchengladbach,2021,19,257
+bundesliga_2014-2023,bundesliga,fesis,Borussia Mönchengladbach,2021,20,258
+bundesliga_2014-2023,bundesliga,fesis,Eintracht Frankfurt,2015,16,50
+bundesliga_2014-2023,bundesliga,fesis,Eintracht Frankfurt,2015,17,51
+bundesliga_2014-2023,bundesliga,fesis,FC Schalke 04,2019,10,180
+bundesliga_2014-2023,bundesliga,fesis,RB Leipzig,2016,16,84
+bundesliga_2014-2023,bundesliga,fesis,RB Leipzig,2016,17,85
+bundesliga_2014-2023,bundesliga,fesis,RB Leipzig,2018,5,141
+bundesliga_2014-2023,bundesliga,fesis,SV Darmstadt 98,2023,24,330
+bundesliga_2014-2023,bundesliga,fesis,TSG 1899 Hoffenheim,2019,32,202
+bundesliga_2014-2023,bundesliga,fesis,TSG 1899 Hoffenheim,2020,1,205
+bundesliga_2014-2023,bundesliga,fesis,VfB Stuttgart,2022,26,298
+bundesliga_2014-2023,bundesliga,fesis,VfL Bochum,2023,5,311
+bundesliga_2014-2023,bundesliga,fesis,VfL Bochum,2023,6,312
+laliga_2014-2023,laliga,fesis,Athletic Bilbao,2020,22,250
+laliga_2014-2023,laliga,fesis,Celta de Vigo,2014,31,31
+laliga_2014-2023,laliga,fesis,Celta de Vigo,2014,32,32
+laliga_2014-2023,laliga,fesis,Celta de Vigo,2017,38,152
+laliga_2014-2023,laliga,fesis,Celta de Vigo,2018,1,153
+laliga_2014-2023,laliga,fesis,Córdoba CF,2014,35,35
+laliga_2014-2023,laliga,fesis,Deportivo de La Coruña,2017,16,130
+laliga_2014-2023,laliga,fesis,Deportivo de La Coruña,2017,17,131
+laliga_2014-2023,laliga,fesis,FC Barcelona,2017,15,129
+laliga_2014-2023,laliga,fesis,FC Barcelona,2017,18,132
+laliga_2014-2023,laliga,fesis,FC Barcelona,2021,26,292
+laliga_2014-2023,laliga,fesis,FC Barcelona,2021,29,295
+laliga_2014-2023,laliga,fesis,FC Barcelona,2022,2,306
+laliga_2014-2023,laliga,fesis,FC Barcelona,2022,14,318
+laliga_2014-2023,laliga,fesis,Getafe CF,2015,34,72
+laliga_2014-2023,laliga,fesis,Granada CF,2014,29,29
+laliga_2014-2023,laliga,fesis,Granada CF,2014,30,30
+laliga_2014-2023,laliga,fesis,Granada CF,2016,26,102
+laliga_2014-2023,laliga,fesis,Granada CF,2016,38,114
+laliga_2014-2023,laliga,fesis,Rayo Vallecano,2014,31,31
+laliga_2014-2023,laliga,fesis,Rayo Vallecano,2014,32,32
+laliga_2014-2023,laliga,fesis,Real Betis Balompié,2020,9,237
+laliga_2014-2023,laliga,fesis,Real Betis Balompié,2020,12,240
+laliga_2014-2023,laliga,fesis,Real Betis Balompié,2021,30,296
+laliga_2014-2023,laliga,fesis,Real Betis Balompié,2021,31,297
+laliga_2014-2023,laliga,fesis,Real Madrid,2018,13,165
+laliga_2014-2023,laliga,fesis,Real Madrid,2018,19,171
+laliga_2014-2023,laliga,fesis,Real Sociedad,2020,20,248
+laliga_2014-2023,laliga,fesis,Real Sociedad,2020,27,255
+laliga_2014-2023,laliga,fesis,Real Sociedad,2020,32,260
+laliga_2014-2023,laliga,fesis,SD Eibar,2014,38,38
+laliga_2014-2023,laliga,fesis,Sevilla FC,2021,15,281
+laliga_2014-2023,laliga,fesis,Valencia CF,2018,35,187
+laliga_2014-2023,laliga,fesis,Villarreal CF,2021,15,281
+laliga_2014-2023,laliga,fesis,Villarreal CF,2021,21,287
+pl_2014-2023,pl,fesis,AFC Bournemouth,2023,12,354
+pl_2014-2023,pl,fesis,Arsenal FC,2016,9,85
+pl_2014-2023,pl,fesis,Arsenal FC,2021,2,268
+pl_2014-2023,pl,fesis,Arsenal FC,2021,4,270
+pl_2014-2023,pl,fesis,Aston Villa,2019,29,219
+pl_2014-2023,pl,fesis,Brighton & Hove Albion,2019,35,225
+pl_2014-2023,pl,fesis,Brighton & Hove Albion,2019,36,226
+pl_2014-2023,pl,fesis,Crystal Palace,2020,14,242
+pl_2014-2023,pl,fesis,Crystal Palace,2020,32,260
+pl_2014-2023,pl,fesis,Liverpool FC,2016,37,113
+pl_2014-2023,pl,fesis,Manchester City,2016,22,98
+pl_2014-2023,pl,fesis,Manchester City,2019,31,221
+pl_2014-2023,pl,fesis,Manchester City,2019,32,222
+pl_2014-2023,pl,fesis,Manchester United,2023,4,346
+pl_2014-2023,pl,fesis,Newcastle United,2022,6,310
+pl_2014-2023,pl,fesis,Newcastle United,2023,12,354
+pl_2014-2023,pl,fesis,Newcastle United,2023,20,362
+pl_2014-2023,pl,fesis,Newcastle United,2023,21,363
+pl_2014-2023,pl,fesis,Sheffield United,2020,22,250
+pl_2014-2023,pl,fesis,Tottenham Hotspur,2015,3,41
+pl_2014-2023,pl,fesis,Tottenham Hotspur,2017,31,145
+pl_2014-2023,pl,fesis,Watford FC,2019,6,196
+pl_2014-2023,pl,fesis,Watford FC,2019,7,197
+pl_2014-2023,pl,fesis,West Ham United,2019,28,218
+pl_2014-2023,pl,fesis,Wolverhampton Wanderers,2020,2,230
+pl_2014-2023,pl,fesis,Wolverhampton Wanderers,2023,36,378

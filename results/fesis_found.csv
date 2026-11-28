@@ -1,4 +1,98 @@
 spec,team,season,matchday,coef,own_manager_name,change_inseas,to_change
+fesis_10season_noiis,1.FC Union Berlin,2020,30,-5.499331861937659,Urs Fischer,0,
+fesis_10season_noiis,1.FC Union Berlin,2020,31,5.537483668139973,Urs Fischer,0,
+fesis_10season_noiis,1.FSV Mainz 05,2019,27,-5.336613785282843,Achim Beierlorzer,0,15.0
+fesis_10season_noiis,1.FSV Mainz 05,2019,28,5.6273356332993085,Achim Beierlorzer,0,16.0
+fesis_10season_noiis,1.FSV Mainz 05,2023,25,-5.152310981453174,Bo Henriksen,0,3.0
+fesis_10season_noiis,1.FSV Mainz 05,2023,26,6.038120223322228,Bo Henriksen,0,4.0
+fesis_10season_noiis,AFC Bournemouth,2023,12,0.9712452938805233,Andoni Iraola,0,
+fesis_10season_noiis,Arsenal FC,2016,9,-0.6374344674791816,Arsène Wenger,0,
+fesis_10season_noiis,Arsenal FC,2021,2,-3.689348458157292,Mikel Arteta,0,-18.0
+fesis_10season_noiis,Arsenal FC,2021,4,4.605454224689604,Mikel Arteta,0,-16.0
+fesis_10season_noiis,Aston Villa,2019,29,0.9405679563864564,Dean Smith,0,
+fesis_10season_noiis,Athletic Bilbao,2020,22,0.41885527260244637,Marcelino,0,4.0
+fesis_10season_noiis,Bayer 04 Leverkusen,2021,19,4.8223622599685845,Gerardo Seoane,0,
+fesis_10season_noiis,Bayer 04 Leverkusen,2021,20,-4.7165770367711355,Gerardo Seoane,0,
+fesis_10season_noiis,Bayer 04 Leverkusen,2023,2,1.2193344984105803,Xabi Alonso,0,
+fesis_10season_noiis,Bayern Munich,2018,24,2.144852876037475,Niko Kovac,0,
+fesis_10season_noiis,Bayern Munich,2018,31,-1.9142945648232692,Niko Kovac,0,
+fesis_10season_noiis,Borussia Dortmund,2015,1,2.5177002746351307,Thomas Tuchel,0,
+fesis_10season_noiis,Borussia Dortmund,2015,6,-2.029475211340874,Thomas Tuchel,0,
+fesis_10season_noiis,Borussia Dortmund,2019,34,-4.991021016652825,Lucien Favre,0,
+fesis_10season_noiis,Borussia Dortmund,2020,1,4.86291406569103,Lucien Favre,0,-11.0
+fesis_10season_noiis,Borussia Dortmund,2020,30,4.942402983853374,Edin Terzic,0,18.0
+fesis_10season_noiis,Borussia Dortmund,2020,31,-5.218625104265626,Edin Terzic,0,19.0
+fesis_10season_noiis,Borussia Dortmund,2022,30,3.2165766241136193,Edin Terzic,0,
+fesis_10season_noiis,Borussia Dortmund,2022,34,-2.986462044115746,Edin Terzic,0,
+fesis_10season_noiis,Borussia Mönchengladbach,2021,19,-5.759620577273568,Adi Hütter,0,
+fesis_10season_noiis,Borussia Mönchengladbach,2021,20,5.37479178190992,Adi Hütter,0,
+fesis_10season_noiis,Brighton & Hove Albion,2019,35,-5.13778988478293,Graham Potter,0,
+fesis_10season_noiis,Brighton & Hove Albion,2019,36,5.9939719254239625,Graham Potter,0,
+fesis_10season_noiis,Celta de Vigo,2014,31,5.225420845520843,Eduardo Berizzo,0,
+fesis_10season_noiis,Celta de Vigo,2014,32,-5.403269140701468,Eduardo Berizzo,0,
+fesis_10season_noiis,Celta de Vigo,2017,38,5.018749180746833,Juan Carlos Unzué,0,
+fesis_10season_noiis,Celta de Vigo,2018,1,-5.0350706834492405,Antonio Mohamed,0,-12.0
+fesis_10season_noiis,Crystal Palace,2020,14,-1.1071566253712068,Roy Hodgson,0,
+fesis_10season_noiis,Crystal Palace,2020,32,1.444466507951153,Roy Hodgson,0,
+fesis_10season_noiis,Córdoba CF,2014,35,-2.372082912143222,José Antonio Romero,0,7.0
+fesis_10season_noiis,Deportivo de La Coruña,2017,16,-4.696557628179513,Cristóbal Parralo,0,6.0
+fesis_10season_noiis,Deportivo de La Coruña,2017,17,4.984852738036429,Cristóbal Parralo,0,-6.0
+fesis_10season_noiis,Eintracht Frankfurt,2015,16,-5.017179896759241,Armin Veh,0,-10.0
+fesis_10season_noiis,Eintracht Frankfurt,2015,17,5.5987747318930925,Armin Veh,0,-9.0
+fesis_10season_noiis,FC Barcelona,2017,15,2.442381538741476,Ernesto Valverde,0,
+fesis_10season_noiis,FC Barcelona,2017,18,-3.3767594061301613,Ernesto Valverde,0,
+fesis_10season_noiis,FC Barcelona,2021,26,3.014125680181362,Xavi,0,13.0
+fesis_10season_noiis,FC Barcelona,2021,29,-3.956862492260004,Xavi,0,16.0
+fesis_10season_noiis,FC Barcelona,2022,2,2.2547882509994395,Xavi,0,
+fesis_10season_noiis,FC Barcelona,2022,14,-1.3619690284808588,Xavi,0,
+fesis_10season_noiis,FC Schalke 04,2019,10,-0.8576850840984115,David Wagner,0,
+fesis_10season_noiis,Getafe CF,2015,34,0.5858942325692937,Juan Esnáider,0,1.0
+fesis_10season_noiis,Granada CF,2014,29,-4.960011340842649,Abel Resino,0,-6.0
+fesis_10season_noiis,Granada CF,2014,30,5.09328085632644,Abel Resino,0,-5.0
+fesis_10season_noiis,Granada CF,2016,26,-1.2649021340142599,Lucas Alcaraz,0,-6.0
+fesis_10season_noiis,Granada CF,2016,38,1.261520964424169,Tony Adams,0,6.0
+fesis_10season_noiis,Liverpool FC,2016,37,0.7687958966428643,Jürgen Klopp,0,
+fesis_10season_noiis,Manchester City,2016,22,0.9046694505657851,Pep Guardiola,0,
+fesis_10season_noiis,Manchester City,2019,31,-4.871356382154014,Pep Guardiola,0,
+fesis_10season_noiis,Manchester City,2019,32,4.788795866421545,Pep Guardiola,0,
+fesis_10season_noiis,Manchester United,2023,4,-0.742113746577727,Erik ten Hag,0,
+fesis_10season_noiis,Newcastle United,2022,6,1.924294007915554,Eddie Howe,0,
+fesis_10season_noiis,Newcastle United,2023,12,-1.5640342251542612,Eddie Howe,0,
+fesis_10season_noiis,Newcastle United,2023,20,-4.887601604392476,Eddie Howe,0,
+fesis_10season_noiis,Newcastle United,2023,21,5.778582453491712,Eddie Howe,0,
+fesis_10season_noiis,RB Leipzig,2016,16,-5.477359725518619,Ralph Hasenhüttl,0,
+fesis_10season_noiis,RB Leipzig,2016,17,4.282144458068671,Ralph Hasenhüttl,0,
+fesis_10season_noiis,RB Leipzig,2018,5,0.838248007232835,Ralf Rangnick,0,
+fesis_10season_noiis,Rayo Vallecano,2014,31,-4.432070320880674,Paco Jémez,0,
+fesis_10season_noiis,Rayo Vallecano,2014,32,4.912457273415351,Paco Jémez,0,
+fesis_10season_noiis,Real Betis Balompié,2020,9,-2.8136204478033244,Manuel Pellegrini,0,
+fesis_10season_noiis,Real Betis Balompié,2020,12,3.2738621474194516,Manuel Pellegrini,0,
+fesis_10season_noiis,Real Betis Balompié,2021,30,4.279561632748111,Manuel Pellegrini,0,
+fesis_10season_noiis,Real Betis Balompié,2021,31,-4.4485745563352515,Manuel Pellegrini,0,
+fesis_10season_noiis,Real Madrid,2018,13,-1.9820093470068816,Santiago Solari,0,2.0
+fesis_10season_noiis,Real Madrid,2018,19,1.636165192797291,Santiago Solari,0,8.0
+fesis_10season_noiis,Real Sociedad,2020,20,1.9448468704376893,Imanol Alguacil,0,
+fesis_10season_noiis,Real Sociedad,2020,27,-3.3840179149157237,Imanol Alguacil,0,
+fesis_10season_noiis,Real Sociedad,2020,32,1.7672157889823679,Imanol Alguacil,0,
+fesis_10season_noiis,SD Eibar,2014,38,0.7033232814074811,Gaizka Garitano,0,
+fesis_10season_noiis,SV Darmstadt 98,2023,24,-1.397950797852633,Torsten Lieberknecht,0,
+fesis_10season_noiis,Sevilla FC,2021,15,-0.7363308607923135,Julen Lopetegui,0,
+fesis_10season_noiis,Sheffield United,2020,22,-0.8811393479552088,Chris Wilder,0,-7.0
+fesis_10season_noiis,TSG 1899 Hoffenheim,2019,32,2.9393514627794817,Marcel Rapp,0,1.0
+fesis_10season_noiis,TSG 1899 Hoffenheim,2020,1,-2.9710552492195714,Sebastian Hoeneß,0,
+fesis_10season_noiis,Tottenham Hotspur,2015,3,1.2755520978542074,Mauricio Pochettino,0,
+fesis_10season_noiis,Tottenham Hotspur,2017,31,-0.5969223605382626,Mauricio Pochettino,0,
+fesis_10season_noiis,Valencia CF,2018,35,-0.43942128318463436,Marcelino,0,
+fesis_10season_noiis,VfB Stuttgart,2022,26,1.3869226164791315,Bruno Labbadia,0,-1.0
+fesis_10season_noiis,VfL Bochum,2023,5,-4.476375101577253,Thomas Letsch,0,-24.0
+fesis_10season_noiis,VfL Bochum,2023,6,4.717329389240864,Thomas Letsch,0,-23.0
+fesis_10season_noiis,Villarreal CF,2021,15,1.9033128551085088,Unai Emery,0,
+fesis_10season_noiis,Villarreal CF,2021,21,-1.914270117292827,Unai Emery,0,
+fesis_10season_noiis,Watford FC,2019,6,-5.065983222797997,Quique Sánchez Flores,0,1.0
+fesis_10season_noiis,Watford FC,2019,7,5.010143331889073,Quique Sánchez Flores,0,2.0
+fesis_10season_noiis,West Ham United,2019,28,0.5977135319775964,David Moyes,0,8.0
+fesis_10season_noiis,Wolverhampton Wanderers,2020,2,-0.7702064411535243,Nuno Espírito Santo,0,
+fesis_10season_noiis,Wolverhampton Wanderers,2023,36,-2.4265131674298814,Gary O'Neil,0,
 fesis_1season_iis,AFC Bournemouth,2015,9,-3.0851403323432627,Eddie Howe,0,
 fesis_1season_iis,AFC Bournemouth,2015,11,3.2984496088768425,Eddie Howe,0,
 fesis_1season_iis,AFC Bournemouth,2023,12,1.6842807197136926,Andoni Iraola,0,
@@ -1146,6 +1240,53 @@ fesis_8season_noiis,Tottenham Hotspur,2021,15,1.3627419466837865,Antonio Conte,0
 fesis_8season_noiis,Valencia CF,2019,2,-0.5326784208232658,Marcelino,0,-2.0
 fesis_8season_noiis,West Ham United,2019,28,0.9105905582682259,David Moyes,0,8.0
 fesis_8season_noiis,Wolverhampton Wanderers,2020,2,-0.6429430517929003,Nuno Espírito Santo,0,
+fesis_9season_iis,Arsenal FC,2016,9,-0.6662704072846709,Arsène Wenger,0,
+fesis_9season_iis,Arsenal FC,2021,2,-3.6912168082309944,Mikel Arteta,0,-18.0
+fesis_9season_iis,Arsenal FC,2021,4,4.439466656201098,Mikel Arteta,0,-16.0
+fesis_9season_iis,Aston Villa,2019,29,0.8933886583567753,Dean Smith,0,
+fesis_9season_iis,Borussia Dortmund,2016,22,3.676867933240538,Thomas Tuchel,0,
+fesis_9season_iis,Borussia Dortmund,2016,24,-3.976607755304151,Thomas Tuchel,0,
+fesis_9season_iis,Borussia Dortmund,2022,30,2.619261899262195,Edin Terzic,0,
+fesis_9season_iis,Brighton & Hove Albion,2019,35,0.6242048374137648,Graham Potter,0,
+fesis_9season_iis,Brighton & Hove Albion,2021,35,0.8705079611251454,Graham Potter,0,12.0
+fesis_9season_iis,Crystal Palace,2020,14,-1.14997452185047,Roy Hodgson,0,
+fesis_9season_iis,Crystal Palace,2020,32,1.526365871312364,Roy Hodgson,0,
+fesis_9season_iis,Everton FC,2018,31,1.4985168549107206,Marco Silva,0,
+fesis_9season_iis,Everton FC,2019,2,-1.4151597619112204,Marco Silva,0,-14.0
+fesis_9season_iis,FC Augsburg,2018,21,-0.5805744134427389,Manuel Baum,0,-8.0
+fesis_9season_iis,FC Barcelona,2017,15,2.4181663801695312,Ernesto Valverde,0,
+fesis_9season_iis,FC Barcelona,2017,18,-3.390137869477823,Ernesto Valverde,0,
+fesis_9season_iis,FC Barcelona,2021,26,3.0313626820367303,Xavi,0,13.0
+fesis_9season_iis,FC Barcelona,2021,29,-3.9875560192836343,Xavi,0,16.0
+fesis_9season_iis,FC Barcelona,2022,2,2.2539772852380606,Xavi,0,
+fesis_9season_iis,FC Barcelona,2022,14,-1.4609813581525355,Xavi,0,
+fesis_9season_iis,FC Schalke 04,2019,10,-0.9562495878938043,David Wagner,0,
+fesis_9season_iis,Getafe CF,2015,34,0.5264526722077675,Juan Esnáider,0,1.0
+fesis_9season_iis,Liverpool FC,2017,2,0.7049502695468634,Jürgen Klopp,0,
+fesis_9season_iis,Manchester City,2016,22,0.8582323086841124,Pep Guardiola,0,
+fesis_9season_iis,Newcastle United,2021,37,1.7067602527655146,Eddie Howe,0,25.0
+fesis_9season_iis,RB Leipzig,2016,16,-1.2044187809707634,Ralph Hasenhüttl,0,
+fesis_9season_iis,RB Leipzig,2018,5,0.8336640131847877,Ralf Rangnick,0,
+fesis_9season_iis,Real Betis Balompié,2020,9,-2.824844727114991,Manuel Pellegrini,0,
+fesis_9season_iis,Real Betis Balompié,2020,12,3.2091692299000276,Manuel Pellegrini,0,
+fesis_9season_iis,Real Madrid,2018,3,-0.4686459706173673,Julen Lopetegui,0,-8.0
+fesis_9season_iis,Real Sociedad,2020,20,1.8681381660854628,Imanol Alguacil,0,
+fesis_9season_iis,Real Sociedad,2020,27,-3.357922953499896,Imanol Alguacil,0,
+fesis_9season_iis,Real Sociedad,2020,32,1.9619175898341068,Imanol Alguacil,0,
+fesis_9season_iis,SD Eibar,2014,38,0.6699436973635282,Gaizka Garitano,0,
+fesis_9season_iis,Sevilla FC,2021,15,-0.6382308034996702,Julen Lopetegui,0,
+fesis_9season_iis,Sheffield United,2020,22,-1.197427336554363,Chris Wilder,0,-7.0
+fesis_9season_iis,Southampton FC,2016,18,-0.4888954592236006,Claude Puel,0,
+fesis_9season_iis,TSG 1899 Hoffenheim,2016,2,0.6359417537621164,Julian Nagelsmann,0,
+fesis_9season_iis,TSG 1899 Hoffenheim,2019,32,2.6377233016092365,Marcel Rapp,0,1.0
+fesis_9season_iis,TSG 1899 Hoffenheim,2020,1,-2.943436878012673,Sebastian Hoeneß,0,
+fesis_9season_iis,Tottenham Hotspur,2015,3,1.24315900643553,Mauricio Pochettino,0,
+fesis_9season_iis,Tottenham Hotspur,2017,29,-0.5872721320717466,Mauricio Pochettino,0,
+fesis_9season_iis,Valencia CF,2018,33,-0.47674514852819083,Marcelino,0,
+fesis_9season_iis,Villarreal CF,2021,15,1.4498135533347942,Unai Emery,0,
+fesis_9season_iis,Villarreal CF,2021,27,-1.3519944969497895,Unai Emery,0,
+fesis_9season_iis,West Ham United,2019,28,0.774162406819206,David Moyes,0,8.0
+fesis_9season_iis,Wolverhampton Wanderers,2020,3,-0.7675448737242542,Nuno Espírito Santo,0,
 fesis_9season_noiis,1.FC Union Berlin,2020,30,-5.496117851128807,Urs Fischer,0,
 fesis_9season_noiis,1.FC Union Berlin,2020,31,5.623042099679611,Urs Fischer,0,
 fesis_9season_noiis,1.FSV Mainz 05,2019,27,-5.357266581792914,Achim Beierlorzer,0,15.0

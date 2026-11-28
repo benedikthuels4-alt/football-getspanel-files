@@ -1,0 +1,1545 @@
+2026-11-28 08:38:07 | Loaded 7600 rows, 34 teams, periods 1-380
+2026-11-28 08:38:07 | Settings: iis = FALSE, fesis_step = 1
+2026-11-28 08:38:07 | Starting isatpanel ...
+
+UIS1.fesis block 1 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 3 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 10 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 15 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 252:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 21 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 22 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 23 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 24 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 25 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 26 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 27 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 28 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 29 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 30 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 31 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 32 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 33 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 34 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 35 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 36 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 37 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 38 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 39 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 40 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 41 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 42 of 252:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 43 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 44 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 45 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 46 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 47 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 48 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 49 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 50 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 51 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 52 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 53 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 54 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 55 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 56 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 57 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 58 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 59 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 60 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 61 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 62 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 63 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 64 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 65 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 66 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 67 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 68 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 69 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 70 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 71 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 72 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 73 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 74 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 75 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 76 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 77 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 78 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 79 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 80 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 81 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 82 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 83 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 84 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 85 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 86 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 87 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 88 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 89 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 90 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 91 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 92 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 93 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 94 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 95 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 96 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 97 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 98 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 99 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 100 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 101 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 102 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 103 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 104 of 252:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 105 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 106 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 107 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 108 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 109 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 110 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 111 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 112 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 113 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 114 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 115 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 116 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 117 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 118 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 119 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 120 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 121 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 122 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 123 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 124 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 125 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 126 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 127 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 128 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 129 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 130 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 131 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 132 of 252:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 133 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 134 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 135 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 136 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 137 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 138 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 139 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 140 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 141 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 142 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 143 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 144 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 145 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 146 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 147 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 148 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 149 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 150 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 151 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 152 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 153 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 154 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 155 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 156 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 157 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 158 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 159 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 160 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 161 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 162 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 163 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 164 of 252:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 165 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 166 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 167 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 168 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 169 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 170 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 171 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 172 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 173 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 174 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 175 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 176 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 177 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 178 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 179 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 180 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 181 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 182 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 183 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 184 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 185 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 186 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 187 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 188 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 189 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 190 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 191 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 192 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 193 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 194 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 195 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 196 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 197 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 198 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 199 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 200 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 201 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 202 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 203 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 204 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 205 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 206 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 207 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 208 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 209 of 252:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 210 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 211 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 212 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 213 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 214 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 215 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 216 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 217 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 218 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 219 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 220 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 221 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 222 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 223 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 224 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 225 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 226 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 227 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 228 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 229 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 230 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 231 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 232 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 233 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 234 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 235 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 236 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 237 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 238 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 239 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 240 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 241 of 252:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 242 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 243 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 244 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 245 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 246 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 247 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 248 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 249 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 250 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 251 of 252:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 252 of 252:
+23 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 
+
+GETS of union of retained UIS1.fesis variables... 
+56 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 
+
+GETS of union of ALL retained variables...
+Warning message:
+In asMethod(object) :
+  sparse->dense coercion: allocating vector of size 1.2 GiB
+2026-11-28 23:57:26 | Finished after 919.3 minutes
+2026-11-28 23:57:28 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\pl_2014-2023.rds
+
+Date: Sat Nov 28 23:57:25 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 7600 
+Sample: 1 to 7600 
+
+SPECIFIC mean equation:
+
+                                       coef   std.error   t-stat   p-value    
+home                             0.63865851  0.02687252  23.7662 < 2.2e-16 ***
+opp_form                        -0.70822486  0.02318146 -30.5513 < 2.2e-16 ***
+idArsenalFC                      1.30927857  0.15164907   8.6336 < 2.2e-16 ***
+idAstonVilla                    -0.35426862  0.13968584  -2.5362 0.0112279 *  
+idBrentfordFC                    0.76780364  0.13735763   5.5898 2.357e-08 ***
+idBrightonHoveAlbion             0.01684121  0.13582146   0.1240 0.9013225    
+idBurnleyFC                     -0.03959166  0.10189893  -0.3885 0.6976291    
+idCardiffCity                   -0.17452639  0.20774309  -0.8401 0.4008765    
+idChelseaFC                      1.13716348  0.09690783  11.7345 < 2.2e-16 ***
+idCrystalPalace                  0.25398405  0.10715529   2.3702 0.0178028 *  
+idEvertonFC                      0.36969270  0.09690762   3.8149 0.0001374 ***
+idFulhamFC                       0.05862112  0.12379123   0.4735 0.6358365    
+idHuddersfieldTown              -0.31393391  0.15581560  -2.0148 0.0439652 *  
+idHullCity                      -0.38717200  0.15746359  -2.4588 0.0139636 *  
+idLeedsUnited                    0.25416682  0.13675225   1.8586 0.0631258 .  
+idLeicesterCity                  0.51666366  0.09883915   5.2273 1.769e-07 ***
+idLiverpoolFC                    0.84787597  0.13647775   6.2126 5.505e-10 ***
+idLutonTown                     -0.52871723  0.21121053  -2.5033 0.0123272 *  
+idManchesterCity                 1.23766537  0.14372852   8.6111 < 2.2e-16 ***
+idManchesterUnited               0.91363721  0.09864892   9.2615 < 2.2e-16 ***
+idMiddlesbroughFC               -0.28412967  0.20794144  -1.3664 0.1718587    
+idNewcastleUnited                0.00140273  0.10449700   0.0134 0.9892902    
+idNorwichCity                   -0.43615577  0.13478786  -3.2359 0.0012182 ** 
+idNottinghamForest               0.23957930  0.15866793   1.5099 0.1311025    
+idQueensParkRangers             -0.19035836  0.21001434  -0.9064 0.3647512    
+idSheffieldUnited                0.22876255  0.17300804   1.3223 0.1861220    
+idSouthamptonFC                  0.38690749  0.09883884   3.9145 9.142e-05 ***
+idStokeCity                      0.08057912  0.12290647   0.6556 0.5120940    
+idSunderlandAFC                 -0.22694678  0.13562557  -1.6733 0.0943054 .  
+idSwanseaCity                   -0.22671100  0.12290894  -1.8445 0.0651451 .  
+idTottenhamHotspur               0.06840478  0.20539374   0.3330 0.7391122    
+idWatfordFC                      0.13785023  0.12060504   1.1430 0.2530814    
+idWestBromwichAlbion            -0.08303402  0.11497058  -0.7222 0.4701830    
+idWestHamUnited                 -0.04398876  0.11019998  -0.3992 0.6897783    
+idWolverhamptonWanderers         0.85128587  0.15511219   5.4882 4.200e-08 ***
+time1                            0.37848825  0.27511149   1.3758 0.1689380    
+time2                            0.39362635  0.27516991   1.4305 0.1526216    
+time3                            0.34050948  0.27496879   1.2384 0.2156244    
+time4                            0.34641136  0.27499060   1.2597 0.2078112    
+time5                            0.34050948  0.27496879   1.2384 0.2156244    
+time6                            0.33696836  0.27495577   1.2255 0.2204134    
+time7                            0.34050948  0.27496879   1.2384 0.2156244    
+time8                            0.34809761  0.27499686   1.2658 0.2056173    
+time9                            0.35378870  0.27501805   1.2864 0.1983382    
+time10                           0.35428052  0.27501989   1.2882 0.1977181    
+time11                           0.35821511  0.27503463   1.3024 0.1928091    
+time12                           0.35467398  0.27502136   1.2896 0.1972231    
+time13                           0.36529735  0.27506130   1.3281 0.1842013    
+time14                           0.36529735  0.27506130   1.3281 0.1842013    
+time15                           0.37237960  0.27508816   1.3537 0.1758832    
+time16                           0.37592073  0.27510167   1.3665 0.1718315    
+time17                           0.37946185  0.27511522   1.3793 0.1678505    
+time18                           0.37946185  0.27511522   1.3793 0.1678505    
+time19                           0.38654410  0.27514247   1.4049 0.1600982    
+time20                           0.37946185  0.27511522   1.3793 0.1678505    
+time21                           0.36529735  0.27506130   1.3281 0.1842013    
+time22                           0.36883848  0.27507470   1.3409 0.1800063    
+time23                           0.37237960  0.27508816   1.3537 0.1758832    
+time24                           0.37946185  0.27511522   1.3793 0.1678505    
+time25                           0.36529735  0.27506130   1.3281 0.1842013    
+time26                           0.36883848  0.27507470   1.3409 0.1800063    
+time27                           0.27309173  0.27512882   0.9926 0.3209405    
+time28                           0.46486793  0.27505001   1.6901 0.0910482 .  
+time29                           0.36330263  0.27498516   1.3212 0.1864863    
+time30                           0.55694793  0.27519070   2.0239 0.0430214 *  
+time31                           0.24669876  0.27494474   0.8973 0.3696068    
+time32                           0.37985115  0.27528511   1.3798 0.1676771    
+time33                           0.55892073  0.27536491   2.0297 0.0424193 *  
+time34                           0.40468805  0.27523087   1.4704 0.1415086    
+time35                           0.33132649  0.27531001   1.2035 0.2288355    
+time36                           0.37266369  0.27528160   1.3538 0.1758575    
+time37                           0.37044850  0.27519754   1.3461 0.1783069    
+time38                           0.40070860  0.27519754   1.4561 0.1454154    
+time39                           0.43915505  0.27401727   1.6027 0.1090550    
+time40                           0.33165091  0.27359355   1.2122 0.2254747    
+time41                           0.28912005  0.27348119   1.0572 0.2904631    
+time42                           0.29738267  0.27351274   1.0873 0.2769533    
+time43                           0.27672611  0.27343436   1.0120 0.3115538    
+time44                           0.29266117  0.27349468   1.0701 0.2846194    
+time45                           0.30328455  0.27353543   1.1088 0.2675719    
+time46                           0.28810830  0.27347734   1.0535 0.2921476    
+time47                           0.28115252  0.27345101   1.0282 0.3039074    
+time48                           0.28557892  0.27346775   1.0443 0.2963877    
+time49                           0.28557892  0.27346775   1.0443 0.2963877    
+time50                           0.28912005  0.27348119   1.0572 0.2904631    
+time51                           0.28557892  0.27346775   1.0443 0.2963877    
+time52                           0.30328455  0.27353543   1.1088 0.2675719    
+time53                           0.29620230  0.27350821   1.0830 0.2788564    
+time54                           0.28557892  0.27346775   1.0443 0.2963877    
+time55                           0.28557892  0.27346775   1.0443 0.2963877    
+time56                           0.28557892  0.27346775   1.0443 0.2963877    
+time57                           0.28912005  0.27348119   1.0572 0.2904631    
+time58                           0.28557892  0.27346775   1.0443 0.2963877    
+time59                           0.28557892  0.27346775   1.0443 0.2963877    
+time60                           0.27849668  0.27344101   1.0185 0.3084800    
+time61                           0.27849668  0.27344101   1.0185 0.3084800    
+time62                           0.27141443  0.27341447   0.9927 0.3208971    
+time63                           0.27849668  0.27344101   1.0185 0.3084800    
+time64                           0.28203780  0.27345436   1.0314 0.3023933    
+time65                           0.43912730  0.27348730   1.6057 0.1083930    
+time66                           0.19567738  0.27342838   0.7156 0.4742345    
+time67                           0.22358134  0.27364335   0.8171 0.4139249    
+time68                           0.28123463  0.27393221   1.0267 0.3046163    
+time69                           0.49015886  0.27282935   1.7966 0.0724450 .  
+time70                           0.05370673  0.27393682   0.1961 0.8445726    
+time71                           0.60871640  0.27325506   2.2276 0.0259349 *  
+time72                           0.09634517  0.27344101   0.3523 0.7245910    
+time73                           0.16290556  0.27375661   0.5951 0.5518125    
+time74                           0.27128149  0.27367444   0.9913 0.3215940    
+time75                           0.40716143  0.27331025   1.4897 0.1363364    
+time76                           0.28203780  0.27345436   1.0314 0.3023933    
+time77                           0.30216235  0.27373231   1.1039 0.2696907    
+time78                           0.28875476  0.27368077   1.0551 0.2914249    
+time79                           0.33833050  0.27387480   1.2353 0.2167418    
+time80                           0.28757438  0.27367626   1.0508 0.2933937    
+time81                           0.30468982  0.27374210   1.1131 0.2657225    
+time82                           0.27104914  0.27361377   0.9906 0.3219013    
+time83                           0.28285288  0.27365830   1.0336 0.3013587    
+time84                           0.28015488  0.27364807   1.0238 0.3059747    
+time85                           0.31885592  0.27357108   1.1655 0.2438424    
+time86                           0.31983956  0.27357484   1.1691 0.2423975    
+time87                           0.32062648  0.27357785   1.1720 0.2412460    
+time88                           0.32062648  0.27357785   1.1720 0.2412460    
+time89                           0.31354423  0.27355085   1.1462 0.2517504    
+time90                           0.31708536  0.27356433   1.1591 0.2464586    
+time91                           0.32062648  0.27357785   1.1720 0.2412460    
+time92                           0.31354423  0.27355085   1.1462 0.2517504    
+time93                           0.31354423  0.27355085   1.1462 0.2517504    
+time94                           0.33124985  0.27361870   1.2106 0.2260788    
+time95                           0.33833210  0.27364617   1.2364 0.2163559    
+time96                           0.34895547  0.27368775   1.2750 0.2023460    
+time97                           0.34541435  0.27367384   1.2621 0.2069400    
+time98                           0.30372200  0.27362423   1.1100 0.2670377    
+time99                           0.30372200  0.27362423   1.1100 0.2670377    
+time100                          0.29663975  0.27359637   1.0842 0.2783020    
+time101                          0.30018088  0.27361028   1.0971 0.2726297    
+time102                          0.27940510  0.27309051   1.0231 0.3062844    
+time103                          0.31756839  0.27388367   1.1595 0.2462907    
+time104                          0.18468702  0.27378123   0.6746 0.4999652    
+time105                          0.65460278  0.27369245   2.3917 0.0167941 *  
+time106                          0.04929043  0.27334863   0.1803 0.8569059    
+time107                          0.16098117  0.27374871   0.5881 0.5565093    
+time108                          0.56517549  0.27347513   2.0666 0.0388037 *  
+time109                          0.09462369  0.27364754   0.3458 0.7295131    
+time110                          0.53883655  0.27393655   1.9670 0.0492204 *  
+time111                          0.19982463  0.27327665   0.7312 0.4646703    
+time112                          0.36442753  0.27378091   1.3311 0.1832012    
+time113                          0.09410883  0.27358227   0.3440 0.7308659    
+time114                          0.25819996  0.27351402   0.9440 0.3451964    
+time115                          0.29738071  0.27356944   1.0870 0.2770561    
+time116                          0.28473002  0.27351670   1.0410 0.2979122    
+time117                          0.28827115  0.27353140   1.0539 0.2919703    
+time118                          0.27646740  0.27348258   1.0109 0.3120917    
+time119                          0.27587721  0.27348016   1.0088 0.3131214    
+time120                          0.25994215  0.27341514   0.9507 0.3417769    
+time121                          0.27292627  0.27346804   0.9980 0.3183039    
+time122                          0.26297740  0.27342745   0.9618 0.3361920    
+time123                          0.24312181  0.27334758   0.8894 0.3738053    
+time124                          0.23712157  0.27332374   0.8675 0.3856707    
+time125                          0.21390754  0.27323282   0.7829 0.4337256    
+time126                          0.21744866  0.27324656   0.7958 0.4261767    
+time127                          0.21390754  0.27323282   0.7829 0.4337256    
+time128                          0.21390754  0.27323282   0.7829 0.4337256    
+time129                          0.21036641  0.27321914   0.7700 0.4413521    
+time130                          0.21744866  0.27324656   0.7958 0.4261767    
+time131                          0.21036641  0.27321914   0.7700 0.4413521    
+time132                          0.21390754  0.27323282   0.7829 0.4337256    
+time133                          0.22807203  0.27328805   0.8345 0.4040000    
+time134                          0.21036641  0.27321914   0.7700 0.4413521    
+time135                          0.24302372  0.27303264   0.8901 0.3734473    
+time136                          0.16000348  0.27334405   0.5854 0.5583271    
+time137                          0.18557854  0.27312470   0.6795 0.4968656    
+time138                          0.18911967  0.27313805   0.6924 0.4887112    
+time139                          0.18557854  0.27312470   0.6795 0.4968656    
+time140                          0.18203742  0.27311140   0.6665 0.5050928    
+time141                          0.17849629  0.27309815   0.6536 0.5133921    
+time142                          0.18203742  0.27311140   0.6665 0.5050928    
+time143                          0.17495517  0.27308495   0.6407 0.5217628    
+time144                          0.18557854  0.27312470   0.6795 0.4968656    
+time145                          0.50810798  0.27278678   1.8627 0.0625516 .  
+time146                         -0.11843014  0.27309860  -0.4337 0.6645532    
+time147                          0.08127178  0.27335834   0.2973 0.7662396    
+time148                          0.48115022  0.27335440   1.7602 0.0784217 .  
+time149                          0.09722736  0.27329013   0.3558 0.7220262    
+time150                          0.39349170  0.27311205   1.4408 0.1496933    
+time151                          0.23866882  0.27340934   0.8729 0.3827273    
+time152                          0.24021253  0.27318764   0.8793 0.3792708    
+time153                          0.26407810  0.27365954   0.9650 0.3345836    
+time154                          0.16365621  0.27326498   0.5989 0.5492639    
+time155                          0.16365621  0.27326498   0.5989 0.5492639    
+time156                          0.16129546  0.27325617   0.5903 0.5550270    
+time157                          0.17959127  0.27332499   0.6571 0.5111626    
+time158                          0.20969083  0.27344102   0.7669 0.4431904    
+time159                          0.19788708  0.27339510   0.7238 0.4692039    
+time160                          0.21019670  0.27344300   0.7687 0.4420945    
+time161                          0.21854364  0.27347581   0.7991 0.4242396    
+time162                          0.21598616  0.27346573   0.7898 0.4296645    
+time163                          0.20614970  0.27342718   0.7539 0.4509056    
+time164                          0.20969083  0.27344102   0.7669 0.4431904    
+time165                          0.19552633  0.27338598   0.7152 0.4745073    
+time166                          0.19906745  0.27339967   0.7281 0.4665646    
+time167                          0.20260858  0.27341340   0.7410 0.4586972    
+time168                          0.19552633  0.27338598   0.7152 0.4745073    
+time169                          0.20614970  0.27342718   0.7539 0.4509056    
+time170                          0.20969083  0.27344102   0.7669 0.4431904    
+time171                          0.21323195  0.27345490   0.7798 0.4355520    
+time172                          0.20969083  0.27344102   0.7669 0.4431904    
+time173                          0.21677308  0.27346883   0.7927 0.4279910    
+time174                          0.20969083  0.27344102   0.7669 0.4431904    
+time175                          0.22385532  0.27349683   0.8185 0.4131028    
+time176                          0.22739645  0.27351090   0.8314 0.4057765    
+time177                          0.22031420  0.27348280   0.8056 0.4205078    
+time178                          0.09727598  0.27344102   0.3557 0.7220401    
+time179                          0.33106637  0.27363975   1.2099 0.2263718    
+time180                          0.27125394  0.27317358   0.9930 0.3207568    
+time181                          0.13788166  0.27369827   0.5038 0.6144367    
+time182                          0.17818205  0.27339967   0.6517 0.5145980    
+time183                          0.29777800  0.27303523   1.0906 0.2754763    
+time184                         -0.20690051  0.27384113  -0.7555 0.4499442    
+time185                          0.55453313  0.27333172   2.0288 0.0425164 *  
+time186                          0.14810285  0.27342249   0.5417 0.5880675    
+time187                          0.38688628  0.27391601   1.4124 0.1578678    
+time188                          0.23801982  0.27355342   0.8701 0.3842729    
+time189                          0.23093757  0.27352503   0.8443 0.3985292    
+time190                          0.23093757  0.27352503   0.8443 0.3985292    
+time191                          0.23323068  0.27344155   0.8529 0.3937182    
+time192                          0.21982308  0.27338847   0.8041 0.4213841    
+time193                          0.25523433  0.27353017   0.9331 0.3507935    
+time194                          0.21038009  0.27335150   0.7696 0.4415436    
+time195                          0.18972353  0.27327184   0.6943 0.4875375    
+time196                          0.41292313  0.27950379   1.4773 0.1396275    
+time197                          0.19192534  0.27336597   0.7021 0.4826508    
+time198                          0.18518034  0.27334034   0.6775 0.4981286    
+time199                          0.20225361  0.27340557   0.7398 0.4594719    
+time200                          0.18130196  0.27332568   0.6633 0.5071480    
+time201                          0.18720384  0.27334801   0.6849 0.4934574    
+time202                          0.19074496  0.27336147   0.6978 0.4853402    
+time203                          0.20136833  0.27340216   0.7365 0.4614336    
+time204                          0.19782721  0.27338855   0.7236 0.4693277    
+time205                          0.19782721  0.27338855   0.7236 0.4693277    
+time206                          0.20845058  0.27342952   0.7624 0.4458728    
+time207                          0.20845058  0.27342952   0.7624 0.4458728    
+time208                          0.35199858  0.27335392   1.2877 0.1978911    
+time209                          0.01852090  0.27367022   0.0677 0.9460455    
+time210                          0.38137754  0.27319023   1.3960 0.1627534    
+time211                          0.08968272  0.27348079   0.3279 0.7429737    
+time212                          0.20587098  0.27365619   0.7523 0.4518967    
+time213                          0.16278168  0.27333994   0.5955 0.5515092    
+time214                          0.30912078  0.27362345   1.1297 0.2586276    
+time215                          0.21553283  0.27345708   0.7882 0.4306187    
+time216                          0.19782721  0.27338855   0.7236 0.4693277    
+time217                          0.19782721  0.27338855   0.7236 0.4693277    
+time218                         -0.10175748  0.27321900  -0.3724 0.7095769    
+time219                          0.39769440  0.27365988   1.4532 0.1462000    
+time220                          0.11737201  0.27340892   0.4293 0.6677243    
+time221                          0.34677533  0.27980235   1.2394 0.2152535    
+time222                          0.11795891  0.27343582   0.4314 0.6661940    
+time223                          0.12150004  0.27344931   0.4443 0.6568219    
+time224                          0.13566453  0.27350375   0.4960 0.6198924    
+time225                          0.38901290  0.27984425   1.3901 0.1645402    
+time226                          0.09993768  0.27357914   0.3653 0.7149004    
+time227                          0.09639656  0.27356534   0.3524 0.7245702    
+time228                          0.09285543  0.27355159   0.3394 0.7342853    
+time229                          0.09639189  0.27450828   0.3511 0.7254908    
+time230                          0.01637303  0.27482220   0.0596 0.9524944    
+time231                          0.15472938  0.27525861   0.5621 0.5740494    
+time232                          0.49952655  0.27478983   1.8178 0.0691289 .  
+time233                          0.05587150  0.27528353   0.2030 0.8391722    
+time234                          0.14677449  0.27462600   0.5345 0.5930453    
+time235                          0.25719454  0.27493737   0.9355 0.3495798    
+time236                          0.16974921  0.27475852   0.6178 0.5367187    
+time237                          0.23991154  0.27477152   0.8731 0.3826210    
+time238                         -0.08154355  0.27468324  -0.2969 0.7665790    
+time239                          0.09682296  0.27458518   0.3526 0.7243872    
+time240                          0.21375869  0.27428797   0.7793 0.4358157    
+time241                          0.42348079  0.27512482   1.5392 0.1237920    
+time242                         -0.06356828  0.27513947  -0.2310 0.8172902    
+time243                          0.05154107  0.27516749   0.1873 0.8514245    
+time244                          0.08945145  0.27539336   0.3248 0.7453318    
+time245                         -0.00123060  0.27444660  -0.0045 0.9964225    
+time246                          0.30742775  0.27534073   1.1165 0.2642304    
+time247                         -0.39269593  0.27460101  -1.4301 0.1527434    
+time248                          0.42971950  0.27491767   1.5631 0.1180770    
+time249                         -0.00507545  0.27611801  -0.0184 0.9853351    
+time250                          0.60783535  0.27444787   2.2148 0.0268081 *  
+time251                          0.01132654  0.27560721   0.0411 0.9672200    
+time252                          0.41241451  0.27503121   1.4995 0.1337831    
+time253                          0.14019973  0.27482636   0.5101 0.6099696    
+time254                          0.08587486  0.27508534   0.3122 0.7549164    
+time255                          0.25496927  0.27551641   0.9254 0.3547770    
+time256                          0.02845408  0.27536579   0.1033 0.9177024    
+time257                          0.31037276  0.27513229   1.1281 0.2593216    
+time258                          0.03935434  0.27504467   0.1431 0.8862283    
+time259                          0.36449427  0.27545731   1.3232 0.1858001    
+time260                          0.31489228  0.27487720   1.1456 0.2520096    
+time261                         -0.16294231  0.27479557  -0.5930 0.5532278    
+time262                          0.35670361  0.27434285   1.3002 0.1935705    
+time263                          0.01220806  0.27488988   0.0444 0.9645783    
+time264                          0.11414091  0.27486338   0.4153 0.6779610    
+time265                          0.12936226  0.27483589   0.4707 0.6378771    
+time266                          0.14352676  0.27489107   0.5221 0.6016013    
+time267                          0.12011757  0.27504534   0.4367 0.6623282    
+time268                          0.33721202  0.27844673   1.2110 0.2259174    
+time269                          0.31242415  0.27834693   1.1224 0.2617185    
+time270                          0.05264207  0.27509090   0.1914 0.8482471    
+time271                          0.06267526  0.27513095   0.2278 0.8198070    
+time272                          0.08215144  0.27520980   0.2985 0.7653266    
+time273                          0.04319907  0.27505356   0.1571 0.8752044    
+time274                          0.02599933  0.27498642   0.0945 0.9246768    
+time275                          0.02549345  0.27498446   0.0927 0.9261376    
+time276                          0.01605045  0.27494810   0.0584 0.9534505    
+time277                          0.01841120  0.27495716   0.0670 0.9466152    
+time278                          0.00424671  0.27490313   0.0154 0.9876752    
+time279                          0.10619965  0.27503964   0.3861 0.6994157    
+time280                         -0.10926891  0.27475854  -0.3977 0.6908701    
+time281                          0.10873979  0.27532090   0.3950 0.6928867    
+time282                          0.10217006  0.27484988   0.3717 0.7101046    
+time283                         -0.00034782  0.27480088  -0.0013 0.9989901    
+time284                         -0.38417486  0.27589408  -1.3925 0.1638227    
+time285                          0.27827374  0.27428715   1.0145 0.3103621    
+time286                         -0.08090522  0.27505846  -0.2941 0.7686608    
+time287                         -0.20261651  0.27465889  -0.7377 0.4607195    
+time288                          0.24119423  0.27549827   0.8755 0.3813402    
+time289                          0.13622706  0.27462048   0.4961 0.6198703    
+time290                         -0.30648651  0.27515231  -1.1139 0.2653683    
+time291                         -0.12652849  0.27427593  -0.4613 0.6445843    
+time292                          0.20818127  0.27516754   0.7566 0.4493373    
+time293                         -0.04823246  0.27476256  -0.1755 0.8606585    
+time294                          0.30398985  0.27572861   1.1025 0.2702829    
+time295                         -0.14377660  0.27474976  -0.5233 0.6007816    
+time296                          0.26135962  0.27474737   0.9513 0.3414982    
+time297                         -0.12628986  0.27532090  -0.4587 0.6464631    
+time298                          0.36027836  0.27536493   1.3084 0.1907909    
+time299                          0.03969709  0.27512386   0.1443 0.8852770    
+time300                          0.06834542  0.27454337   0.2489 0.8034127    
+time301                         -0.06872292  0.27565397  -0.2493 0.8031292    
+time302                          0.10359861  0.27517790   0.3765 0.7065722    
+time303                         -0.01274582  0.27497079  -0.0464 0.9630299    
+time304                          0.03611682  0.27502577   0.1313 0.8955246    
+time305                          0.01846867  0.27407892   0.0674 0.9462775    
+time306                         -0.02326792  0.27391605  -0.0849 0.9323071    
+time307                          0.02276669  0.27409608   0.0831 0.9338054    
+time308                          0.03102932  0.27412925   0.1132 0.9098813    
+time309                          0.00506107  0.27402587   0.0185 0.9852650    
+time310                         -0.10177700  0.27418836  -0.3712 0.7105042    
+time311                         -0.23710920  0.27422522  -0.8647 0.3872592    
+time312                          0.05322631  0.27399679   0.1943 0.8459787    
+time313                         -0.06417788  0.27431412  -0.2340 0.8150246    
+time314                         -0.16676596  0.27387215  -0.6089 0.5425974    
+time315                         -0.22129495  0.27412833  -0.8073 0.4195391    
+time316                         -0.03752013  0.27398927  -0.1369 0.8910820    
+time317                          0.04451871  0.27440236   0.1622 0.8711224    
+time318                         -0.28762674  0.27394859  -1.0499 0.2937859    
+time319                         -0.05633385  0.27435772  -0.2053 0.8373202    
+time320                          0.14089993  0.27450770   0.5133 0.6077697    
+time321                         -0.22160251  0.27441345  -0.8075 0.4193767    
+time322                          0.01581179  0.27435463   0.0576 0.9540428    
+time323                         -0.08023567  0.27440330  -0.2924 0.7699889    
+time324                         -0.31797304  0.27384994  -1.1611 0.2456312    
+time325                          0.05519843  0.27464473   0.2010 0.8407190    
+time326                         -0.02143526  0.27452588  -0.0781 0.9377658    
+time327                         -0.22844229  0.27390033  -0.8340 0.4042895    
+time328                          0.04261050  0.27418836   0.1554 0.8765057    
+time329                         -0.37031583  0.27374864  -1.3528 0.1761755    
+time330                          0.13688635  0.27421597   0.4992 0.6176596    
+time331                         -0.20258179  0.27448787  -0.7380 0.4605171    
+time332                         -0.25047665  0.27408625  -0.9139 0.3608208    
+time333                          0.44145657  0.27382217   1.6122 0.1069621    
+time334                         -0.54579049  0.27387455  -1.9928 0.0463159 *  
+time335                          0.28910686  0.27457911   1.0529 0.2924182    
+time336                         -0.11417591  0.27439754  -0.4161 0.6773517    
+time337                         -0.19110153  0.27445575  -0.6963 0.4862682    
+time338                         -0.20769323  0.27419875  -0.7575 0.4488022    
+time339                         -0.29194950  0.27414111  -1.0650 0.2869296    
+time340                          0.07375838  0.27455531   0.2686 0.7882093    
+time341                         -0.13942142  0.27453239  -0.5079 0.6115738    
+time342                         -0.10177700  0.27418836  -0.3712 0.7105042    
+time343                          0.10137426  0.27497286   0.3687 0.7123846    
+time344                         -0.18039441  0.27487260  -0.6563 0.5116627    
+time345                          0.27100433  0.27479628   0.9862 0.3240679    
+time346                          0.10494152  0.27487314   0.3818 0.7026347    
+time347                          0.08957394  0.27517125   0.3255 0.7447965    
+time348                         -0.16772368  0.27492859  -0.6101 0.5418396    
+time349                          0.19290488  0.27486381   0.7018 0.4828143    
+time350                          0.05677924  0.27499822   0.2065 0.8364286    
+time351                          0.03654425  0.27492024   0.1329 0.8942551    
+time352                          0.05621716  0.27499603   0.2044 0.8380241    
+time353                          0.06133212  0.27501598   0.2230 0.8235318    
+time354                          0.09451269  0.27741916   0.3407 0.7333503    
+time355                          0.09805381  0.27743318   0.3534 0.7237749    
+time356                          0.10159494  0.27744724   0.3662 0.7142434    
+time357                          0.09451269  0.27741916   0.3407 0.7333503    
+time358                          0.10159494  0.27744724   0.3662 0.7142434    
+time359                          0.18025726  0.27746135   0.6497 0.5159287    
+time360                          0.03871812  0.27737740   0.1396 0.8889907    
+time361                          0.11561165  0.27720142   0.4171 0.6766417    
+time362                          0.32349778  0.28309475   1.1427 0.2531935    
+time363                          0.10842216  0.27712656   0.3912 0.6956337    
+time364                          0.01109488  0.27679162   0.0401 0.9680274    
+time365                          0.15032182  0.27698365   0.5427 0.5873463    
+time366                         -0.20509369  0.27723750  -0.7398 0.4594601    
+time367                          0.08542724  0.27706589   0.3083 0.7578416    
+time368                          0.17650590  0.27634095   0.6387 0.5230222    
+time369                          0.05242012  0.27698365   0.1893 0.8498995    
+time370                          0.04069765  0.27691399   0.1470 0.8831610    
+time371                          0.26757818  0.27679270   0.9667 0.3337218    
+time372                         -0.27863765  0.27634432  -1.0083 0.3133451    
+time373                          0.04017815  0.27741489   0.1448 0.8848487    
+time374                          0.06181742  0.27681279   0.2233 0.8232940    
+time375                          0.16453943  0.27740168   0.5931 0.5531028    
+time376                         -0.08730783  0.27652117  -0.3157 0.7522117    
+time377                          0.41840537  0.27696962   1.5107 0.1309207    
+time378                         -0.10327417  0.27911415  -0.3700 0.7113883    
+time379                         -0.00960737  0.27920900  -0.0344 0.9725518    
+time380                          0.13233694  0.27900859   0.4743 0.6352924    
+fesisArsenalFC.85               -0.63743447  0.15890807  -4.0113 6.099e-05 ***
+fesisArsenalFC.268              -3.68934846  0.85019916  -4.3394 1.448e-05 ***
+fesisArsenalFC.270               4.60545422  0.85298298   5.3992 6.907e-08 ***
+fesisAstonVilla.219              0.94056796  0.15332761   6.1344 9.005e-10 ***
+fesisCrystalPalace.242          -1.10715663  0.29308440  -3.7776 0.0001596 ***
+fesisCrystalPalace.260           1.44446651  0.30241348   4.7765 1.820e-06 ***
+fesisLiverpoolFC.113             0.76879590  0.13713772   5.6060 2.147e-08 ***
+fesisManchesterCity.98           0.90466945  0.16358109   5.5304 3.308e-08 ***
+fesisManchesterCity.221         -4.87135638  1.20040866  -4.0581 5.000e-05 ***
+fesisManchesterCity.222          4.78879587  1.19942395   3.9926 6.601e-05 ***
+fesisManchesterUnited.346       -0.74211375  0.21481543  -3.4547 0.0005542 ***
+fesisNewcastleUnited.310         1.92429401  0.19592102   9.8218 < 2.2e-16 ***
+fesisNewcastleUnited.354        -1.56403423  0.45998206  -3.4002 0.0006770 ***
+fesisNewcastleUnited.362        -4.88760160  1.26813844  -3.8542 0.0001171 ***
+fesisNewcastleUnited.363         5.77858245  1.22831993   4.7045 2.593e-06 ***
+fesisTottenhamHotspur.41         1.27555210  0.22302524   5.7193 1.113e-08 ***
+fesisTottenhamHotspur.145       -0.59692236  0.14298270  -4.1748 3.018e-05 ***
+fesisWestHamUnited.218           0.59771353  0.12720989   4.6986 2.668e-06 ***
+fesisAFCBournemouth.354          0.97124529  0.24554465   3.9555 7.712e-05 ***
+fesisWatfordFC.196              -5.06598322  1.19967618  -4.2228 2.443e-05 ***
+fesisWatfordFC.197               5.01014333  1.20437400   4.1600 3.220e-05 ***
+fesisBrightonHoveAlbion.225     -5.13778988  1.20101192  -4.2779 1.911e-05 ***
+fesisBrightonHoveAlbion.226      5.99397193  1.19951181   4.9970 5.961e-07 ***
+fesisWolverhamptonWanderers.230 -0.77020644  0.16993699  -4.5323 5.929e-06 ***
+fesisWolverhamptonWanderers.378 -2.42651317  0.69770802  -3.4778 0.0005085 ***
+fesisSheffieldUnited.250        -0.88113935  0.22567799  -3.9044 9.532e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                   Chi-sq df  p-value   
+Ljung-Box AR(1)   10.0275  1 0.001542 **
+Ljung-Box ARCH(1)  8.2213  1 0.004140 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+                             
+SE of regression      1.16506
+R-squared             0.34769
+Log-lik.(n=7600) -11724.48355
+$fesis
+                                                      id time
+1.fesisArsenalFC.85                            ArsenalFC   85
+1.fesisArsenalFC.268                           ArsenalFC  268
+1.fesisArsenalFC.270                           ArsenalFC  270
+1.fesisAstonVilla.219                         AstonVilla  219
+1.fesisCrystalPalace.242                   CrystalPalace  242
+1.fesisCrystalPalace.260                   CrystalPalace  260
+1.fesisLiverpoolFC.113                       LiverpoolFC  113
+1.fesisManchesterCity.98                  ManchesterCity   98
+1.fesisManchesterCity.221                 ManchesterCity  221
+1.fesisManchesterCity.222                 ManchesterCity  222
+1.fesisManchesterUnited.346             ManchesterUnited  346
+1.fesisNewcastleUnited.310               NewcastleUnited  310
+1.fesisNewcastleUnited.354               NewcastleUnited  354
+1.fesisNewcastleUnited.362               NewcastleUnited  362
+1.fesisNewcastleUnited.363               NewcastleUnited  363
+1.fesisTottenhamHotspur.41              TottenhamHotspur   41
+1.fesisTottenhamHotspur.145             TottenhamHotspur  145
+1.fesisWestHamUnited.218                   WestHamUnited  218
+1.fesisAFCBournemouth.354                 AFCBournemouth  354
+1.fesisWatfordFC.196                           WatfordFC  196
+1.fesisWatfordFC.197                           WatfordFC  197
+1.fesisBrightonHoveAlbion.225         BrightonHoveAlbion  225
+1.fesisBrightonHoveAlbion.226         BrightonHoveAlbion  226
+1.fesisWolverhamptonWanderers.230 WolverhamptonWanderers  230
+1.fesisWolverhamptonWanderers.378 WolverhamptonWanderers  378
+1.fesisSheffieldUnited.250               SheffieldUnited  250
+                                                             name
+1.fesisArsenalFC.85                             fesisArsenalFC.85
+1.fesisArsenalFC.268                           fesisArsenalFC.268
+1.fesisArsenalFC.270                           fesisArsenalFC.270
+1.fesisAstonVilla.219                         fesisAstonVilla.219
+1.fesisCrystalPalace.242                   fesisCrystalPalace.242
+1.fesisCrystalPalace.260                   fesisCrystalPalace.260
+1.fesisLiverpoolFC.113                       fesisLiverpoolFC.113
+1.fesisManchesterCity.98                   fesisManchesterCity.98
+1.fesisManchesterCity.221                 fesisManchesterCity.221
+1.fesisManchesterCity.222                 fesisManchesterCity.222
+1.fesisManchesterUnited.346             fesisManchesterUnited.346
+1.fesisNewcastleUnited.310               fesisNewcastleUnited.310
+1.fesisNewcastleUnited.354               fesisNewcastleUnited.354
+1.fesisNewcastleUnited.362               fesisNewcastleUnited.362
+1.fesisNewcastleUnited.363               fesisNewcastleUnited.363
+1.fesisTottenhamHotspur.41               fesisTottenhamHotspur.41
+1.fesisTottenhamHotspur.145             fesisTottenhamHotspur.145
+1.fesisWestHamUnited.218                   fesisWestHamUnited.218
+1.fesisAFCBournemouth.354                 fesisAFCBournemouth.354
+1.fesisWatfordFC.196                           fesisWatfordFC.196
+1.fesisWatfordFC.197                           fesisWatfordFC.197
+1.fesisBrightonHoveAlbion.225         fesisBrightonHoveAlbion.225
+1.fesisBrightonHoveAlbion.226         fesisBrightonHoveAlbion.226
+1.fesisWolverhamptonWanderers.230 fesisWolverhamptonWanderers.230
+1.fesisWolverhamptonWanderers.378 fesisWolverhamptonWanderers.378
+1.fesisSheffieldUnited.250               fesisSheffieldUnited.250
+
+2026-11-28 23:57:29 | DONE

@@ -1,4 +1,5 @@
 dummy,runs,leagues,seasons,matches covered,fesis breaks
+fesis_10season_noiis,3,"bundesliga, laliga, pl",2014-2023,21320,94
 fesis_1season_iis,30,"bundesliga, laliga, pl",2014-2023,21320,44
 fesis_1season_noiis,30,"bundesliga, laliga, pl",2014-2023,21320,101
 fesis_2season_iis,15,"bundesliga, laliga, pl",2014-2023,21320,56
@@ -15,4 +16,5 @@ fesis_7season_iis,3,"bundesliga, laliga, pl",2014-2020,14924,36
 fesis_7season_noiis,3,"bundesliga, laliga, pl",2014-2020,14924,72
 fesis_8season_iis,3,"bundesliga, laliga, pl",2014-2021,17056,40
 fesis_8season_noiis,3,"bundesliga, laliga, pl",2014-2021,17056,75
+fesis_9season_iis,3,"bundesliga, laliga, pl",2014-2022,19188,47
 fesis_9season_noiis,3,"bundesliga, laliga, pl",2014-2022,19188,84

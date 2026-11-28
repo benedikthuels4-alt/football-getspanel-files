@@ -1,6 +1,6 @@
-2026-11-27 09:37:46 | Loaded 6840 rows, 31 teams, periods 1-342
-2026-11-27 09:37:46 | Settings: iis = TRUE, fesis_step = 1
-2026-11-27 09:37:46 | Starting isatpanel ...
+2026-11-27 18:32:02 | Loaded 6840 rows, 31 teams, periods 1-342
+2026-11-27 18:32:02 | Settings: iis = TRUE, fesis_step = 1
+2026-11-27 18:32:02 | Starting isatpanel ...
 regressor-matrix is column rank deficient, so dropping 1 regressors
 
 
@@ -1314,4 +1314,2321 @@ regressor-matrix is column rank deficient, so dropping 1 regressors
 
 IIS block 219 of 228:
 29 path(s) to search
-Searching: 1 
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 220 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 221 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 222 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 223 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 224 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 225 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 226 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 227 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+regressor-matrix is column rank deficient, so dropping 1 regressors
+
+
+IIS block 228 of 228:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+GETS of union of retained IIS variables... 
+2 path(s) to search
+Searching: 1 2 
+
+UIS1.fesis block 1 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 2 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 3 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 4 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 5 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 6 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 7 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 8 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 9 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 10 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 11 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 12 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 13 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 14 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 15 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 16 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 17 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 18 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 19 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 20 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 21 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 22 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 23 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 24 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 25 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 26 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 27 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 28 of 227:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 29 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 30 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 31 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 32 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 33 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 34 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 35 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 36 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 37 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 38 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 39 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 40 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 41 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 42 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 43 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 44 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 45 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 46 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 47 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 48 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 49 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 50 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 51 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 52 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 53 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 54 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 55 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 56 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 57 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 58 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 59 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 60 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 61 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 62 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 63 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 64 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 65 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 66 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 67 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 68 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 69 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 70 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 71 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 72 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 73 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 74 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 75 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 76 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 77 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 78 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 79 of 227:
+28 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+
+UIS1.fesis block 80 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 81 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 82 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 83 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 84 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 85 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 86 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 87 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 88 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 89 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 90 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 91 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 92 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 93 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 94 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 95 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 96 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 97 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 98 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 99 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 100 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 101 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 102 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 103 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 104 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 105 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 106 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 107 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 108 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 109 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 110 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 111 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 112 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 113 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 114 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 115 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 116 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 117 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 118 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 119 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 120 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 121 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 122 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 123 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 124 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 125 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 126 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 127 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 128 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 129 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 130 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 131 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 132 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 133 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 134 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 135 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 136 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 137 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 138 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 139 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 140 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 141 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 142 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 143 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 144 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 145 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 146 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 147 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 148 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 149 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 150 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 151 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 152 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 153 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 154 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 155 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 156 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 157 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 158 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 159 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 160 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 161 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 162 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 163 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 164 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 165 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 166 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 167 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 168 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 169 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 170 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 171 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 172 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 173 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 174 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 175 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 176 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 177 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 178 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 179 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 180 of 227:
+29 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+
+UIS1.fesis block 181 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 182 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 183 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 184 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 185 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 186 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 187 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 188 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 189 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 190 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 191 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 192 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 193 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 194 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 195 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 196 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 197 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 198 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 199 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 200 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 201 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 202 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 203 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 204 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 205 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 206 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 207 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 208 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 209 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 210 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 211 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 212 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 213 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 214 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 215 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 216 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 217 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 218 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 219 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 220 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 221 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 222 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 223 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 224 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 225 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 226 of 227:
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+UIS1.fesis block 227 of 227:
+15 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+
+GETS of union of retained UIS1.fesis variables... 
+30 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+
+GETS of union of ALL retained variables...
+regressor-matrix is column rank deficient, so dropping 6 regressors
+
+15 path(s) to search
+Searching: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+2026-11-28 11:54:20 | Finished after 1042.3 minutes
+2026-11-28 11:54:23 | Saved result to C:\Users\Ben\Sciebo\Studium\Master\3. Semester\Management Practices\getspanel football\runs\laliga_2014-2022_iis.rds
+
+Date: Sat Nov 28 11:54:19 2026 
+Dependent var.: y 
+Method: Ordinary Least Squares (OLS)
+Variance-Covariance: Ordinary 
+No. of observations (mean eq.): 6840 
+Sample: 1 to 6840 
+
+SPECIFIC mean equation:
+
+                                coef std.error   t-stat   p-value    
+home                        0.784221  0.026999  29.0458 < 2.2e-16 ***
+opp_form                   -0.653223  0.024300 -26.8819 < 2.2e-16 ***
+idAtléticodeMadrid          0.470229  0.084910   5.5380 3.181e-08 ***
+idCádizCF                  -0.673473  0.122863  -5.4815 4.378e-08 ***
+idCAOsasuna                -0.512495  0.101445  -5.0520 4.494e-07 ***
+idCDLeganés                -0.259389  0.109817  -2.3620 0.0182054 *  
+idCeltadeVigo              -0.283159  0.085041  -3.3297 0.0008744 ***
+idCórdobaCF                -0.731415  0.197063  -3.7116 0.0002077 ***
+idDeportivoAlavés          -0.567482  0.095520  -5.9410 2.982e-09 ***
+idDeportivodeLaCoruña      -0.374984  0.110185  -3.4032 0.0006701 ***
+idElcheCF                  -0.892440  0.109713  -8.1343 4.931e-16 ***
+idFCBarcelona               1.744429  0.117057  14.9024 < 2.2e-16 ***
+idGetafeCF                 -0.736507  0.148896  -4.9464 7.750e-07 ***
+idGironaFC                 -0.202609  0.121794  -1.6635 0.0962525 .  
+idGranadaCF                -0.686646  0.095605  -7.1821 7.640e-13 ***
+idLevanteUD                -0.619659  0.091192  -6.7951 1.180e-11 ***
+idMálagaCF                 -0.361960  0.109917  -3.2930 0.0009965 ***
+idRayoVallecano            -0.488012  0.101670  -4.7999 1.623e-06 ***
+idRCDEspanyolBarcelona     -0.453886  0.087675  -5.1769 2.325e-07 ***
+idRCDMallorca              -0.596257  0.122271  -4.8765 1.106e-06 ***
+idRealBetisBalompié        -0.389267  0.100092  -3.8891 0.0001016 ***
+idRealMadrid                1.138686  0.109661  10.3837 < 2.2e-16 ***
+idRealSociedad             -0.076016  0.093416  -0.8137 0.4158278    
+idRealValladolidCF         -0.716580  0.109650  -6.5352 6.841e-11 ***
+idSDEibar                  -0.851381  0.197071  -4.3202 1.582e-05 ***
+idSDHuesca                 -0.479844  0.143428  -3.3455 0.0008259 ***
+idSevillaFC                 0.354978  0.089919   3.9477 7.974e-05 ***
+idSportingGijón            -0.653574  0.144545  -4.5216 6.248e-06 ***
+idUDAlmería                -0.728040  0.143653  -5.0680 4.132e-07 ***
+idUDLasPalmas              -0.708435  0.122232  -5.7958 7.121e-09 ***
+idValenciaCF                0.051097  0.102731   0.4974 0.6189354    
+idVillarrealCF              0.031068  0.089836   0.3458 0.7294812    
+time1                       0.683120  0.258429   2.6434 0.0082287 ** 
+time2                       0.664422  0.258340   2.5719 0.0101367 *  
+time3                       0.664422  0.258340   2.5719 0.0101367 *  
+time4                       0.653535  0.258289   2.5302 0.0114219 *  
+time5                       0.664422  0.258340   2.5719 0.0101367 *  
+time6                       0.670954  0.258371   2.5969 0.0094293 ** 
+time7                       0.669865  0.258366   2.5927 0.0095441 ** 
+time8                       0.669088  0.258362   2.5897 0.0096268 ** 
+time9                       0.676670  0.258398   2.6187 0.0088470 ** 
+time10                      0.675309  0.258391   2.6135 0.0089826 ** 
+time11                      0.684018  0.258433   2.6468 0.0081458 ** 
+time12                      0.674220  0.258386   2.6093 0.0090925 ** 
+time13                      0.674220  0.258386   2.6093 0.0090925 ** 
+time14                      0.687284  0.258449   2.6593 0.0078505 ** 
+time15                      0.687284  0.258449   2.6593 0.0078505 ** 
+time16                      0.700141  0.258086   2.7128 0.0066891 ** 
+time17                      0.635142  0.258324   2.4587 0.0139703 *  
+time18                      0.833702  0.258643   3.2234 0.0012732 ** 
+time19                      0.557278  0.258482   2.1560 0.0311238 *  
+time20                      0.907249  0.258659   3.5075 0.0004554 ***
+time21                      0.499993  0.258597   1.9335 0.0532202 .  
+time22                      0.700349  0.258513   2.7091 0.0067635 ** 
+time23                      0.706881  0.258545   2.7341 0.0062727 ** 
+time24                      0.700349  0.258513   2.7091 0.0067635 ** 
+time25                      0.706881  0.258545   2.7341 0.0062727 ** 
+time26                      0.706881  0.258545   2.7341 0.0062727 ** 
+time27                      0.710147  0.258561   2.7465 0.0060396 ** 
+time28                      0.697083  0.258497   2.6967 0.0070217 ** 
+time29                      0.748863  0.271514   2.7581 0.0058302 ** 
+time30                      0.706881  0.258545   2.7341 0.0062727 ** 
+time31                      0.662762  0.271489   2.4412 0.0146648 *  
+time32                      0.690551  0.258465   2.6717 0.0075650 ** 
+time33                      0.684018  0.258433   2.6468 0.0081458 ** 
+time34                      0.684018  0.258433   2.6468 0.0081458 ** 
+time35                      0.922466  0.264187   3.4917 0.0004832 ***
+time36                      0.677486  0.258402   2.6218 0.0087665 ** 
+time37                      0.667688  0.258355   2.5844 0.0097773 ** 
+time38                      0.634191  0.258146   2.4567 0.0140475 *  
+time39                      0.660855  0.258350   2.5580 0.0105507 *  
+time40                      0.581297  0.257964   2.2534 0.0242674 *  
+time41                      0.578031  0.257949   2.2409 0.0250684 *  
+time42                      0.609603  0.258098   2.3619 0.0182107 *  
+time43                      0.627022  0.258182   2.4286 0.0151841 *  
+time44                      0.630289  0.258198   2.4411 0.0146691 *  
+time45                      0.627022  0.258182   2.4286 0.0151841 *  
+time46                      0.637754  0.258234   2.4697 0.0135495 *  
+time47                      0.625616  0.271103   2.3077 0.0210493 *  
+time48                      0.617224  0.258134   2.3911 0.0168267 *  
+time49                      0.613958  0.258118   2.3786 0.0174080 *  
+time50                      0.627022  0.258182   2.4286 0.0151841 *  
+time51                      0.627022  0.258182   2.4286 0.0151841 *  
+time52                      0.633555  0.258214   2.4536 0.0141695 *  
+time53                      0.620490  0.258150   2.4036 0.0162625 *  
+time54                      0.946989  0.264189   3.5845 0.0003402 ***
+time55                      0.478536  0.258087   1.8542 0.0637614 .  
+time56                      0.824445  0.258344   3.1913 0.0014233 ** 
+time57                      0.499974  0.258230   1.9362 0.0528921 .  
+time58                      0.776162  0.258025   3.0081 0.0026392 ** 
+time59                      0.368903  0.258278   1.4283 0.1532495    
+time60                      0.661321  0.257904   2.5642 0.0103635 *  
+time61                      0.764462  0.258219   2.9605 0.0030825 ** 
+time62                      0.463673  0.258282   1.7952 0.0726653 .  
+time63                      0.620490  0.258150   2.4036 0.0162625 *  
+time64                      0.617224  0.258134   2.3911 0.0168267 *  
+time65                      0.617224  0.258134   2.3911 0.0168267 *  
+time66                      0.623756  0.258166   2.4161 0.0157151 *  
+time67                      0.620490  0.258150   2.4036 0.0162625 *  
+time68                      0.617224  0.258134   2.3911 0.0168267 *  
+time69                      0.607426  0.258087   2.3536 0.0186241 *  
+time70                      0.607426  0.258087   2.3536 0.0186241 *  
+time71                      0.613958  0.258118   2.3786 0.0174080 *  
+time72                      0.587635  0.258012   2.2776 0.0227860 *  
+time73                      0.811895  0.264112   3.0741 0.0021205 ** 
+time74                      0.590901  0.258028   2.2901 0.0220494 *  
+time75                      0.597434  0.258059   2.3151 0.0206386 *  
+time76                      0.590901  0.258028   2.2901 0.0220494 *  
+time77                      0.632349  0.258251   2.4486 0.0143686 *  
+time78                      0.654040  0.258362   2.5315 0.0113815 *  
+time79                      0.598516  0.258084   2.3191 0.0204222 *  
+time80                      0.606137  0.258121   2.3483 0.0188912 *  
+time81                      0.578919  0.257990   2.2440 0.0248688 *  
+time82                      0.591983  0.258052   2.2940 0.0218201 *  
+time83                      0.598516  0.258084   2.3191 0.0204222 *  
+time84                      0.599915  0.258091   2.3244 0.0201331 *  
+time85                      0.593617  0.258060   2.3003 0.0214630 *  
+time86                      0.598153  0.258082   2.3177 0.0204978 *  
+time87                      0.585451  0.258021   2.2690 0.0233009 *  
+time88                      0.588717  0.258037   2.2815 0.0225499 *  
+time89                      0.598516  0.258084   2.3191 0.0204222 *  
+time90                      0.598516  0.258084   2.3191 0.0204222 *  
+time91                      0.591983  0.258052   2.2940 0.0218201 *  
+time92                      0.690716  0.257720   2.6801 0.0073786 ** 
+time93                      0.637126  0.258498   2.4647 0.0137379 *  
+time94                      0.504359  0.257808   1.9563 0.0504688 .  
+time95                      0.572736  0.258180   2.2184 0.0265653 *  
+time96                      0.524681  0.257705   2.0360 0.0417938 *  
+time97                      0.572866  0.257850   2.2217 0.0263383 *  
+time98                      0.533430  0.258090   2.0668 0.0387894 *  
+time99                      0.661695  0.258211   2.5626 0.0104112 *  
+time100                     0.618942  0.258152   2.3976 0.0165317 *  
+time101                     0.613048  0.258261   2.3738 0.0176376 *  
+time102                     0.464140  0.257896   1.7997 0.0719522 .  
+time103                     0.670539  0.257950   2.5995 0.0093575 ** 
+time104                     0.587150  0.258262   2.2735 0.0230308 *  
+time105                     0.609396  0.257887   2.3630 0.0181556 *  
+time106                     0.595239  0.258609   2.3017 0.0213841 *  
+time107                     0.699037  0.257674   2.7129 0.0066881 ** 
+time108                     0.500569  0.258626   1.9355 0.0529733 .  
+time109                     0.792984  0.257966   3.0740 0.0021210 ** 
+time110                     0.422228  0.258457   1.6336 0.1023816    
+time111                     0.726899  0.257719   2.8205 0.0048094 ** 
+time112                     0.596692  0.258464   2.3086 0.0209971 *  
+time113                     0.579406  0.258262   2.2435 0.0248995 *  
+time114                     0.608314  0.258132   2.3566 0.0184728 *  
+time115                     0.602524  0.258220   2.3334 0.0196592 *  
+time116                     0.586891  0.258141   2.2735 0.0230273 *  
+time117                     0.622818  0.258324   2.4110 0.0159369 *  
+time118                     0.587980  0.258147   2.2777 0.0227774 *  
+time119                     0.596690  0.258190   2.3110 0.0208619 *  
+time120                     0.577093  0.258093   2.2360 0.0253865 *  
+time121                     0.568383  0.258050   2.2026 0.0276576 *  
+time122                     0.556096  0.257990   2.1555 0.0311601 *  
+time123                     0.546065  0.257942   2.1170 0.0342975 *  
+time124                     0.557496  0.257997   2.1609 0.0307426 *  
+time125                     0.560762  0.258013   2.1734 0.0297873 *  
+time126                     0.567294  0.258044   2.1984 0.0279535 *  
+time127                     0.564028  0.258028   2.1859 0.0288578 *  
+time128                     0.557496  0.257997   2.1609 0.0307426 *  
+time129                     0.430056  0.259985   1.6542 0.0981451 .  
+time130                     0.513354  0.266181   1.9286 0.0538258 .  
+time131                     0.578687  0.259939   2.2262 0.0260327 *  
+time132                     0.661571  0.257984   2.5644 0.0103583 *  
+time133                     0.597136  0.257984   2.3146 0.0206649 *  
+time134                     0.619147  0.258113   2.3987 0.0164795 *  
+time135                     0.535749  0.257781   2.0783 0.0377201 *  
+time136                     0.738310  0.258178   2.8597 0.0042541 ** 
+time137                     0.643339  0.263972   2.4371 0.0148306 *  
+time138                     0.632815  0.258022   2.4526 0.0142106 *  
+time139                     0.606095  0.257968   2.3495 0.0188289 *  
+time140                     0.602829  0.257952   2.3370 0.0194709 *  
+time141                     0.609361  0.257984   2.3620 0.0182057 *  
+time142                     0.596296  0.257921   2.3119 0.0208127 *  
+time143                     0.615893  0.258016   2.3870 0.0170135 *  
+time144                     0.599562  0.257936   2.3245 0.0201320 *  
+time145                     0.589764  0.257890   2.2869 0.0222348 *  
+time146                     0.612627  0.258000   2.3745 0.0176007 *  
+time147                     0.615893  0.258016   2.3870 0.0170135 *  
+time148                     0.694228  0.257693   2.6940 0.0070780 ** 
+time149                     0.624677  0.258625   2.4154 0.0157464 *  
+time150                     0.528774  0.257781   2.0513 0.0402823 *  
+time151                     0.609361  0.257984   2.3620 0.0182057 *  
+time152                     0.361622  0.264022   1.3697 0.1708396    
+time153                     0.685240  0.258301   2.6529 0.0080007 ** 
+time154                     0.716031  0.258464   2.7703 0.0056160 ** 
+time155                     0.692066  0.258454   2.6777 0.0074315 ** 
+time156                     0.676363  0.258072   2.6208 0.0087921 ** 
+time157                     0.628800  0.257980   2.4374 0.0148205 *  
+time158                     0.607986  0.258176   2.3549 0.0185560 *  
+time159                     0.617032  0.257595   2.3954 0.0166325 *  
+time160                     0.699580  0.258028   2.7113 0.0067208 ** 
+time161                     0.659711  0.257828   2.5587 0.0105284 *  
+time162                     0.629141  0.257889   2.4396 0.0147313 *  
+time163                     0.612085  0.257809   2.3742 0.0176170 *  
+time164                     0.605553  0.257778   2.3491 0.0188478 *  
+time165                     0.608819  0.257793   2.3617 0.0182233 *  
+time166                     0.602286  0.257763   2.3366 0.0194910 *  
+time167                     0.615351  0.257824   2.3867 0.0170287 *  
+time168                     0.618617  0.257839   2.3992 0.0164577 *  
+time169                     0.612085  0.257809   2.3742 0.0176170 *  
+time170                     0.618617  0.257839   2.3992 0.0164577 *  
+time171                     0.608819  0.257793   2.3617 0.0182233 *  
+time172                     0.612085  0.257809   2.3742 0.0176170 *  
+time173                     0.812611  0.264060   3.0774 0.0020971 ** 
+time174                     0.621883  0.257855   2.4118 0.0159037 *  
+time175                     0.621883  0.257855   2.4118 0.0159037 *  
+time176                     0.618617  0.257839   2.3992 0.0164577 *  
+time177                     0.615351  0.257824   2.3867 0.0170287 *  
+time178                     0.612085  0.257809   2.3742 0.0176170 *  
+time179                     0.625149  0.257870   2.4243 0.0153663 *  
+time180                     0.634948  0.257917   2.4618 0.0138492 *  
+time181                     0.638214  0.257933   2.4743 0.0133739 *  
+time182                     0.634948  0.257917   2.4618 0.0138492 *  
+time183                     0.631681  0.257901   2.4493 0.0143394 *  
+time184                     0.631681  0.257901   2.4493 0.0143394 *  
+time185                     0.652253  0.257895   2.5291 0.0114578 *  
+time186                     0.655519  0.257910   2.5417 0.0110562 *  
+time187                     0.658785  0.257926   2.5542 0.0106672 *  
+time188                     0.658785  0.257926   2.5542 0.0106672 *  
+time189                     0.658785  0.257926   2.5542 0.0106672 *  
+time190                     0.662051  0.257942   2.5667 0.0102905 *  
+time191                     0.695866  0.257894   2.6983 0.0069885 ** 
+time192                     0.745555  0.258141   2.8882 0.0038879 ** 
+time193                     0.683499  0.257835   2.6509 0.0080470 ** 
+time194                     0.663903  0.257742   2.5758 0.0100218 *  
+time195                     0.667169  0.257758   2.5884 0.0096652 ** 
+time196                     0.660636  0.257727   2.5633 0.0103902 *  
+time197                     0.659548  0.257722   2.5591 0.0105157 *  
+time198                     0.682566  0.257830   2.6473 0.0081324 ** 
+time199                     0.676151  0.257800   2.6228 0.0087423 ** 
+time200                     0.956842  0.257520   3.7156 0.0002044 ***
+time201                     0.755569  0.264018   2.8618 0.0042259 ** 
+time202                     0.638337  0.257727   2.4768 0.0132823 *  
+time203                     0.620391  0.257929   2.4053 0.0161883 *  
+time204                     0.714923  0.257851   2.7726 0.0055767 ** 
+time205                     0.805097  0.257859   3.1222 0.0018028 ** 
+time206                     0.466685  0.258125   1.8080 0.0706564 .  
+time207                     0.816688  0.258261   3.1623 0.0015728 ** 
+time208                     0.690031  0.257866   2.6759 0.0074711 ** 
+time209                     0.690031  0.257866   2.6759 0.0074711 ** 
+time210                     0.680233  0.257819   2.6384 0.0083496 ** 
+time211                     0.663903  0.257742   2.5758 0.0100218 *  
+time212                     0.680233  0.257819   2.6384 0.0083496 ** 
+time213                     0.667169  0.257758   2.5884 0.0096652 ** 
+time214                     0.620636  0.258026   2.4053 0.0161862 *  
+time215                     0.873068  0.257533   3.3901 0.0007028 ***
+time216                     0.431107  0.257756   1.6725 0.0944671 .  
+time217                     0.750396  0.257773   2.9111 0.0036143 ** 
+time218                     0.683499  0.257835   2.6509 0.0080470 ** 
+time219                     0.680233  0.257819   2.6384 0.0083496 ** 
+time220                     0.680233  0.257819   2.6384 0.0083496 ** 
+time221                     0.676967  0.257804   2.6259 0.0086625 ** 
+time222                     0.676967  0.257804   2.6259 0.0086625 ** 
+time223                     0.676967  0.257804   2.6259 0.0086625 ** 
+time224                     0.673701  0.257788   2.6134 0.0089858 ** 
+time225                     0.673701  0.257788   2.6134 0.0089858 ** 
+time226                     0.660636  0.257727   2.5633 0.0103902 *  
+time227                     0.686765  0.257850   2.6634 0.0077542 ** 
+time228                     0.686765  0.257850   2.6634 0.0077542 ** 
+time229                     0.900992  0.257880   3.4938 0.0004793 ***
+time230                     1.062976  0.257267   4.1318 3.645e-05 ***
+time231                     0.279904  0.258731   1.0818 0.2793670    
+time232                     0.508575  0.257834   1.9725 0.0485959 *  
+time233                     0.833621  0.258392   3.2262 0.0012608 ** 
+time234                     0.881008  0.257954   3.4154 0.0006409 ***
+time235                     0.979237  0.258169   3.7930 0.0001502 ***
+time236                     0.438796  0.258174   1.6996 0.0892522 .  
+time237                     1.090515  0.259942   4.1952 2.763e-05 ***
+time238                     0.515882  0.259892   1.9850 0.0471884 *  
+time239                     0.930890  0.260276   3.5766 0.0003507 ***
+time240                     0.948997  0.258465   3.6717 0.0002429 ***
+time241                     0.704757  0.257988   2.7317 0.0063172 ** 
+time242                     0.766937  0.257692   2.9762 0.0029295 ** 
+time243                     0.542457  0.257777   2.1044 0.0353851 *  
+time244                     0.518025  0.257707   2.0101 0.0444589 *  
+time245                     0.917335  0.258424   3.5497 0.0003884 ***
+time246                     0.585860  0.257254   2.2774 0.0227974 *  
+time247                     0.687105  0.257634   2.6670 0.0076728 ** 
+time248                     0.476711  0.259245   1.8388 0.0659841 .  
+time249                     0.702787  0.258796   2.7156 0.0066332 ** 
+time250                     0.833736  0.264834   3.1481 0.0016506 ** 
+time251                     0.627394  0.259537   2.4174 0.0156611 *  
+time252                     0.531248  0.258834   2.0525 0.0401650 *  
+time253                     0.579612  0.258851   2.2392 0.0251786 *  
+time254                     0.655355  0.259034   2.5300 0.0114301 *  
+time255                     0.777401  0.258975   3.0018 0.0026938 ** 
+time256                     0.755987  0.259063   2.9182 0.0035333 ** 
+time257                     0.742922  0.259004   2.8684 0.0041392 ** 
+time258                     0.749455  0.259033   2.8933 0.0038253 ** 
+time259                     0.787651  0.258818   3.0433 0.0023497 ** 
+time260                     0.889191  0.258416   3.4409 0.0005834 ***
+time261                     0.424322  0.257874   1.6455 0.0999226 .  
+time262                     0.670955  0.257995   2.6007 0.0093260 ** 
+time263                     0.677488  0.258026   2.6257 0.0086687 ** 
+time264                     0.667689  0.257980   2.5881 0.0096711 ** 
+time265                     0.667689  0.257980   2.5881 0.0096711 ** 
+time266                     0.680754  0.258042   2.6382 0.0083560 ** 
+time267                     0.675704  0.257943   2.6196 0.0088243 ** 
+time268                     0.672438  0.257928   2.6071 0.0091529 ** 
+time269                     0.669172  0.257912   2.5946 0.0094924 ** 
+time270                     0.668026  0.257704   2.5922 0.0095574 ** 
+time271                     0.628845  0.257882   2.4385 0.0147753 *  
+time272                     0.824949  0.258185   3.1952 0.0014042 ** 
+time273                     0.621203  0.257718   2.4104 0.0159629 *  
+time274                     0.619533  0.258074   2.4006 0.0163964 *  
+time275                     0.681502  0.257974   2.6418 0.0082679 ** 
+time276                     0.855018  0.257425   3.3214 0.0009006 ***
+time277                     0.651371  0.258334   2.5214 0.0117119 *  
+time278                     0.654181  0.257745   2.5381 0.0111692 *  
+time279                     0.644993  0.258262   2.4974 0.0125343 *  
+time280                     0.628599  0.258021   2.4362 0.0148680 *  
+time281                     0.620603  0.258777   2.3982 0.0165035 *  
+time282                     0.614508  0.258438   2.3778 0.0174465 *  
+time283                     0.748839  0.258684   2.8948 0.0038068 ** 
+time284                     0.475147  0.258662   1.8369 0.0662646 .  
+time285                     0.523215  0.258824   2.0215 0.0432687 *  
+time286                     0.596974  0.258418   2.3101 0.0209137 *  
+time287                     0.881431  0.258564   3.4089 0.0006562 ***
+time288                     0.583348  0.258687   2.2550 0.0241646 *  
+time289                     0.635100  0.258753   2.4545 0.0141357 *  
+time290                     0.417175  0.258319   1.6150 0.1063686    
+time291                     0.898924  0.259025   3.4704 0.0005231 ***
+time292                     0.506275  0.260333   1.9447 0.0518519 .  
+time293                     0.563335  0.260634   2.1614 0.0307012 *  
+time294                     0.661806  0.260504   2.5405 0.0110932 *  
+time295                     0.697728  0.264654   2.6364 0.0083998 ** 
+time296                     0.462493  0.265096   1.7446 0.0810979 .  
+time297                     0.838280  0.258843   3.2386 0.0012074 ** 
+time298                     0.930515  0.259134   3.5909 0.0003320 ***
+time299                     0.666037  0.259052   2.5711 0.0101612 *  
+time300                     0.776663  0.258968   2.9991 0.0027184 ** 
+time301                     0.779929  0.258984   3.0115 0.0026097 ** 
+time302                     0.766865  0.258920   2.9618 0.0030699 ** 
+time303                     0.766865  0.258920   2.9618 0.0030699 ** 
+time304                     0.753800  0.258858   2.9120 0.0036033 ** 
+time305                     0.670618  0.258682   2.5924 0.0095514 ** 
+time306                     0.564451  0.258672   2.1821 0.0291372 *  
+time307                     0.577516  0.258729   2.2321 0.0256409 *  
+time308                     0.771546  0.264762   2.9141 0.0035793 ** 
+time309                     0.574250  0.258714   2.2196 0.0264789 *  
+time310                     0.577516  0.258729   2.2321 0.0256409 *  
+time311                     0.606911  0.258861   2.3445 0.0190805 *  
+time312                     0.616709  0.258906   2.3820 0.0172485 *  
+time313                     0.629774  0.258966   2.4319 0.0150480 *  
+time314                     0.642838  0.259028   2.4817 0.0130998 *  
+time315                     0.649370  0.259059   2.5067 0.0122126 *  
+time316                     0.649370  0.259059   2.5067 0.0122126 *  
+time317                     0.649370  0.259059   2.5067 0.0122126 *  
+time318                     0.712621  0.258763   2.7540 0.0059045 ** 
+time319                     0.715887  0.258778   2.7664 0.0056839 ** 
+time320                     0.699557  0.258701   2.7041 0.0068667 ** 
+time321                     0.571924  0.258364   2.2136 0.0268885 *  
+time322                     0.939275  0.258747   3.6301 0.0002855 ***
+time323                     0.590736  0.259039   2.2805 0.0226110 *  
+time324                     0.709355  0.258747   2.7415 0.0061329 ** 
+time325                     0.715887  0.258778   2.7664 0.0056839 ** 
+time326                     0.719153  0.258794   2.7789 0.0054707 ** 
+time327                     0.719153  0.258794   2.7789 0.0054707 ** 
+time328                     0.728952  0.258841   2.8162 0.0048741 ** 
+time329                     0.719153  0.258794   2.7789 0.0054707 ** 
+time330                     0.722419  0.258809   2.7913 0.0052649 ** 
+time331                     0.722419  0.258809   2.7913 0.0052649 ** 
+time332                     0.715887  0.258778   2.7664 0.0056839 ** 
+time333                     0.712621  0.258763   2.7540 0.0059045 ** 
+time334                     0.715887  0.258778   2.7664 0.0056839 ** 
+time335                     0.719153  0.258794   2.7789 0.0054707 ** 
+time336                     0.722419  0.258809   2.7913 0.0052649 ** 
+time337                     0.725685  0.258825   2.8038 0.0050661 ** 
+time338                     0.725685  0.258825   2.8038 0.0050661 ** 
+time339                     0.735484  0.258873   2.8411 0.0045099 ** 
+time340                     0.742016  0.258905   2.8660 0.0041707 ** 
+time341                     0.738750  0.258889   2.8535 0.0043373 ** 
+time342                     0.745282  0.258921   2.8784 0.0040099 ** 
+iis569                     -4.829058  1.143600  -4.2227 2.447e-05 ***
+iis574                      3.924096  1.144748   3.4279 0.0006121 ***
+iis603                      5.422879  1.142739   4.7455 2.125e-06 ***
+iis612                     -4.801784  1.144075  -4.1971 2.740e-05 ***
+iis684                     -4.899598  1.155107  -4.2417 2.250e-05 ***
+iis926                     -3.835195  1.149008  -3.3378 0.0008491 ***
+iis936                      3.879651  1.142992   3.3943 0.0006922 ***
+iis1070                    -4.131718  1.142498  -3.6164 0.0003010 ***
+iis1457                    -4.419863  1.146944  -3.8536 0.0001175 ***
+iis2586                    -4.760751  1.143964  -4.1616 3.201e-05 ***
+iis2735                    -3.847211  1.141612  -3.3700 0.0007562 ***
+iis3024                     5.020105  1.141354   4.3984 1.108e-05 ***
+iis3449                    -4.010528  1.141484  -3.5134 0.0004454 ***
+iis4004                    -4.686423  1.143114  -4.0997 4.188e-05 ***
+iis4983                    -4.078133  1.144648  -3.5628 0.0003696 ***
+iis5896                    -4.216298  1.142905  -3.6891 0.0002269 ***
+iis5915                     4.350225  1.145013   3.7993 0.0001465 ***
+iis6157                    -3.815291  1.148818  -3.3211 0.0009018 ***
+fesisFCBarcelona.129        2.418166  0.665848   3.6317 0.0002837 ***
+fesisFCBarcelona.132       -3.390138  0.664397  -5.1026 3.447e-07 ***
+fesisFCBarcelona.292        3.031363  0.664188   4.5640 5.112e-06 ***
+fesisFCBarcelona.295       -3.987556  0.742188  -5.3727 8.029e-08 ***
+fesisFCBarcelona.306        2.253977  0.475774   4.7375 2.210e-06 ***
+fesisFCBarcelona.318       -1.460981  0.400110  -3.6515 0.0002628 ***
+fesisGetafeCF.72            0.526453  0.156617   3.3614 0.0007800 ***
+fesisRealMadrid.155        -0.468646  0.125850  -3.7238 0.0001979 ***
+fesisRealSociedad.248       1.868138  0.437131   4.2736 1.951e-05 ***
+fesisRealSociedad.255      -3.357923  0.667196  -5.0329 4.963e-07 ***
+fesisRealSociedad.260       1.961918  0.524968   3.7372 0.0001877 ***
+fesisSDEibar.38             0.669944  0.202848   3.3027 0.0009629 ***
+fesisSevillaFC.281         -0.638231  0.162802  -3.9203 8.936e-05 ***
+fesisValenciaCF.185        -0.476745  0.125165  -3.8089 0.0001409 ***
+fesisVillarrealCF.281       1.449814  0.336543   4.3080 1.672e-05 ***
+fesisVillarrealCF.293      -1.351994  0.366468  -3.6893 0.0002268 ***
+fesisRealBetisBalompié.237 -2.824845  0.662902  -4.2613 2.061e-05 ***
+fesisRealBetisBalompié.240  3.209169  0.667527   4.8076 1.563e-06 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Diagnostics and fit:
+
+                  Chi-sq df   p-value    
+Ljung-Box AR(1)   15.231  1 9.511e-05 ***
+Ljung-Box ARCH(1) 18.826  1 1.432e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+                             
+SE of regression      1.11033
+R-squared             0.36387
+Log-lik.(n=6840) -10216.41428
+$impulses
+                                                 id time         y    name
+GranadaCF.29.iis569                       GranadaCF   29 -6.007965  iis569
+RealMadrid.29.iis574                     RealMadrid   29  6.007965  iis574
+CeltadeVigo.31.iis603                   CeltadeVigo   31  5.606868  iis603
+RayoVallecano.31.iis612               RayoVallecano   31 -5.606868  iis612
+CórdobaCF.35.iis684                       CórdobaCF   35 -5.753351  iis684
+GetafeCF.47.iis926                         GetafeCF   47 -4.925921  iis926
+SevillaFC.47.iis936                       SevillaFC   47  4.925921  iis936
+RayoVallecano.54.iis1070              RayoVallecano   54 -4.783220 iis1070
+SportingGijón.73.iis1457              SportingGijón   73 -5.502666 iis1457
+DeportivodeLaCoruña.130.iis2586 DeportivodeLaCoruña  130 -6.190116 iis2586
+RealSociedad.137.iis2735               RealSociedad  137 -4.325044 iis2735
+CeltadeVigo.152.iis3024                 CeltadeVigo  152  4.249730 iis3024
+LevanteUD.173.iis3449                     LevanteUD  173 -4.732088 iis3449
+CDLeganés.201.iis4004                     CDLeganés  201 -5.366045 iis4004
+CádizCF.250.iis4983                         CádizCF  250 -4.440449 iis4983
+RealMadrid.295.iis5896                   RealMadrid  295 -3.632045 iis5896
+RealBetisBalompié.296.iis5915     RealBetisBalompié  296  4.546839 iis5915
+SevillaFC.308.iis6157                     SevillaFC  308 -3.849223 iis6157
+                                value
+GranadaCF.29.iis569                 1
+RealMadrid.29.iis574                1
+CeltadeVigo.31.iis603               1
+RayoVallecano.31.iis612             1
+CórdobaCF.35.iis684                 1
+GetafeCF.47.iis926                  1
+SevillaFC.47.iis936                 1
+RayoVallecano.54.iis1070            1
+SportingGijón.73.iis1457            1
+DeportivodeLaCoruña.130.iis2586     1
+RealSociedad.137.iis2735            1
+CeltadeVigo.152.iis3024             1
+LevanteUD.173.iis3449               1
+CDLeganés.201.iis4004               1
+CádizCF.250.iis4983                 1
+RealMadrid.295.iis5896              1
+RealBetisBalompié.296.iis5915       1
+SevillaFC.308.iis6157               1
+
+$fesis
+                                            id time                       name
+1.fesisFCBarcelona.129             FCBarcelona  129       fesisFCBarcelona.129
+1.fesisFCBarcelona.132             FCBarcelona  132       fesisFCBarcelona.132
+1.fesisFCBarcelona.292             FCBarcelona  292       fesisFCBarcelona.292
+1.fesisFCBarcelona.295             FCBarcelona  295       fesisFCBarcelona.295
+1.fesisFCBarcelona.306             FCBarcelona  306       fesisFCBarcelona.306
+1.fesisFCBarcelona.318             FCBarcelona  318       fesisFCBarcelona.318
+1.fesisGetafeCF.72                    GetafeCF   72           fesisGetafeCF.72
+1.fesisRealMadrid.155               RealMadrid  155        fesisRealMadrid.155
+1.fesisRealSociedad.248           RealSociedad  248      fesisRealSociedad.248
+1.fesisRealSociedad.255           RealSociedad  255      fesisRealSociedad.255
+1.fesisRealSociedad.260           RealSociedad  260      fesisRealSociedad.260
+1.fesisSDEibar.38                      SDEibar   38            fesisSDEibar.38
+1.fesisSevillaFC.281                 SevillaFC  281         fesisSevillaFC.281
+1.fesisValenciaCF.185               ValenciaCF  185        fesisValenciaCF.185
+1.fesisVillarrealCF.281           VillarrealCF  281      fesisVillarrealCF.281
+1.fesisVillarrealCF.293           VillarrealCF  293      fesisVillarrealCF.293
+1.fesisRealBetisBalompié.237 RealBetisBalompié  237 fesisRealBetisBalompié.237
+1.fesisRealBetisBalompié.240 RealBetisBalompié  240 fesisRealBetisBalompié.240
+
+$tis
+                                                                id time
+RealBetisBalompié.237.fesisRealBetisBalompié.237 RealBetisBalompié  237
+RealBetisBalompié.238.fesisRealBetisBalompié.237 RealBetisBalompié  238
+RealBetisBalompié.239.fesisRealBetisBalompié.237 RealBetisBalompié  239
+RealBetisBalompié.240.fesisRealBetisBalompié.237 RealBetisBalompié  240
+RealBetisBalompié.241.fesisRealBetisBalompié.237 RealBetisBalompié  241
+RealBetisBalompié.242.fesisRealBetisBalompié.237 RealBetisBalompié  242
+RealBetisBalompié.243.fesisRealBetisBalompié.237 RealBetisBalompié  243
+RealBetisBalompié.244.fesisRealBetisBalompié.237 RealBetisBalompié  244
+RealBetisBalompié.245.fesisRealBetisBalompié.237 RealBetisBalompié  245
+RealBetisBalompié.246.fesisRealBetisBalompié.237 RealBetisBalompié  246
+RealBetisBalompié.247.fesisRealBetisBalompié.237 RealBetisBalompié  247
+RealBetisBalompié.248.fesisRealBetisBalompié.237 RealBetisBalompié  248
+RealBetisBalompié.249.fesisRealBetisBalompié.237 RealBetisBalompié  249
+RealBetisBalompié.250.fesisRealBetisBalompié.237 RealBetisBalompié  250
+RealBetisBalompié.251.fesisRealBetisBalompié.237 RealBetisBalompié  251
+RealBetisBalompié.252.fesisRealBetisBalompié.237 RealBetisBalompié  252
+RealBetisBalompié.253.fesisRealBetisBalompié.237 RealBetisBalompié  253
+RealBetisBalompié.254.fesisRealBetisBalompié.237 RealBetisBalompié  254
+RealBetisBalompié.255.fesisRealBetisBalompié.237 RealBetisBalompié  255
+RealBetisBalompié.256.fesisRealBetisBalompié.237 RealBetisBalompié  256
+RealBetisBalompié.257.fesisRealBetisBalompié.237 RealBetisBalompié  257
+RealBetisBalompié.258.fesisRealBetisBalompié.237 RealBetisBalompié  258
+RealBetisBalompié.259.fesisRealBetisBalompié.237 RealBetisBalompié  259
+RealBetisBalompié.260.fesisRealBetisBalompié.237 RealBetisBalompié  260
+RealBetisBalompié.261.fesisRealBetisBalompié.237 RealBetisBalompié  261
+RealBetisBalompié.262.fesisRealBetisBalompié.237 RealBetisBalompié  262
+RealBetisBalompié.263.fesisRealBetisBalompié.237 RealBetisBalompié  263
+RealBetisBalompié.264.fesisRealBetisBalompié.237 RealBetisBalompié  264
+RealBetisBalompié.265.fesisRealBetisBalompié.237 RealBetisBalompié  265
+RealBetisBalompié.266.fesisRealBetisBalompié.237 RealBetisBalompié  266
+RealBetisBalompié.267.fesisRealBetisBalompié.237 RealBetisBalompié  267
+RealBetisBalompié.268.fesisRealBetisBalompié.237 RealBetisBalompié  268
+RealBetisBalompié.269.fesisRealBetisBalompié.237 RealBetisBalompié  269
+RealBetisBalompié.270.fesisRealBetisBalompié.237 RealBetisBalompié  270
+RealBetisBalompié.271.fesisRealBetisBalompié.237 RealBetisBalompié  271
+RealBetisBalompié.272.fesisRealBetisBalompié.237 RealBetisBalompié  272
+RealBetisBalompié.273.fesisRealBetisBalompié.237 RealBetisBalompié  273
+RealBetisBalompié.274.fesisRealBetisBalompié.237 RealBetisBalompié  274
+RealBetisBalompié.275.fesisRealBetisBalompié.237 RealBetisBalompié  275
+RealBetisBalompié.276.fesisRealBetisBalompié.237 RealBetisBalompié  276
+RealBetisBalompié.277.fesisRealBetisBalompié.237 RealBetisBalompié  277
+RealBetisBalompié.278.fesisRealBetisBalompié.237 RealBetisBalompié  278
+RealBetisBalompié.279.fesisRealBetisBalompié.237 RealBetisBalompié  279
+RealBetisBalompié.280.fesisRealBetisBalompié.237 RealBetisBalompié  280
+RealBetisBalompié.281.fesisRealBetisBalompié.237 RealBetisBalompié  281
+RealBetisBalompié.282.fesisRealBetisBalompié.237 RealBetisBalompié  282
+RealBetisBalompié.283.fesisRealBetisBalompié.237 RealBetisBalompié  283
+RealBetisBalompié.284.fesisRealBetisBalompié.237 RealBetisBalompié  284
+RealBetisBalompié.285.fesisRealBetisBalompié.237 RealBetisBalompié  285
+RealBetisBalompié.286.fesisRealBetisBalompié.237 RealBetisBalompié  286
+RealBetisBalompié.287.fesisRealBetisBalompié.237 RealBetisBalompié  287
+RealBetisBalompié.288.fesisRealBetisBalompié.237 RealBetisBalompié  288
+RealBetisBalompié.289.fesisRealBetisBalompié.237 RealBetisBalompié  289
+RealBetisBalompié.290.fesisRealBetisBalompié.237 RealBetisBalompié  290
+RealBetisBalompié.291.fesisRealBetisBalompié.237 RealBetisBalompié  291
+RealBetisBalompié.292.fesisRealBetisBalompié.237 RealBetisBalompié  292
+RealBetisBalompié.293.fesisRealBetisBalompié.237 RealBetisBalompié  293
+RealBetisBalompié.294.fesisRealBetisBalompié.237 RealBetisBalompié  294
+RealBetisBalompié.295.fesisRealBetisBalompié.237 RealBetisBalompié  295
+RealBetisBalompié.296.fesisRealBetisBalompié.237 RealBetisBalompié  296
+RealBetisBalompié.297.fesisRealBetisBalompié.237 RealBetisBalompié  297
+RealBetisBalompié.298.fesisRealBetisBalompié.237 RealBetisBalompié  298
+RealBetisBalompié.299.fesisRealBetisBalompié.237 RealBetisBalompié  299
+RealBetisBalompié.300.fesisRealBetisBalompié.237 RealBetisBalompié  300
+RealBetisBalompié.301.fesisRealBetisBalompié.237 RealBetisBalompié  301
+RealBetisBalompié.302.fesisRealBetisBalompié.237 RealBetisBalompié  302
+RealBetisBalompié.303.fesisRealBetisBalompié.237 RealBetisBalompié  303
+RealBetisBalompié.304.fesisRealBetisBalompié.237 RealBetisBalompié  304
+RealBetisBalompié.305.fesisRealBetisBalompié.237 RealBetisBalompié  305
+RealBetisBalompié.306.fesisRealBetisBalompié.237 RealBetisBalompié  306
+RealBetisBalompié.307.fesisRealBetisBalompié.237 RealBetisBalompié  307
+RealBetisBalompié.308.fesisRealBetisBalompié.237 RealBetisBalompié  308
+RealBetisBalompié.309.fesisRealBetisBalompié.237 RealBetisBalompié  309
+RealBetisBalompié.310.fesisRealBetisBalompié.237 RealBetisBalompié  310
+RealBetisBalompié.311.fesisRealBetisBalompié.237 RealBetisBalompié  311
+RealBetisBalompié.312.fesisRealBetisBalompié.237 RealBetisBalompié  312
+RealBetisBalompié.313.fesisRealBetisBalompié.237 RealBetisBalompié  313
+RealBetisBalompié.314.fesisRealBetisBalompié.237 RealBetisBalompié  314
+RealBetisBalompié.315.fesisRealBetisBalompié.237 RealBetisBalompié  315
+RealBetisBalompié.316.fesisRealBetisBalompié.237 RealBetisBalompié  316
+RealBetisBalompié.317.fesisRealBetisBalompié.237 RealBetisBalompié  317
+RealBetisBalompié.318.fesisRealBetisBalompié.237 RealBetisBalompié  318
+RealBetisBalompié.319.fesisRealBetisBalompié.237 RealBetisBalompié  319
+RealBetisBalompié.320.fesisRealBetisBalompié.237 RealBetisBalompié  320
+RealBetisBalompié.321.fesisRealBetisBalompié.237 RealBetisBalompié  321
+RealBetisBalompié.322.fesisRealBetisBalompié.237 RealBetisBalompié  322
+RealBetisBalompié.323.fesisRealBetisBalompié.237 RealBetisBalompié  323
+RealBetisBalompié.324.fesisRealBetisBalompié.237 RealBetisBalompié  324
+RealBetisBalompié.325.fesisRealBetisBalompié.237 RealBetisBalompié  325
+RealBetisBalompié.326.fesisRealBetisBalompié.237 RealBetisBalompié  326
+RealBetisBalompié.327.fesisRealBetisBalompié.237 RealBetisBalompié  327
+RealBetisBalompié.328.fesisRealBetisBalompié.237 RealBetisBalompié  328
+RealBetisBalompié.329.fesisRealBetisBalompié.237 RealBetisBalompié  329
+RealBetisBalompié.330.fesisRealBetisBalompié.237 RealBetisBalompié  330
+RealBetisBalompié.331.fesisRealBetisBalompié.237 RealBetisBalompié  331
+RealBetisBalompié.332.fesisRealBetisBalompié.237 RealBetisBalompié  332
+RealBetisBalompié.333.fesisRealBetisBalompié.237 RealBetisBalompié  333
+RealBetisBalompié.334.fesisRealBetisBalompié.237 RealBetisBalompié  334
+RealBetisBalompié.335.fesisRealBetisBalompié.237 RealBetisBalompié  335
+RealBetisBalompié.336.fesisRealBetisBalompié.237 RealBetisBalompié  336
+RealBetisBalompié.337.fesisRealBetisBalompié.237 RealBetisBalompié  337
+RealBetisBalompié.338.fesisRealBetisBalompié.237 RealBetisBalompié  338
+RealBetisBalompié.339.fesisRealBetisBalompié.237 RealBetisBalompié  339
+RealBetisBalompié.340.fesisRealBetisBalompié.237 RealBetisBalompié  340
+RealBetisBalompié.341.fesisRealBetisBalompié.237 RealBetisBalompié  341
+RealBetisBalompié.342.fesisRealBetisBalompié.237 RealBetisBalompié  342
+RealBetisBalompié.240.fesisRealBetisBalompié.240 RealBetisBalompié  240
+RealBetisBalompié.241.fesisRealBetisBalompié.240 RealBetisBalompié  241
+RealBetisBalompié.242.fesisRealBetisBalompié.240 RealBetisBalompié  242
+RealBetisBalompié.243.fesisRealBetisBalompié.240 RealBetisBalompié  243
+RealBetisBalompié.244.fesisRealBetisBalompié.240 RealBetisBalompié  244
+RealBetisBalompié.245.fesisRealBetisBalompié.240 RealBetisBalompié  245
+RealBetisBalompié.246.fesisRealBetisBalompié.240 RealBetisBalompié  246
+RealBetisBalompié.247.fesisRealBetisBalompié.240 RealBetisBalompié  247
+RealBetisBalompié.248.fesisRealBetisBalompié.240 RealBetisBalompié  248
+RealBetisBalompié.249.fesisRealBetisBalompié.240 RealBetisBalompié  249
+RealBetisBalompié.250.fesisRealBetisBalompié.240 RealBetisBalompié  250
+RealBetisBalompié.251.fesisRealBetisBalompié.240 RealBetisBalompié  251
+RealBetisBalompié.252.fesisRealBetisBalompié.240 RealBetisBalompié  252
+RealBetisBalompié.253.fesisRealBetisBalompié.240 RealBetisBalompié  253
+RealBetisBalompié.254.fesisRealBetisBalompié.240 RealBetisBalompié  254
+RealBetisBalompié.255.fesisRealBetisBalompié.240 RealBetisBalompié  255
+RealBetisBalompié.256.fesisRealBetisBalompié.240 RealBetisBalompié  256
+RealBetisBalompié.257.fesisRealBetisBalompié.240 RealBetisBalompié  257
+RealBetisBalompié.258.fesisRealBetisBalompié.240 RealBetisBalompié  258
+RealBetisBalompié.259.fesisRealBetisBalompié.240 RealBetisBalompié  259
+RealBetisBalompié.260.fesisRealBetisBalompié.240 RealBetisBalompié  260
+RealBetisBalompié.261.fesisRealBetisBalompié.240 RealBetisBalompié  261
+RealBetisBalompié.262.fesisRealBetisBalompié.240 RealBetisBalompié  262
+RealBetisBalompié.263.fesisRealBetisBalompié.240 RealBetisBalompié  263
+RealBetisBalompié.264.fesisRealBetisBalompié.240 RealBetisBalompié  264
+RealBetisBalompié.265.fesisRealBetisBalompié.240 RealBetisBalompié  265
+RealBetisBalompié.266.fesisRealBetisBalompié.240 RealBetisBalompié  266
+RealBetisBalompié.267.fesisRealBetisBalompié.240 RealBetisBalompié  267
+RealBetisBalompié.268.fesisRealBetisBalompié.240 RealBetisBalompié  268
+RealBetisBalompié.269.fesisRealBetisBalompié.240 RealBetisBalompié  269
+RealBetisBalompié.270.fesisRealBetisBalompié.240 RealBetisBalompié  270
+RealBetisBalompié.271.fesisRealBetisBalompié.240 RealBetisBalompié  271
+RealBetisBalompié.272.fesisRealBetisBalompié.240 RealBetisBalompié  272
+RealBetisBalompié.273.fesisRealBetisBalompié.240 RealBetisBalompié  273
+RealBetisBalompié.274.fesisRealBetisBalompié.240 RealBetisBalompié  274
+RealBetisBalompié.275.fesisRealBetisBalompié.240 RealBetisBalompié  275
+RealBetisBalompié.276.fesisRealBetisBalompié.240 RealBetisBalompié  276
+RealBetisBalompié.277.fesisRealBetisBalompié.240 RealBetisBalompié  277
+RealBetisBalompié.278.fesisRealBetisBalompié.240 RealBetisBalompié  278
+RealBetisBalompié.279.fesisRealBetisBalompié.240 RealBetisBalompié  279
+RealBetisBalompié.280.fesisRealBetisBalompié.240 RealBetisBalompié  280
+RealBetisBalompié.281.fesisRealBetisBalompié.240 RealBetisBalompié  281
+RealBetisBalompié.282.fesisRealBetisBalompié.240 RealBetisBalompié  282
+RealBetisBalompié.283.fesisRealBetisBalompié.240 RealBetisBalompié  283
+RealBetisBalompié.284.fesisRealBetisBalompié.240 RealBetisBalompié  284
+RealBetisBalompié.285.fesisRealBetisBalompié.240 RealBetisBalompié  285
+RealBetisBalompié.286.fesisRealBetisBalompié.240 RealBetisBalompié  286
+RealBetisBalompié.287.fesisRealBetisBalompié.240 RealBetisBalompié  287
+RealBetisBalompié.288.fesisRealBetisBalompié.240 RealBetisBalompié  288
+RealBetisBalompié.289.fesisRealBetisBalompié.240 RealBetisBalompié  289
+RealBetisBalompié.290.fesisRealBetisBalompié.240 RealBetisBalompié  290
+RealBetisBalompié.291.fesisRealBetisBalompié.240 RealBetisBalompié  291
+RealBetisBalompié.292.fesisRealBetisBalompié.240 RealBetisBalompié  292
+RealBetisBalompié.293.fesisRealBetisBalompié.240 RealBetisBalompié  293
+RealBetisBalompié.294.fesisRealBetisBalompié.240 RealBetisBalompié  294
+RealBetisBalompié.295.fesisRealBetisBalompié.240 RealBetisBalompié  295
+RealBetisBalompié.296.fesisRealBetisBalompié.240 RealBetisBalompié  296
+RealBetisBalompié.297.fesisRealBetisBalompié.240 RealBetisBalompié  297
+RealBetisBalompié.298.fesisRealBetisBalompié.240 RealBetisBalompié  298
+RealBetisBalompié.299.fesisRealBetisBalompié.240 RealBetisBalompié  299
+RealBetisBalompié.300.fesisRealBetisBalompié.240 RealBetisBalompié  300
+RealBetisBalompié.301.fesisRealBetisBalompié.240 RealBetisBalompié  301
+RealBetisBalompié.302.fesisRealBetisBalompié.240 RealBetisBalompié  302
+RealBetisBalompié.303.fesisRealBetisBalompié.240 RealBetisBalompié  303
+RealBetisBalompié.304.fesisRealBetisBalompié.240 RealBetisBalompié  304
+RealBetisBalompié.305.fesisRealBetisBalompié.240 RealBetisBalompié  305
+RealBetisBalompié.306.fesisRealBetisBalompié.240 RealBetisBalompié  306
+RealBetisBalompié.307.fesisRealBetisBalompié.240 RealBetisBalompié  307
+RealBetisBalompié.308.fesisRealBetisBalompié.240 RealBetisBalompié  308
+RealBetisBalompié.309.fesisRealBetisBalompié.240 RealBetisBalompié  309
+RealBetisBalompié.310.fesisRealBetisBalompié.240 RealBetisBalompié  310
+RealBetisBalompié.311.fesisRealBetisBalompié.240 RealBetisBalompié  311
+RealBetisBalompié.312.fesisRealBetisBalompié.240 RealBetisBalompié  312
+RealBetisBalompié.313.fesisRealBetisBalompié.240 RealBetisBalompié  313
+RealBetisBalompié.314.fesisRealBetisBalompié.240 RealBetisBalompié  314
+RealBetisBalompié.315.fesisRealBetisBalompié.240 RealBetisBalompié  315
+RealBetisBalompié.316.fesisRealBetisBalompié.240 RealBetisBalompié  316
+RealBetisBalompié.317.fesisRealBetisBalompié.240 RealBetisBalompié  317
+RealBetisBalompié.318.fesisRealBetisBalompié.240 RealBetisBalompié  318
+RealBetisBalompié.319.fesisRealBetisBalompié.240 RealBetisBalompié  319
+RealBetisBalompié.320.fesisRealBetisBalompié.240 RealBetisBalompié  320
+RealBetisBalompié.321.fesisRealBetisBalompié.240 RealBetisBalompié  321
+RealBetisBalompié.322.fesisRealBetisBalompié.240 RealBetisBalompié  322
+RealBetisBalompié.323.fesisRealBetisBalompié.240 RealBetisBalompié  323
+RealBetisBalompié.324.fesisRealBetisBalompié.240 RealBetisBalompié  324
+RealBetisBalompié.325.fesisRealBetisBalompié.240 RealBetisBalompié  325
+RealBetisBalompié.326.fesisRealBetisBalompié.240 RealBetisBalompié  326
+RealBetisBalompié.327.fesisRealBetisBalompié.240 RealBetisBalompié  327
+RealBetisBalompié.328.fesisRealBetisBalompié.240 RealBetisBalompié  328
+RealBetisBalompié.329.fesisRealBetisBalompié.240 RealBetisBalompié  329
+RealBetisBalompié.330.fesisRealBetisBalompié.240 RealBetisBalompié  330
+RealBetisBalompié.331.fesisRealBetisBalompié.240 RealBetisBalompié  331
+RealBetisBalompié.332.fesisRealBetisBalompié.240 RealBetisBalompié  332
+RealBetisBalompié.333.fesisRealBetisBalompié.240 RealBetisBalompié  333
+RealBetisBalompié.334.fesisRealBetisBalompié.240 RealBetisBalompié  334
+RealBetisBalompié.335.fesisRealBetisBalompié.240 RealBetisBalompié  335
+RealBetisBalompié.336.fesisRealBetisBalompié.240 RealBetisBalompié  336
+RealBetisBalompié.337.fesisRealBetisBalompié.240 RealBetisBalompié  337
+RealBetisBalompié.338.fesisRealBetisBalompié.240 RealBetisBalompié  338
+RealBetisBalompié.339.fesisRealBetisBalompié.240 RealBetisBalompié  339
+RealBetisBalompié.340.fesisRealBetisBalompié.240 RealBetisBalompié  340
+RealBetisBalompié.341.fesisRealBetisBalompié.240 RealBetisBalompié  341
+RealBetisBalompié.342.fesisRealBetisBalompié.240 RealBetisBalompié  342
+                                                         y
+RealBetisBalompié.237.fesisRealBetisBalompié.237 -3.574960
+RealBetisBalompié.238.fesisRealBetisBalompié.237 -2.366389
+RealBetisBalompié.239.fesisRealBetisBalompié.237 -2.731080
+RealBetisBalompié.240.fesisRealBetisBalompié.237  1.154933
+RealBetisBalompié.241.fesisRealBetisBalompié.237 -0.630762
+RealBetisBalompié.242.fesisRealBetisBalompié.237 -0.332840
+RealBetisBalompié.243.fesisRealBetisBalompié.237  0.060291
+RealBetisBalompié.244.fesisRealBetisBalompié.237  0.964070
+RealBetisBalompié.245.fesisRealBetisBalompié.237  1.789594
+RealBetisBalompié.246.fesisRealBetisBalompié.237  1.831900
+RealBetisBalompié.247.fesisRealBetisBalompié.237 -0.320259
+RealBetisBalompié.248.fesisRealBetisBalompié.237 -1.607436
+RealBetisBalompié.249.fesisRealBetisBalompié.237  0.548090
+RealBetisBalompié.250.fesisRealBetisBalompié.237  0.542370
+RealBetisBalompié.251.fesisRealBetisBalompié.237  0.170510
+RealBetisBalompié.252.fesisRealBetisBalompié.237  2.397661
+RealBetisBalompié.253.fesisRealBetisBalompié.237  0.368192
+RealBetisBalompié.254.fesisRealBetisBalompié.237  1.220994
+RealBetisBalompié.255.fesisRealBetisBalompié.237 -0.179069
+RealBetisBalompié.256.fesisRealBetisBalompié.237  1.891405
+RealBetisBalompié.257.fesisRealBetisBalompié.237  1.105881
+RealBetisBalompié.258.fesisRealBetisBalompié.237 -0.727394
+RealBetisBalompié.259.fesisRealBetisBalompié.237 -0.990100
+RealBetisBalompié.260.fesisRealBetisBalompié.237 -0.600788
+RealBetisBalompié.261.fesisRealBetisBalompié.237 -0.087329
+RealBetisBalompié.262.fesisRealBetisBalompié.237  1.118680
+RealBetisBalompié.263.fesisRealBetisBalompié.237 -0.237940
+RealBetisBalompié.264.fesisRealBetisBalompié.237 -0.501715
+RealBetisBalompié.265.fesisRealBetisBalompié.237  0.923759
+RealBetisBalompié.266.fesisRealBetisBalompié.237  0.850340
+RealBetisBalompié.267.fesisRealBetisBalompié.237  0.244507
+RealBetisBalompié.268.fesisRealBetisBalompié.237  0.370070
+RealBetisBalompié.269.fesisRealBetisBalompié.237 -0.520283
+RealBetisBalompié.270.fesisRealBetisBalompié.237  1.657593
+RealBetisBalompié.271.fesisRealBetisBalompié.237  1.151980
+RealBetisBalompié.272.fesisRealBetisBalompié.237  1.382791
+RealBetisBalompié.273.fesisRealBetisBalompié.237  1.873615
+RealBetisBalompié.274.fesisRealBetisBalompié.237 -2.059329
+RealBetisBalompié.275.fesisRealBetisBalompié.237  0.120160
+RealBetisBalompié.276.fesisRealBetisBalompié.237  0.266070
+RealBetisBalompié.277.fesisRealBetisBalompié.237  0.402230
+RealBetisBalompié.278.fesisRealBetisBalompié.237 -2.029504
+RealBetisBalompié.279.fesisRealBetisBalompié.237 -1.032397
+RealBetisBalompié.280.fesisRealBetisBalompié.237  0.775841
+RealBetisBalompié.281.fesisRealBetisBalompié.237  1.663755
+RealBetisBalompié.282.fesisRealBetisBalompié.237 -0.566013
+RealBetisBalompié.283.fesisRealBetisBalompié.237  0.149610
+RealBetisBalompié.284.fesisRealBetisBalompié.237  0.828370
+RealBetisBalompié.285.fesisRealBetisBalompié.237 -0.982564
+RealBetisBalompié.286.fesisRealBetisBalompié.237 -0.212340
+RealBetisBalompié.287.fesisRealBetisBalompié.237  1.841585
+RealBetisBalompié.288.fesisRealBetisBalompié.237  1.285950
+RealBetisBalompié.289.fesisRealBetisBalompié.237 -0.603786
+RealBetisBalompié.290.fesisRealBetisBalompié.237  0.429390
+RealBetisBalompié.291.fesisRealBetisBalompié.237  1.132970
+RealBetisBalompié.292.fesisRealBetisBalompié.237 -0.988437
+RealBetisBalompié.293.fesisRealBetisBalompié.237 -1.359410
+RealBetisBalompié.294.fesisRealBetisBalompié.237  0.138759
+RealBetisBalompié.295.fesisRealBetisBalompié.237 -0.817275
+RealBetisBalompié.296.fesisRealBetisBalompié.237  4.546839
+RealBetisBalompié.297.fesisRealBetisBalompié.237  0.073030
+RealBetisBalompié.298.fesisRealBetisBalompié.237 -0.490426
+RealBetisBalompié.299.fesisRealBetisBalompié.237  0.509149
+RealBetisBalompié.300.fesisRealBetisBalompié.237 -0.381528
+RealBetisBalompié.301.fesisRealBetisBalompié.237 -0.568776
+RealBetisBalompié.302.fesisRealBetisBalompié.237  0.717050
+RealBetisBalompié.303.fesisRealBetisBalompié.237  0.545700
+RealBetisBalompié.304.fesisRealBetisBalompié.237 -0.379880
+RealBetisBalompié.305.fesisRealBetisBalompié.237  3.702850
+RealBetisBalompié.306.fesisRealBetisBalompié.237  0.748870
+RealBetisBalompié.307.fesisRealBetisBalompié.237 -0.403203
+RealBetisBalompié.308.fesisRealBetisBalompié.237 -2.872524
+RealBetisBalompié.309.fesisRealBetisBalompié.237 -0.827300
+RealBetisBalompié.310.fesisRealBetisBalompié.237  0.144540
+RealBetisBalompié.311.fesisRealBetisBalompié.237  0.213083
+RealBetisBalompié.312.fesisRealBetisBalompié.237 -0.117290
+RealBetisBalompié.313.fesisRealBetisBalompié.237  2.078660
+RealBetisBalompié.314.fesisRealBetisBalompié.237  0.475340
+RealBetisBalompié.315.fesisRealBetisBalompié.237  0.745264
+RealBetisBalompié.316.fesisRealBetisBalompié.237  0.063490
+RealBetisBalompié.317.fesisRealBetisBalompié.237 -0.365240
+RealBetisBalompié.318.fesisRealBetisBalompié.237 -1.939274
+RealBetisBalompié.319.fesisRealBetisBalompié.237  0.183643
+RealBetisBalompié.320.fesisRealBetisBalompié.237 -0.654662
+RealBetisBalompié.321.fesisRealBetisBalompié.237 -1.326196
+RealBetisBalompié.322.fesisRealBetisBalompié.237  1.793977
+RealBetisBalompié.323.fesisRealBetisBalompié.237 -1.622769
+RealBetisBalompié.324.fesisRealBetisBalompié.237  1.236830
+RealBetisBalompié.325.fesisRealBetisBalompié.237  1.297360
+RealBetisBalompié.326.fesisRealBetisBalompié.237  1.239170
+RealBetisBalompié.327.fesisRealBetisBalompié.237  3.167825
+RealBetisBalompié.328.fesisRealBetisBalompié.237 -0.551680
+RealBetisBalompié.329.fesisRealBetisBalompié.237 -0.301310
+RealBetisBalompié.330.fesisRealBetisBalompié.237  0.466368
+RealBetisBalompié.331.fesisRealBetisBalompié.237 -1.329874
+RealBetisBalompié.332.fesisRealBetisBalompié.237 -1.267620
+RealBetisBalompié.333.fesisRealBetisBalompié.237  1.348698
+RealBetisBalompié.334.fesisRealBetisBalompié.237  0.360560
+RealBetisBalompié.335.fesisRealBetisBalompié.237  0.121539
+RealBetisBalompié.336.fesisRealBetisBalompié.237 -2.855334
+RealBetisBalompié.337.fesisRealBetisBalompié.237 -0.260508
+RealBetisBalompié.338.fesisRealBetisBalompié.237  0.976400
+RealBetisBalompié.339.fesisRealBetisBalompié.237 -1.405341
+RealBetisBalompié.340.fesisRealBetisBalompié.237  0.748371
+RealBetisBalompié.341.fesisRealBetisBalompié.237  0.687510
+RealBetisBalompié.342.fesisRealBetisBalompié.237 -0.168050
+RealBetisBalompié.240.fesisRealBetisBalompié.240  1.154933
+RealBetisBalompié.241.fesisRealBetisBalompié.240 -0.630762
+RealBetisBalompié.242.fesisRealBetisBalompié.240 -0.332840
+RealBetisBalompié.243.fesisRealBetisBalompié.240  0.060291
+RealBetisBalompié.244.fesisRealBetisBalompié.240  0.964070
+RealBetisBalompié.245.fesisRealBetisBalompié.240  1.789594
+RealBetisBalompié.246.fesisRealBetisBalompié.240  1.831900
+RealBetisBalompié.247.fesisRealBetisBalompié.240 -0.320259
+RealBetisBalompié.248.fesisRealBetisBalompié.240 -1.607436
+RealBetisBalompié.249.fesisRealBetisBalompié.240  0.548090
+RealBetisBalompié.250.fesisRealBetisBalompié.240  0.542370
+RealBetisBalompié.251.fesisRealBetisBalompié.240  0.170510
+RealBetisBalompié.252.fesisRealBetisBalompié.240  2.397661
+RealBetisBalompié.253.fesisRealBetisBalompié.240  0.368192
+RealBetisBalompié.254.fesisRealBetisBalompié.240  1.220994
+RealBetisBalompié.255.fesisRealBetisBalompié.240 -0.179069
+RealBetisBalompié.256.fesisRealBetisBalompié.240  1.891405
+RealBetisBalompié.257.fesisRealBetisBalompié.240  1.105881
+RealBetisBalompié.258.fesisRealBetisBalompié.240 -0.727394
+RealBetisBalompié.259.fesisRealBetisBalompié.240 -0.990100
+RealBetisBalompié.260.fesisRealBetisBalompié.240 -0.600788
+RealBetisBalompié.261.fesisRealBetisBalompié.240 -0.087329
+RealBetisBalompié.262.fesisRealBetisBalompié.240  1.118680
+RealBetisBalompié.263.fesisRealBetisBalompié.240 -0.237940
+RealBetisBalompié.264.fesisRealBetisBalompié.240 -0.501715
+RealBetisBalompié.265.fesisRealBetisBalompié.240  0.923759
+RealBetisBalompié.266.fesisRealBetisBalompié.240  0.850340
+RealBetisBalompié.267.fesisRealBetisBalompié.240  0.244507
+RealBetisBalompié.268.fesisRealBetisBalompié.240  0.370070
+RealBetisBalompié.269.fesisRealBetisBalompié.240 -0.520283
+RealBetisBalompié.270.fesisRealBetisBalompié.240  1.657593
+RealBetisBalompié.271.fesisRealBetisBalompié.240  1.151980
+RealBetisBalompié.272.fesisRealBetisBalompié.240  1.382791
+RealBetisBalompié.273.fesisRealBetisBalompié.240  1.873615
+RealBetisBalompié.274.fesisRealBetisBalompié.240 -2.059329
+RealBetisBalompié.275.fesisRealBetisBalompié.240  0.120160
+RealBetisBalompié.276.fesisRealBetisBalompié.240  0.266070
+RealBetisBalompié.277.fesisRealBetisBalompié.240  0.402230
+RealBetisBalompié.278.fesisRealBetisBalompié.240 -2.029504
+RealBetisBalompié.279.fesisRealBetisBalompié.240 -1.032397
+RealBetisBalompié.280.fesisRealBetisBalompié.240  0.775841
+RealBetisBalompié.281.fesisRealBetisBalompié.240  1.663755
+RealBetisBalompié.282.fesisRealBetisBalompié.240 -0.566013
+RealBetisBalompié.283.fesisRealBetisBalompié.240  0.149610
+RealBetisBalompié.284.fesisRealBetisBalompié.240  0.828370
+RealBetisBalompié.285.fesisRealBetisBalompié.240 -0.982564
+RealBetisBalompié.286.fesisRealBetisBalompié.240 -0.212340
+RealBetisBalompié.287.fesisRealBetisBalompié.240  1.841585
+RealBetisBalompié.288.fesisRealBetisBalompié.240  1.285950
+RealBetisBalompié.289.fesisRealBetisBalompié.240 -0.603786
+RealBetisBalompié.290.fesisRealBetisBalompié.240  0.429390
+RealBetisBalompié.291.fesisRealBetisBalompié.240  1.132970
+RealBetisBalompié.292.fesisRealBetisBalompié.240 -0.988437
+RealBetisBalompié.293.fesisRealBetisBalompié.240 -1.359410
+RealBetisBalompié.294.fesisRealBetisBalompié.240  0.138759
+RealBetisBalompié.295.fesisRealBetisBalompié.240 -0.817275
+RealBetisBalompié.296.fesisRealBetisBalompié.240  4.546839
+RealBetisBalompié.297.fesisRealBetisBalompié.240  0.073030
+RealBetisBalompié.298.fesisRealBetisBalompié.240 -0.490426
+RealBetisBalompié.299.fesisRealBetisBalompié.240  0.509149
+RealBetisBalompié.300.fesisRealBetisBalompié.240 -0.381528
+RealBetisBalompié.301.fesisRealBetisBalompié.240 -0.568776
+RealBetisBalompié.302.fesisRealBetisBalompié.240  0.717050
+RealBetisBalompié.303.fesisRealBetisBalompié.240  0.545700
+RealBetisBalompié.304.fesisRealBetisBalompié.240 -0.379880
+RealBetisBalompié.305.fesisRealBetisBalompié.240  3.702850
+RealBetisBalompié.306.fesisRealBetisBalompié.240  0.748870
+RealBetisBalompié.307.fesisRealBetisBalompié.240 -0.403203
+RealBetisBalompié.308.fesisRealBetisBalompié.240 -2.872524
+RealBetisBalompié.309.fesisRealBetisBalompié.240 -0.827300
+RealBetisBalompié.310.fesisRealBetisBalompié.240  0.144540
+RealBetisBalompié.311.fesisRealBetisBalompié.240  0.213083
+RealBetisBalompié.312.fesisRealBetisBalompié.240 -0.117290
+RealBetisBalompié.313.fesisRealBetisBalompié.240  2.078660
+RealBetisBalompié.314.fesisRealBetisBalompié.240  0.475340
+RealBetisBalompié.315.fesisRealBetisBalompié.240  0.745264
+RealBetisBalompié.316.fesisRealBetisBalompié.240  0.063490
+RealBetisBalompié.317.fesisRealBetisBalompié.240 -0.365240
+RealBetisBalompié.318.fesisRealBetisBalompié.240 -1.939274
+RealBetisBalompié.319.fesisRealBetisBalompié.240  0.183643
+RealBetisBalompié.320.fesisRealBetisBalompié.240 -0.654662
+RealBetisBalompié.321.fesisRealBetisBalompié.240 -1.326196
+RealBetisBalompié.322.fesisRealBetisBalompié.240  1.793977
+RealBetisBalompié.323.fesisRealBetisBalompié.240 -1.622769
+RealBetisBalompié.324.fesisRealBetisBalompié.240  1.236830
+RealBetisBalompié.325.fesisRealBetisBalompié.240  1.297360
+RealBetisBalompié.326.fesisRealBetisBalompié.240  1.239170
+RealBetisBalompié.327.fesisRealBetisBalompié.240  3.167825
+RealBetisBalompié.328.fesisRealBetisBalompié.240 -0.551680
+RealBetisBalompié.329.fesisRealBetisBalompié.240 -0.301310
+RealBetisBalompié.330.fesisRealBetisBalompié.240  0.466368
+RealBetisBalompié.331.fesisRealBetisBalompié.240 -1.329874
+RealBetisBalompié.332.fesisRealBetisBalompié.240 -1.267620
+RealBetisBalompié.333.fesisRealBetisBalompié.240  1.348698
+RealBetisBalompié.334.fesisRealBetisBalompié.240  0.360560
+RealBetisBalompié.335.fesisRealBetisBalompié.240  0.121539
+RealBetisBalompié.336.fesisRealBetisBalompié.240 -2.855334
+RealBetisBalompié.337.fesisRealBetisBalompié.240 -0.260508
+RealBetisBalompié.338.fesisRealBetisBalompié.240  0.976400
+RealBetisBalompié.339.fesisRealBetisBalompié.240 -1.405341
+RealBetisBalompié.340.fesisRealBetisBalompié.240  0.748371
+RealBetisBalompié.341.fesisRealBetisBalompié.240  0.687510
+RealBetisBalompié.342.fesisRealBetisBalompié.240 -0.168050
+                                                                       name
+RealBetisBalompié.237.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.238.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.239.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.240.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.241.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.242.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.243.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.244.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.245.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.246.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.247.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.248.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.249.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.250.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.251.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.252.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.253.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.254.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.255.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.256.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.257.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.258.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.259.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.260.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.261.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.262.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.263.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.264.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.265.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.266.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.267.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.268.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.269.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.270.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.271.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.272.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.273.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.274.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.275.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.276.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.277.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.278.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.279.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.280.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.281.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.282.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.283.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.284.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.285.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.286.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.287.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.288.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.289.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.290.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.291.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.292.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.293.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.294.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.295.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.296.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.297.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.298.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.299.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.300.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.301.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.302.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.303.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.304.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.305.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.306.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.307.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.308.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.309.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.310.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.311.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.312.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.313.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.314.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.315.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.316.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.317.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.318.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.319.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.320.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.321.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.322.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.323.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.324.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.325.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.326.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.327.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.328.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.329.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.330.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.331.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.332.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.333.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.334.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.335.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.336.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.337.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.338.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.339.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.340.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.341.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.342.fesisRealBetisBalompié.237 fesisRealBetisBalompié.237
+RealBetisBalompié.240.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.241.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.242.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.243.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.244.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.245.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.246.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.247.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.248.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.249.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.250.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.251.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.252.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.253.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.254.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.255.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.256.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.257.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.258.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.259.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.260.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.261.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.262.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.263.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.264.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.265.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.266.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.267.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.268.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.269.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.270.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.271.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.272.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.273.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.274.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.275.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.276.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.277.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.278.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.279.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.280.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.281.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.282.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.283.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.284.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.285.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.286.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.287.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.288.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.289.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.290.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.291.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.292.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.293.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.294.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.295.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.296.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.297.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.298.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.299.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.300.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.301.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.302.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.303.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.304.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.305.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.306.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.307.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.308.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.309.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.310.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.311.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.312.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.313.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.314.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.315.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.316.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.317.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.318.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.319.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.320.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.321.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.322.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.323.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.324.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.325.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.326.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.327.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.328.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.329.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.330.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.331.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.332.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.333.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.334.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.335.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.336.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.337.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.338.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.339.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.340.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.341.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+RealBetisBalompié.342.fesisRealBetisBalompié.240 fesisRealBetisBalompié.240
+                                                 value
+RealBetisBalompié.237.fesisRealBetisBalompié.237     1
+RealBetisBalompié.238.fesisRealBetisBalompié.237     1
+RealBetisBalompié.239.fesisRealBetisBalompié.237     1
+RealBetisBalompié.240.fesisRealBetisBalompié.237     1
+RealBetisBalompié.241.fesisRealBetisBalompié.237     1
+RealBetisBalompié.242.fesisRealBetisBalompié.237     1
+RealBetisBalompié.243.fesisRealBetisBalompié.237     1
+RealBetisBalompié.244.fesisRealBetisBalompié.237     1
+RealBetisBalompié.245.fesisRealBetisBalompié.237     1
+RealBetisBalompié.246.fesisRealBetisBalompié.237     1
+RealBetisBalompié.247.fesisRealBetisBalompié.237     1
+RealBetisBalompié.248.fesisRealBetisBalompié.237     1
+RealBetisBalompié.249.fesisRealBetisBalompié.237     1
+RealBetisBalompié.250.fesisRealBetisBalompié.237     1
+RealBetisBalompié.251.fesisRealBetisBalompié.237     1
+RealBetisBalompié.252.fesisRealBetisBalompié.237     1
+RealBetisBalompié.253.fesisRealBetisBalompié.237     1
+RealBetisBalompié.254.fesisRealBetisBalompié.237     1
+RealBetisBalompié.255.fesisRealBetisBalompié.237     1
+RealBetisBalompié.256.fesisRealBetisBalompié.237     1
+RealBetisBalompié.257.fesisRealBetisBalompié.237     1
+RealBetisBalompié.258.fesisRealBetisBalompié.237     1
+RealBetisBalompié.259.fesisRealBetisBalompié.237     1
+RealBetisBalompié.260.fesisRealBetisBalompié.237     1
+RealBetisBalompié.261.fesisRealBetisBalompié.237     1
+RealBetisBalompié.262.fesisRealBetisBalompié.237     1
+RealBetisBalompié.263.fesisRealBetisBalompié.237     1
+RealBetisBalompié.264.fesisRealBetisBalompié.237     1
+RealBetisBalompié.265.fesisRealBetisBalompié.237     1
+RealBetisBalompié.266.fesisRealBetisBalompié.237     1
+RealBetisBalompié.267.fesisRealBetisBalompié.237     1
+RealBetisBalompié.268.fesisRealBetisBalompié.237     1
+RealBetisBalompié.269.fesisRealBetisBalompié.237     1
+RealBetisBalompié.270.fesisRealBetisBalompié.237     1
+RealBetisBalompié.271.fesisRealBetisBalompié.237     1
+RealBetisBalompié.272.fesisRealBetisBalompié.237     1
+RealBetisBalompié.273.fesisRealBetisBalompié.237     1
+RealBetisBalompié.274.fesisRealBetisBalompié.237     1
+RealBetisBalompié.275.fesisRealBetisBalompié.237     1
+RealBetisBalompié.276.fesisRealBetisBalompié.237     1
+RealBetisBalompié.277.fesisRealBetisBalompié.237     1
+RealBetisBalompié.278.fesisRealBetisBalompié.237     1
+RealBetisBalompié.279.fesisRealBetisBalompié.237     1
+RealBetisBalompié.280.fesisRealBetisBalompié.237     1
+RealBetisBalompié.281.fesisRealBetisBalompié.237     1
+RealBetisBalompié.282.fesisRealBetisBalompié.237     1
+RealBetisBalompié.283.fesisRealBetisBalompié.237     1
+RealBetisBalompié.284.fesisRealBetisBalompié.237     1
+RealBetisBalompié.285.fesisRealBetisBalompié.237     1
+RealBetisBalompié.286.fesisRealBetisBalompié.237     1
+RealBetisBalompié.287.fesisRealBetisBalompié.237     1
+RealBetisBalompié.288.fesisRealBetisBalompié.237     1
+RealBetisBalompié.289.fesisRealBetisBalompié.237     1
+RealBetisBalompié.290.fesisRealBetisBalompié.237     1
+RealBetisBalompié.291.fesisRealBetisBalompié.237     1
+RealBetisBalompié.292.fesisRealBetisBalompié.237     1
+RealBetisBalompié.293.fesisRealBetisBalompié.237     1
+RealBetisBalompié.294.fesisRealBetisBalompié.237     1
+RealBetisBalompié.295.fesisRealBetisBalompié.237     1
+RealBetisBalompié.296.fesisRealBetisBalompié.237     1
+RealBetisBalompié.297.fesisRealBetisBalompié.237     1
+RealBetisBalompié.298.fesisRealBetisBalompié.237     1
+RealBetisBalompié.299.fesisRealBetisBalompié.237     1
+RealBetisBalompié.300.fesisRealBetisBalompié.237     1
+RealBetisBalompié.301.fesisRealBetisBalompié.237     1
+RealBetisBalompié.302.fesisRealBetisBalompié.237     1
+RealBetisBalompié.303.fesisRealBetisBalompié.237     1
+RealBetisBalompié.304.fesisRealBetisBalompié.237     1
+RealBetisBalompié.305.fesisRealBetisBalompié.237     1
+RealBetisBalompié.306.fesisRealBetisBalompié.237     1
+RealBetisBalompié.307.fesisRealBetisBalompié.237     1
+RealBetisBalompié.308.fesisRealBetisBalompié.237     1
+RealBetisBalompié.309.fesisRealBetisBalompié.237     1
+RealBetisBalompié.310.fesisRealBetisBalompié.237     1
+RealBetisBalompié.311.fesisRealBetisBalompié.237     1
+RealBetisBalompié.312.fesisRealBetisBalompié.237     1
+RealBetisBalompié.313.fesisRealBetisBalompié.237     1
+RealBetisBalompié.314.fesisRealBetisBalompié.237     1
+RealBetisBalompié.315.fesisRealBetisBalompié.237     1
+RealBetisBalompié.316.fesisRealBetisBalompié.237     1
+RealBetisBalompié.317.fesisRealBetisBalompié.237     1
+RealBetisBalompié.318.fesisRealBetisBalompié.237     1
+RealBetisBalompié.319.fesisRealBetisBalompié.237     1
+RealBetisBalompié.320.fesisRealBetisBalompié.237     1
+RealBetisBalompié.321.fesisRealBetisBalompié.237     1
+RealBetisBalompié.322.fesisRealBetisBalompié.237     1
+RealBetisBalompié.323.fesisRealBetisBalompié.237     1
+RealBetisBalompié.324.fesisRealBetisBalompié.237     1
+RealBetisBalompié.325.fesisRealBetisBalompié.237     1
+RealBetisBalompié.326.fesisRealBetisBalompié.237     1
+RealBetisBalompié.327.fesisRealBetisBalompié.237     1
+RealBetisBalompié.328.fesisRealBetisBalompié.237     1
+RealBetisBalompié.329.fesisRealBetisBalompié.237     1
+RealBetisBalompié.330.fesisRealBetisBalompié.237     1
+RealBetisBalompié.331.fesisRealBetisBalompié.237     1
+RealBetisBalompié.332.fesisRealBetisBalompié.237     1
+RealBetisBalompié.333.fesisRealBetisBalompié.237     1
+RealBetisBalompié.334.fesisRealBetisBalompié.237     1
+RealBetisBalompié.335.fesisRealBetisBalompié.237     1
+RealBetisBalompié.336.fesisRealBetisBalompié.237     1
+RealBetisBalompié.337.fesisRealBetisBalompié.237     1
+RealBetisBalompié.338.fesisRealBetisBalompié.237     1
+RealBetisBalompié.339.fesisRealBetisBalompié.237     1
+RealBetisBalompié.340.fesisRealBetisBalompié.237     1
+RealBetisBalompié.341.fesisRealBetisBalompié.237     1
+RealBetisBalompié.342.fesisRealBetisBalompié.237     1
+RealBetisBalompié.240.fesisRealBetisBalompié.240     1
+RealBetisBalompié.241.fesisRealBetisBalompié.240     1
+RealBetisBalompié.242.fesisRealBetisBalompié.240     1
+RealBetisBalompié.243.fesisRealBetisBalompié.240     1
+RealBetisBalompié.244.fesisRealBetisBalompié.240     1
+RealBetisBalompié.245.fesisRealBetisBalompié.240     1
+RealBetisBalompié.246.fesisRealBetisBalompié.240     1
+RealBetisBalompié.247.fesisRealBetisBalompié.240     1
+RealBetisBalompié.248.fesisRealBetisBalompié.240     1
+RealBetisBalompié.249.fesisRealBetisBalompié.240     1
+RealBetisBalompié.250.fesisRealBetisBalompié.240     1
+RealBetisBalompié.251.fesisRealBetisBalompié.240     1
+RealBetisBalompié.252.fesisRealBetisBalompié.240     1
+RealBetisBalompié.253.fesisRealBetisBalompié.240     1
+RealBetisBalompié.254.fesisRealBetisBalompié.240     1
+RealBetisBalompié.255.fesisRealBetisBalompié.240     1
+RealBetisBalompié.256.fesisRealBetisBalompié.240     1
+RealBetisBalompié.257.fesisRealBetisBalompié.240     1
+RealBetisBalompié.258.fesisRealBetisBalompié.240     1
+RealBetisBalompié.259.fesisRealBetisBalompié.240     1
+RealBetisBalompié.260.fesisRealBetisBalompié.240     1
+RealBetisBalompié.261.fesisRealBetisBalompié.240     1
+RealBetisBalompié.262.fesisRealBetisBalompié.240     1
+RealBetisBalompié.263.fesisRealBetisBalompié.240     1
+RealBetisBalompié.264.fesisRealBetisBalompié.240     1
+RealBetisBalompié.265.fesisRealBetisBalompié.240     1
+RealBetisBalompié.266.fesisRealBetisBalompié.240     1
+RealBetisBalompié.267.fesisRealBetisBalompié.240     1
+RealBetisBalompié.268.fesisRealBetisBalompié.240     1
+RealBetisBalompié.269.fesisRealBetisBalompié.240     1
+RealBetisBalompié.270.fesisRealBetisBalompié.240     1
+RealBetisBalompié.271.fesisRealBetisBalompié.240     1
+RealBetisBalompié.272.fesisRealBetisBalompié.240     1
+RealBetisBalompié.273.fesisRealBetisBalompié.240     1
+RealBetisBalompié.274.fesisRealBetisBalompié.240     1
+RealBetisBalompié.275.fesisRealBetisBalompié.240     1
+RealBetisBalompié.276.fesisRealBetisBalompié.240     1
+RealBetisBalompié.277.fesisRealBetisBalompié.240     1
+RealBetisBalompié.278.fesisRealBetisBalompié.240     1
+RealBetisBalompié.279.fesisRealBetisBalompié.240     1
+RealBetisBalompié.280.fesisRealBetisBalompié.240     1
+RealBetisBalompié.281.fesisRealBetisBalompié.240     1
+RealBetisBalompié.282.fesisRealBetisBalompié.240     1
+RealBetisBalompié.283.fesisRealBetisBalompié.240     1
+RealBetisBalompié.284.fesisRealBetisBalompié.240     1
+RealBetisBalompié.285.fesisRealBetisBalompié.240     1
+RealBetisBalompié.286.fesisRealBetisBalompié.240     1
+RealBetisBalompié.287.fesisRealBetisBalompié.240     1
+RealBetisBalompié.288.fesisRealBetisBalompié.240     1
+RealBetisBalompié.289.fesisRealBetisBalompié.240     1
+RealBetisBalompié.290.fesisRealBetisBalompié.240     1
+RealBetisBalompié.291.fesisRealBetisBalompié.240     1
+RealBetisBalompié.292.fesisRealBetisBalompié.240     1
+RealBetisBalompié.293.fesisRealBetisBalompié.240     1
+RealBetisBalompié.294.fesisRealBetisBalompié.240     1
+RealBetisBalompié.295.fesisRealBetisBalompié.240     1
+RealBetisBalompié.296.fesisRealBetisBalompié.240     1
+RealBetisBalompié.297.fesisRealBetisBalompié.240     1
+RealBetisBalompié.298.fesisRealBetisBalompié.240     1
+RealBetisBalompié.299.fesisRealBetisBalompié.240     1
+RealBetisBalompié.300.fesisRealBetisBalompié.240     1
+RealBetisBalompié.301.fesisRealBetisBalompié.240     1
+RealBetisBalompié.302.fesisRealBetisBalompié.240     1
+RealBetisBalompié.303.fesisRealBetisBalompié.240     1
+RealBetisBalompié.304.fesisRealBetisBalompié.240     1
+RealBetisBalompié.305.fesisRealBetisBalompié.240     1
+RealBetisBalompié.306.fesisRealBetisBalompié.240     1
+RealBetisBalompié.307.fesisRealBetisBalompié.240     1
+RealBetisBalompié.308.fesisRealBetisBalompié.240     1
+RealBetisBalompié.309.fesisRealBetisBalompié.240     1
+RealBetisBalompié.310.fesisRealBetisBalompié.240     1
+RealBetisBalompié.311.fesisRealBetisBalompié.240     1
+RealBetisBalompié.312.fesisRealBetisBalompié.240     1
+RealBetisBalompié.313.fesisRealBetisBalompié.240     1
+RealBetisBalompié.314.fesisRealBetisBalompié.240     1
+RealBetisBalompié.315.fesisRealBetisBalompié.240     1
+RealBetisBalompié.316.fesisRealBetisBalompié.240     1
+RealBetisBalompié.317.fesisRealBetisBalompié.240     1
+RealBetisBalompié.318.fesisRealBetisBalompié.240     1
+RealBetisBalompié.319.fesisRealBetisBalompié.240     1
+RealBetisBalompié.320.fesisRealBetisBalompié.240     1
+RealBetisBalompié.321.fesisRealBetisBalompié.240     1
+RealBetisBalompié.322.fesisRealBetisBalompié.240     1
+RealBetisBalompié.323.fesisRealBetisBalompié.240     1
+RealBetisBalompié.324.fesisRealBetisBalompié.240     1
+RealBetisBalompié.325.fesisRealBetisBalompié.240     1
+RealBetisBalompié.326.fesisRealBetisBalompié.240     1
+RealBetisBalompié.327.fesisRealBetisBalompié.240     1
+RealBetisBalompié.328.fesisRealBetisBalompié.240     1
+RealBetisBalompié.329.fesisRealBetisBalompié.240     1
+RealBetisBalompié.330.fesisRealBetisBalompié.240     1
+RealBetisBalompié.331.fesisRealBetisBalompié.240     1
+RealBetisBalompié.332.fesisRealBetisBalompié.240     1
+RealBetisBalompié.333.fesisRealBetisBalompié.240     1
+RealBetisBalompié.334.fesisRealBetisBalompié.240     1
+RealBetisBalompié.335.fesisRealBetisBalompié.240     1
+RealBetisBalompié.336.fesisRealBetisBalompié.240     1
+RealBetisBalompié.337.fesisRealBetisBalompié.240     1
+RealBetisBalompié.338.fesisRealBetisBalompié.240     1
+RealBetisBalompié.339.fesisRealBetisBalompié.240     1
+RealBetisBalompié.340.fesisRealBetisBalompié.240     1
+RealBetisBalompié.341.fesisRealBetisBalompié.240     1
+RealBetisBalompié.342.fesisRealBetisBalompié.240     1
+
+2026-11-28 11:54:24 | DONE

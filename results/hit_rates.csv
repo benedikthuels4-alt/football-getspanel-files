@@ -1,4 +1,5 @@
 dummy,fesis breaks,in-season changes,breaks exactly at a change,breaks within ±3 of a change,changes found exactly,changes found within ±3
+fesis_10season_noiis,94,348,0 (0.0%),7 (7.4%),0 (0.0%),6 (1.7%)
 fesis_1season_iis,44,348,1 (2.3%),4 (9.1%),1 (0.3%),4 (1.1%)
 fesis_1season_noiis,101,348,1 (1.0%),9 (8.9%),1 (0.3%),8 (2.3%)
 fesis_2season_iis,56,348,1 (1.8%),5 (8.9%),1 (0.3%),5 (1.4%)
@@ -15,4 +16,5 @@ fesis_7season_iis,36,227,0 (0.0%),1 (2.8%),0 (0.0%),1 (0.4%)
 fesis_7season_noiis,72,227,0 (0.0%),6 (8.3%),0 (0.0%),4 (1.8%)
 fesis_8season_iis,40,270,0 (0.0%),2 (5.0%),0 (0.0%),2 (0.7%)
 fesis_8season_noiis,75,270,0 (0.0%),3 (4.0%),0 (0.0%),3 (1.1%)
+fesis_9season_iis,47,317,0 (0.0%),2 (4.3%),0 (0.0%),2 (0.6%)
 fesis_9season_noiis,84,317,0 (0.0%),4 (4.8%),0 (0.0%),3 (0.9%)
