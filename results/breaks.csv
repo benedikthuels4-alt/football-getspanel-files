@@ -1,95 +1,85 @@
 run,league,type,team,season,matchday,period
-bundesliga_2014,bundesliga,fesis,Borussia Dortmund,2014,23,23
-bundesliga_2014,bundesliga,fesis,Borussia Dortmund,2014,24,24
-bundesliga_2014,bundesliga,fesis,FC Schalke 04,2014,23,23
-bundesliga_2014,bundesliga,fesis,FC Schalke 04,2014,24,24
-bundesliga_2014,bundesliga,fesis,VfB Stuttgart,2014,32,32
-bundesliga_2015,bundesliga,fesis,Bayern Munich,2015,23,23
-bundesliga_2015,bundesliga,fesis,Eintracht Frankfurt,2015,16,16
-bundesliga_2015,bundesliga,fesis,Eintracht Frankfurt,2015,17,17
-bundesliga_2015,bundesliga,fesis,VfB Stuttgart,2015,27,27
-bundesliga_2016,bundesliga,fesis,Borussia Dortmund,2016,22,22
-bundesliga_2016,bundesliga,fesis,Borussia Dortmund,2016,24,24
-bundesliga_2016,bundesliga,fesis,RB Leipzig,2016,16,16
-bundesliga_2016,bundesliga,fesis,RB Leipzig,2016,17,17
-bundesliga_2017,bundesliga,fesis,Borussia Dortmund,2017,8,8
-bundesliga_2017,bundesliga,fesis,Borussia Dortmund,2017,28,28
-bundesliga_2017,bundesliga,fesis,Borussia Dortmund,2017,29,29
-bundesliga_2018,bundesliga,fesis,Borussia Mönchengladbach,2018,24,24
-bundesliga_2018,bundesliga,fesis,Borussia Mönchengladbach,2018,25,25
-bundesliga_2018,bundesliga,fesis,FC Augsburg,2018,22,22
-bundesliga_2019,bundesliga,fesis,1.FSV Mainz 05,2019,27,27
-bundesliga_2019,bundesliga,fesis,1.FSV Mainz 05,2019,28,28
-bundesliga_2019,bundesliga,fesis,Borussia Dortmund,2019,34,34
-bundesliga_2019,bundesliga,fesis,SV Werder Bremen,2019,15,15
-bundesliga_2019,bundesliga,fesis,SV Werder Bremen,2019,16,16
-bundesliga_2019,bundesliga,fesis,TSG 1899 Hoffenheim,2019,32,32
-bundesliga_2020,bundesliga,fesis,1.FC Union Berlin,2020,30,30
-bundesliga_2020,bundesliga,fesis,1.FC Union Berlin,2020,31,31
-bundesliga_2020,bundesliga,fesis,Borussia Dortmund,2020,30,30
-bundesliga_2020,bundesliga,fesis,Borussia Dortmund,2020,31,31
-bundesliga_2020,bundesliga,fesis,SC Freiburg,2020,10,10
-bundesliga_2020,bundesliga,fesis,SC Freiburg,2020,16,16
-bundesliga_2021,bundesliga,fesis,Borussia Mönchengladbach,2021,19,19
-bundesliga_2021,bundesliga,fesis,Borussia Mönchengladbach,2021,20,20
-bundesliga_2022,bundesliga,fesis,Borussia Dortmund,2022,30,30
-laliga_2014,laliga,fesis,Celta de Vigo,2014,31,31
-laliga_2014,laliga,fesis,Celta de Vigo,2014,32,32
-laliga_2014,laliga,fesis,Córdoba CF,2014,35,35
-laliga_2014,laliga,fesis,Granada CF,2014,29,29
-laliga_2014,laliga,fesis,Granada CF,2014,30,30
-laliga_2014,laliga,fesis,Rayo Vallecano,2014,31,31
-laliga_2014,laliga,fesis,Rayo Vallecano,2014,32,32
-laliga_2016,laliga,fesis,Atlético de Madrid,2016,9,9
-laliga_2017,laliga,fesis,Celta de Vigo,2017,38,38
-laliga_2017,laliga,fesis,Deportivo Alavés,2017,14,14
-laliga_2017,laliga,fesis,Deportivo Alavés,2017,18,18
-laliga_2017,laliga,fesis,Deportivo de La Coruña,2017,16,16
-laliga_2017,laliga,fesis,Deportivo de La Coruña,2017,17,17
-laliga_2017,laliga,fesis,FC Barcelona,2017,15,15
-laliga_2017,laliga,fesis,FC Barcelona,2017,18,18
-laliga_2017,laliga,fesis,Villarreal CF,2017,31,31
-laliga_2017,laliga,fesis,Villarreal CF,2017,32,32
-laliga_2018,laliga,fesis,Girona FC,2018,24,24
-laliga_2018,laliga,fesis,Girona FC,2018,29,29
-laliga_2018,laliga,fesis,Levante UD,2018,21,21
-laliga_2018,laliga,fesis,Levante UD,2018,22,22
-laliga_2019,laliga,fesis,CD Leganés,2019,11,11
-laliga_2019,laliga,fesis,CD Leganés,2019,12,12
-laliga_2020,laliga,fesis,Levante UD,2020,26,26
-laliga_2020,laliga,fesis,Levante UD,2020,27,27
-laliga_2020,laliga,fesis,Real Betis Balompié,2020,9,9
-laliga_2020,laliga,fesis,Real Betis Balompié,2020,12,12
-laliga_2021,laliga,fesis,Cádiz CF,2021,24,24
-laliga_2021,laliga,fesis,FC Barcelona,2021,24,24
-laliga_2021,laliga,fesis,FC Barcelona,2021,30,30
-laliga_2021,laliga,fesis,Real Betis Balompié,2021,30,30
-laliga_2021,laliga,fesis,Real Betis Balompié,2021,31,31
-laliga_2021,laliga,fesis,Real Madrid,2021,29,29
-laliga_2021,laliga,fesis,Real Madrid,2021,30,30
-laliga_2021,laliga,fesis,Villarreal CF,2021,25,25
-laliga_2021,laliga,fesis,Villarreal CF,2021,27,27
-laliga_2022,laliga,fesis,CA Osasuna,2022,6,6
-laliga_2022,laliga,fesis,Cádiz CF,2022,12,12
-laliga_2022,laliga,fesis,Elche CF,2022,24,24
-pl_2015,pl,fesis,AFC Bournemouth,2015,9,9
-pl_2015,pl,fesis,AFC Bournemouth,2015,11,11
-pl_2015,pl,fesis,Swansea City,2015,4,4
-pl_2016,pl,fesis,Hull City,2016,5,5
-pl_2016,pl,fesis,Hull City,2016,9,9
-pl_2018,pl,fesis,Burnley FC,2018,16,16
-pl_2018,pl,fesis,Everton FC,2018,31,31
-pl_2019,pl,fesis,Brighton & Hove Albion,2019,35,35
-pl_2019,pl,fesis,Brighton & Hove Albion,2019,36,36
-pl_2019,pl,fesis,Manchester City,2019,31,31
-pl_2019,pl,fesis,Manchester City,2019,32,32
-pl_2019,pl,fesis,Watford FC,2019,6,6
-pl_2019,pl,fesis,Watford FC,2019,7,7
-pl_2020,pl,fesis,Aston Villa,2020,19,19
-pl_2020,pl,fesis,Manchester United,2020,4,4
-pl_2021,pl,fesis,Arsenal FC,2021,4,4
-pl_2021,pl,fesis,Tottenham Hotspur,2021,6,6
-pl_2022,pl,fesis,Fulham FC,2022,8,8
-pl_2022,pl,fesis,Fulham FC,2022,10,10
-pl_2022,pl,fesis,Manchester United,2022,25,25
-pl_2022,pl,fesis,Manchester United,2022,28,28
+bundesliga_2014-2022,bundesliga,fesis,1.FC Union Berlin,2020,30,234
+bundesliga_2014-2022,bundesliga,fesis,1.FC Union Berlin,2020,31,235
+bundesliga_2014-2022,bundesliga,fesis,1.FSV Mainz 05,2019,27,197
+bundesliga_2014-2022,bundesliga,fesis,1.FSV Mainz 05,2019,28,198
+bundesliga_2014-2022,bundesliga,fesis,Bayer 04 Leverkusen,2021,19,257
+bundesliga_2014-2022,bundesliga,fesis,Bayer 04 Leverkusen,2021,20,258
+bundesliga_2014-2022,bundesliga,fesis,Bayern Munich,2018,24,160
+bundesliga_2014-2022,bundesliga,fesis,Bayern Munich,2018,31,167
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2015,1,35
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2016,22,90
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2016,24,92
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2020,30,234
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2020,31,235
+bundesliga_2014-2022,bundesliga,fesis,Borussia Dortmund,2022,30,302
+bundesliga_2014-2022,bundesliga,fesis,Borussia Mönchengladbach,2018,24,160
+bundesliga_2014-2022,bundesliga,fesis,Borussia Mönchengladbach,2018,25,161
+bundesliga_2014-2022,bundesliga,fesis,Borussia Mönchengladbach,2021,19,257
+bundesliga_2014-2022,bundesliga,fesis,Borussia Mönchengladbach,2021,20,258
+bundesliga_2014-2022,bundesliga,fesis,Eintracht Frankfurt,2015,16,50
+bundesliga_2014-2022,bundesliga,fesis,Eintracht Frankfurt,2015,17,51
+bundesliga_2014-2022,bundesliga,fesis,FC Augsburg,2018,21,157
+bundesliga_2014-2022,bundesliga,fesis,FC Schalke 04,2019,10,180
+bundesliga_2014-2022,bundesliga,fesis,RB Leipzig,2016,16,84
+bundesliga_2014-2022,bundesliga,fesis,RB Leipzig,2016,17,85
+bundesliga_2014-2022,bundesliga,fesis,RB Leipzig,2018,5,141
+bundesliga_2014-2022,bundesliga,fesis,SC Freiburg,2020,9,213
+bundesliga_2014-2022,bundesliga,fesis,TSG 1899 Hoffenheim,2016,2,70
+bundesliga_2014-2022,bundesliga,fesis,TSG 1899 Hoffenheim,2019,32,202
+bundesliga_2014-2022,bundesliga,fesis,TSG 1899 Hoffenheim,2020,1,205
+laliga_2014-2022,laliga,fesis,Celta de Vigo,2014,31,31
+laliga_2014-2022,laliga,fesis,Celta de Vigo,2014,32,32
+laliga_2014-2022,laliga,fesis,Celta de Vigo,2017,38,152
+laliga_2014-2022,laliga,fesis,Celta de Vigo,2018,1,153
+laliga_2014-2022,laliga,fesis,Córdoba CF,2014,35,35
+laliga_2014-2022,laliga,fesis,Deportivo de La Coruña,2017,16,130
+laliga_2014-2022,laliga,fesis,Deportivo de La Coruña,2017,17,131
+laliga_2014-2022,laliga,fesis,FC Barcelona,2017,15,129
+laliga_2014-2022,laliga,fesis,FC Barcelona,2017,18,132
+laliga_2014-2022,laliga,fesis,FC Barcelona,2021,26,292
+laliga_2014-2022,laliga,fesis,FC Barcelona,2021,29,295
+laliga_2014-2022,laliga,fesis,FC Barcelona,2022,2,306
+laliga_2014-2022,laliga,fesis,FC Barcelona,2022,14,318
+laliga_2014-2022,laliga,fesis,Getafe CF,2015,34,72
+laliga_2014-2022,laliga,fesis,Granada CF,2014,29,29
+laliga_2014-2022,laliga,fesis,Granada CF,2014,30,30
+laliga_2014-2022,laliga,fesis,Rayo Vallecano,2014,31,31
+laliga_2014-2022,laliga,fesis,Rayo Vallecano,2014,32,32
+laliga_2014-2022,laliga,fesis,Real Betis Balompié,2020,9,237
+laliga_2014-2022,laliga,fesis,Real Betis Balompié,2020,12,240
+laliga_2014-2022,laliga,fesis,Real Betis Balompié,2021,30,296
+laliga_2014-2022,laliga,fesis,Real Betis Balompié,2021,31,297
+laliga_2014-2022,laliga,fesis,Real Madrid,2018,3,155
+laliga_2014-2022,laliga,fesis,Real Sociedad,2020,20,248
+laliga_2014-2022,laliga,fesis,Real Sociedad,2020,27,255
+laliga_2014-2022,laliga,fesis,Real Sociedad,2020,32,260
+laliga_2014-2022,laliga,fesis,SD Eibar,2014,38,38
+laliga_2014-2022,laliga,fesis,Sevilla FC,2021,15,281
+laliga_2014-2022,laliga,fesis,Valencia CF,2018,33,185
+laliga_2014-2022,laliga,fesis,Villarreal CF,2021,15,281
+laliga_2014-2022,laliga,fesis,Villarreal CF,2021,27,293
+pl_2014-2022,pl,fesis,Arsenal FC,2016,9,85
+pl_2014-2022,pl,fesis,Arsenal FC,2021,2,268
+pl_2014-2022,pl,fesis,Arsenal FC,2021,4,270
+pl_2014-2022,pl,fesis,Aston Villa,2019,29,219
+pl_2014-2022,pl,fesis,Brighton & Hove Albion,2019,35,225
+pl_2014-2022,pl,fesis,Brighton & Hove Albion,2019,36,226
+pl_2014-2022,pl,fesis,Brighton & Hove Albion,2021,35,301
+pl_2014-2022,pl,fesis,Crystal Palace,2020,14,242
+pl_2014-2022,pl,fesis,Crystal Palace,2020,32,260
+pl_2014-2022,pl,fesis,Everton FC,2018,31,183
+pl_2014-2022,pl,fesis,Everton FC,2019,2,192
+pl_2014-2022,pl,fesis,Liverpool FC,2017,2,116
+pl_2014-2022,pl,fesis,Manchester City,2016,22,98
+pl_2014-2022,pl,fesis,Manchester City,2019,31,221
+pl_2014-2022,pl,fesis,Manchester City,2019,32,222
+pl_2014-2022,pl,fesis,Newcastle United,2021,37,303
+pl_2014-2022,pl,fesis,Sheffield United,2020,22,250
+pl_2014-2022,pl,fesis,Southampton FC,2016,18,94
+pl_2014-2022,pl,fesis,Tottenham Hotspur,2015,3,41
+pl_2014-2022,pl,fesis,Tottenham Hotspur,2017,29,143
+pl_2014-2022,pl,fesis,Watford FC,2019,6,196
+pl_2014-2022,pl,fesis,Watford FC,2019,7,197
+pl_2014-2022,pl,fesis,West Ham United,2019,28,218
+pl_2014-2022,pl,fesis,Wolverhampton Wanderers,2020,3,231
